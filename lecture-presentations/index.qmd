@@ -1,0 +1,20 @@
+---
+title: "Lecture Presentations"
+toc: false
+---
+
+PSYC210 Web Lecture Presentations · Public Release v1.0
+
+| Lecture | Presentation | Slides |
+|:--|:--|--:|
+| 01 | [Introduction to Statistics](lecture01.qmd) | 76 |
+| 02 | [Data Types and Visualization](lecture02.qmd) | 71 |
+| 03 | [Central Tendency and Variability](lecture03.qmd) | 82 |
+| 04 | [Standard Scores](lecture04.qmd) | 84 |
+| 05 | [Probability and the Central Limit Theorem](lecture05.qmd) | 79 |
+| 06 | [Hypothesis Testing](lecture06.qmd) | 64 |
+| 07 | [Independent-Samples t Tests](lecture07.qmd) | 71 |
+| 08 | [Repeated t and Beyond](lecture08.qmd) | 73 |
+| 09 | [Correlation](lecture09.qmd) | 79 |
+| 10 | Regression · Pending | |
+| 11 | Categorical Data · Pending | |

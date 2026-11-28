@@ -1,0 +1,828 @@
+{
+  "number": 2,
+  "title": "Data Types and Visualization",
+  "version": "V2",
+  "studyGuide": "../study-guides/week02-data-types-visualization.html",
+  "practice": "../study-guides/week02-data-types-visualization.html#assignment-style-practice",
+  "slideCount": 71,
+  "sections": [
+    {
+      "title": "I · Mathematical review",
+      "start": 1
+    },
+    {
+      "title": "II · Variables and measurement",
+      "start": 15
+    },
+    {
+      "title": "III · Ungrouped frequency distributions",
+      "start": 30
+    },
+    {
+      "title": "IV · Grouped frequency distributions",
+      "start": 42
+    },
+    {
+      "title": "V · Frequency graphics",
+      "start": 50
+    },
+    {
+      "title": "VI · Read and critique graphs",
+      "start": 62
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "What can a spreadsheet tell us?",
+      "number": 1,
+      "alt": "PSYC210 · Lecture 02 · Data Types and Visualization",
+      "explanation": "PSYC210 · Lecture 02 · Data Types and Visualization\n\nSee the distribution\n\nPrivate supplementary resource · Adapted from Dr. Matthew Sigal’s lecture",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-01-artwork.webp",
+      "thumb": "lecture02-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "What you can do after this lecture",
+      "number": 2,
+      "alt": "Follow one dataset from measurement to a readable graph.",
+      "explanation": "Follow one dataset from measurement to a readable graph.\n\nRead a summation with clear limits and parentheses.\n\nIdentify variable types and the four scales of measurement.\n\nBuild frequency tables and interpret running totals.\n\nGroup scores and choose a graph that fits the data.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-02-artwork.webp",
+      "thumb": "lecture02-assets/slide-02-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-03",
+      "title": "Order matters before the first calculation",
+      "number": 3,
+      "alt": "BEDMAS or PEDMAS is a way to keep a long expression organized.",
+      "explanation": "BEDMAS or PEDMAS is a way to keep a long expression organized.\n\nBrackets or parentheses first.\n\nMultiplication and division share a level. Work left to right.\n\nAddition and subtraction share a level. Work left to right.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-03-artwork.webp",
+      "thumb": "lecture02-assets/slide-03-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-04",
+      "title": "Work inside the numerator first",
+      "number": 4,
+      "alt": "Calculate (10² × 3 + 75) ÷ 150.",
+      "explanation": "Calculate (10² × 3 + 75) ÷ 150.\n\n10² = 100\n\n100 × 3 = 300\n\n300 + 75 = 375\n\n375 ÷ 150 = 2.5\n\nIncorrect grouping: 100 × (3 + 75) ÷ 150 = 52.0, not the printed 31.2.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-04-artwork.webp",
+      "thumb": "lecture02-assets/slide-04-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-05",
+      "title": "Grouping, distance and comparisons",
+      "number": 5,
+      "alt": "Parentheses and square brackets group calculations. Vertical bars can mark absolute value.",
+      "explanation": "Parentheses and square brackets group calculations. Vertical bars can mark absolute value.\n\n15 × 2 = 30 and 5 + 7 = 12\n\nComplete the group\n\n[30 − 12] ÷ 6 = 18 ÷ 6 = 3\n\nDistance from zero\n\n|4| = 4 and |−39| = 39\n\nRead the comparisons\n\n10 > 9 −21 < 21 5 ≤ 5",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-05-artwork.webp",
+      "thumb": "lecture02-assets/slide-05-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-06",
+      "title": "Make the fraction pieces the same size",
+      "number": 6,
+      "alt": "(9 + 3 − 1)/27 = 11/27",
+      "explanation": "Use twenty-sevenths as the common denominator.\n\n(9 + 3 − 1)/27 = 11/27\n\n11/27 ≈ 0.407 ≈ 40.7%",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-06-artwork.webp",
+      "thumb": "lecture02-assets/slide-06-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-07",
+      "title": "Signs, equations, powers and roots",
+      "number": 7,
+      "alt": "Choose the rule that fits the operation.",
+      "explanation": "Choose the rule that fits the operation.\n\n(−3) × 2 = −6 and (−3) × (−2) = 6\n\nSubtract 10 on both sides\n\n15x + 10 − 10 = 40 − 10 → 15x = 30\n\nDivide by 15\n\n15x ÷ 15 = 30 ÷ 15 → x = 2\n\nSquare and root\n\n3² = 9, √9 = 3 and 3⁴ = 81\n\nMultiplication by zero gives zero: a × 0 = 0.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-07-artwork.webp",
+      "thumb": "lecture02-assets/slide-07-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-08",
+      "title": "Sigma says which rows to add",
+      "number": 8,
+      "alt": "The order of the data matters when the expression selects rows.",
+      "explanation": "The order of the data matters when the expression selects rows.\n\nΣ\n\ni = 1\n\nUpper limit n · last row\n\nΣ · add the terms\n\nSummand xᵢ · value in row i\n\nLower limit i = 1 · starting row\n\nIndex i · row number\n\nRead aloud: add xᵢ from row 1 through row n.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-08-artwork.webp",
+      "thumb": "lecture02-assets/slide-08-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-09",
+      "title": "Select the rows before you calculate",
+      "number": 9,
+      "alt": "The values 1, 5 and 10 stay in the order in which they were given.",
+      "explanation": "The values 1, 5 and 10 stay in the order in which they were given.\n\nIncluded only in the full sum\n\nIncluded in both sums\n\nSum rows 1–3: 1 + 5 + 10 = 16. Sum rows 2–3: 5 + 10 = 15.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-09-artwork.webp",
+      "thumb": "lecture02-assets/slide-09-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-10",
+      "title": "Parentheses decide when to add 2",
+      "number": 10,
+      "alt": "Σ(xᵢ + 2) = 3 + 7 + 12 = 22",
+      "explanation": "Same data. Two different calculation instructions.\n\nWithin each row\n\nΣ(xᵢ + 2) = 3 + 7 + 12 = 22\n\nAfter the sum\n\n(Σxᵢ) + 2 = 16 + 2 = 18",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-10-artwork.webp",
+      "thumb": "lecture02-assets/slide-10-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-11",
+      "title": "Three shortcuts for summation",
+      "number": 11,
+      "alt": "Supplementary tutorial practice · X = (2, 4), Y = (1, 3).",
+      "explanation": "Supplementary tutorial practice · X = (2, 4), Y = (1, 3).\n\nAdd matching rows\n\nΣ(X + Y) = ΣX + ΣY = 6 + 4 = 10\n\nFactor a multiplier\n\nΣ(3X) = 3ΣX = 18\n\nCount the copies\n\nΣ(X + 5) = ΣX + 2 × 5 = 16",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-11-artwork.webp",
+      "thumb": "lecture02-assets/slide-11-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-12",
+      "title": "Pair first or add separately?",
+      "number": 12,
+      "alt": "Original practice · X = (2, 4), Y = (1, 3).",
+      "explanation": "Original practice · X = (2, 4), Y = (1, 3).\n\nMultiply within rows\n\nΣ(XY) = 2 × 1 + 4 × 3 = 14\n\nMultiply column totals\n\n(ΣX)(ΣY) = (2 + 4)(1 + 3) = 24",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-12-artwork.webp",
+      "thumb": "lecture02-assets/slide-12-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-13",
+      "title": "Check · Read the limits",
+      "number": 13,
+      "alt": "Check · Read the limits Read the complete prompt in the explanation.",
+      "explanation": "Check · Read the limits\n\nUse X = (1, 5, 10). Add 2 to each selected score from row 2 to row 3.\n\nA. 19\n\nB. 17\n\nC. 22\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-13-artwork.webp",
+      "thumb": "lecture02-assets/slide-13-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-14",
+      "title": "Answer · Read the limits",
+      "number": 14,
+      "alt": "A. (5 + 2) + (10 + 2) = 19.",
+      "explanation": "A. (5 + 2) + (10 + 2) = 19.\n\n17 adds 2 only once, and 22 adds 2 to all three rows. Both the parentheses and the index limits matter.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-14-artwork.webp",
+      "thumb": "lecture02-assets/slide-14-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-15",
+      "title": "What did Lucy’s study measure?",
+      "number": 15,
+      "alt": "Hypothetical study · Computer anxiety and programming grades.",
+      "explanation": "Hypothetical study · Computer anxiety and programming grades.\n\nRecruit and ask\n\nObtain informed consent before collecting responses.\n\nAge, IQ, height, letter grade, and preferred browser.\n\nA 19-item Computer Anxiety Rating Scale (CARS).\n\nCARS attribution as shown in the lecture: Heinssen, Glass, & Knight (1987).",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-15-artwork.webp",
+      "thumb": "lecture02-assets/slide-15-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-16",
+      "title": "Read all five agreement options",
+      "number": 16,
+      "alt": "A Likert-type item records an ordered response to one statement.",
+      "explanation": "A Likert-type item records an ordered response to one statement.\n\nCARS · Heinssen, Glass, & Knight (1987), as shown in the original lecture.\n\n“I feel uneasy when software asks me to change unfamiliar settings.”",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-16-artwork.webp",
+      "thumb": "lecture02-assets/slide-16-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-17",
+      "title": "A data row represents one participant",
+      "number": 17,
+      "alt": "Original illustrative rows show the structure of Lucy’s spreadsheet.",
+      "explanation": "The illustrative spreadsheet has a row for each participant and a separate column for each measured variable. A participant identifier remains a label even when it contains digits. Keep responses from the same person on their original row.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-17-artwork.webp",
+      "thumb": "lecture02-assets/slide-17-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-18",
+      "title": "What does the number stand for?",
+      "number": 18,
+      "alt": "A scale of measurement describes how a value represents what was measured.",
+      "explanation": "Before using a number in arithmetic, identify what it represents. A numeric category code can distinguish participants or groups without measuring an amount. The measurement scale determines which comparisons have meaning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-18-artwork.webp",
+      "thumb": "lecture02-assets/slide-18-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-19",
+      "title": "Nominal labels name different categories",
+      "number": 19,
+      "alt": "No meaningful order is built into the values.",
+      "explanation": "No meaningful order is built into the values.\n\nSwitch the codes and the choices stay the same.\n\nBinary example: lives on campus? Yes or no.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-19-artwork.webp",
+      "thumb": "lecture02-assets/slide-19-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-20",
+      "title": "Ordinal categories can be ranked",
+      "number": 20,
+      "alt": "Order is meaningful. Equal gaps are not established.",
+      "explanation": "Order is meaningful. Equal gaps are not established.\n\nRank the grades. The size of each achievement gap is unknown.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-20-artwork.webp",
+      "thumb": "lecture02-assets/slide-20-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-21",
+      "title": "Interval scales measure equal differences",
+      "number": 21,
+      "alt": "An arbitrary zero gives a reference point. It does not measure absence.",
+      "explanation": "An arbitrary zero gives a reference point. It does not measure absence.\n\nEqual steps: 0 → 2 °C and 4 → 6 °C. Zero is a reference point, so 10 °C is not twice 5 °C.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-21-artwork.webp",
+      "thumb": "lecture02-assets/slide-21-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-22",
+      "title": "Ratio scales add a meaningful zero",
+      "number": 22,
+      "alt": "Equal differences still matter, and zero represents none of the measured quantity.",
+      "explanation": "Equal differences still matter, and zero represents none of the measured quantity.\n\nElapsed reaction time (ms)\n\n250 ms is half as long as 500 ms. A count can also have a true zero.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-22-artwork.webp",
+      "thumb": "lecture02-assets/slide-22-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-23",
+      "title": "Remember NOIR by asking four questions",
+      "number": 23,
+      "alt": "Each step adds a kind of comparison we can make.",
+      "explanation": "Ask four increasingly strong questions: do values name categories, do they have an order, are intervals comparable, and does zero represent absence of the measured quantity? Nominal, ordinal, interval and ratio scales answer these questions differently.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-23-artwork.webp",
+      "thumb": "lecture02-assets/slide-23-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-24",
+      "title": "Classify Lucy’s columns",
+      "number": 24,
+      "alt": "Choose the variable type and measurement scale separately.",
+      "explanation": "Choose the variable type and measurement scale separately.\n\nVariable: Preferred browser; Type: Categorical; Measurement scale: Nominal\n\nVariable: Letter grade; Type: Ordered categorical; Measurement scale: Ordinal\n\nVariable: One CARS response; Type: Ordered categorical; Measurement scale: Ordinal\n\nVariable: IQ score; Type: Numerical scored outcome; Measurement scale: Interval-like convention\n\nVariable: Exact age and height; Type: Quantitative measurements; Measurement scale: Ratio\n\nVariable: Number of tabs open; Type: Discrete count; Measurement scale: Ratio",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-24-artwork.webp",
+      "thumb": "lecture02-assets/slide-24-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-25",
+      "title": "One response or a score from many?",
+      "number": 25,
+      "alt": "The item and the summed score are different measurements.",
+      "explanation": "The item and the summed score are different measurements.\n\nOne Likert-type item\n\nA single code from 1 to 5. It tells us the order of responses.\n\nSummated scale score\n\nCombine scored items using the scoring plan. Often analyzed as approximately interval.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-25-artwork.webp",
+      "thumb": "lecture02-assets/slide-25-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-26",
+      "title": "Check · Which ratio is meaningful?",
+      "number": 26,
+      "alt": "Check · Which ratio is meaningful? Read the complete prompt in the explanation.",
+      "explanation": "Check · Which ratio is meaningful?\n\nWhich example compares measured quantities using a true zero?\n\nA. 10 °C is twice 5 °C\n\nB. An IQ of 120 is twice an IQ of 60\n\nC. Four tabs is twice two tabs\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-26-artwork.webp",
+      "thumb": "lecture02-assets/slide-26-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-27",
+      "title": "Answer · Which ratio is meaningful?",
+      "number": 27,
+      "alt": "C. Zero tabs means no tabs.",
+      "explanation": "C. Zero tabs means no tabs.\n\nCelsius and conventional IQ scales can represent differences, but their zeros do not support the stated ratio claims. A tab count is discrete and can still have a ratio scale.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-27-artwork.webp",
+      "thumb": "lecture02-assets/slide-27-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-28",
+      "title": "Check · A code or a quantity?",
+      "number": 28,
+      "alt": "Check · A code or a quantity? Read the complete prompt in the explanation.",
+      "explanation": "Check · A code or a quantity?\n\nA spreadsheet stores browser preferences as 1, 2 and 3. What did we measure?\n\nA. Ordinal preferences\n\nB. Ratio quantities\n\nC. Nominal categories\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-28-artwork.webp",
+      "thumb": "lecture02-assets/slide-28-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-29",
+      "title": "Answer · A code or a quantity?",
+      "number": 29,
+      "alt": "C. Each number identifies a browser.",
+      "explanation": "C. Each number identifies a browser.\n\nA code change would not change who chose which browser. No rank or quantity was measured.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-29-artwork.webp",
+      "thumb": "lecture02-assets/slide-29-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-30",
+      "title": "Start with ten observations",
+      "number": 30,
+      "alt": "Keep each participant’s anxiety total in the original row order.",
+      "explanation": "Keep each participant’s anxiety total in the original row order.\n\nOne mark per participant. The ten marks form the starting point for the tally.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-30-artwork.webp",
+      "thumb": "lecture02-assets/slide-30-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-31",
+      "title": "Find the distinct totals",
+      "number": 31,
+      "alt": "Reading left to right from the smallest recorded total makes repeats easier to see.",
+      "explanation": "Reading left to right from the smallest recorded total makes repeats easier to see.\n\nThe score 57 appears twice; every other displayed score appears once.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-31-artwork.webp",
+      "thumb": "lecture02-assets/slide-31-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-32",
+      "title": "A frequency table answers “how many?”",
+      "number": 32,
+      "alt": "An ungrouped table counts observations for each category or recorded value.",
+      "explanation": "An ungrouped table counts observations for each category or recorded value.\n\nChoose the ordered categories or possible recorded values.\n\nTally each observation once in the matching row.\n\nKeep meaningful empty levels or explain omissions.\n\nCheck that the frequencies add to n.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-32-artwork.webp",
+      "thumb": "lecture02-assets/slide-32-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-33",
+      "title": "Letter grades have an order",
+      "number": 33,
+      "alt": "Hypothetical grade data · Show zeros to distinguish absent levels from forgotten levels.",
+      "explanation": "Hypothetical grade data · Show zeros to distinguish absent levels from forgotten levels.\n\nObserved counts: 3 + 1 + 3 + 3 = 10.\n\nGrade: F; f: 0\n\nGrade: D; f: 0\n\nGrade: C−; f: 0\n\nGrade: C; f: 0\n\nGrade: C+; f: 0\n\nGrade: B−; f: 0\n\nGrade: B; f: 3\n\nGrade: B+; f: 1\n\nGrade: A−; f: 3\n\nGrade: A; f: 3\n\nGrade: A+; f: 0",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-33-artwork.webp",
+      "thumb": "lecture02-assets/slide-33-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-34",
+      "title": "Move each count into its own row",
+      "number": 34,
+      "alt": "Each row pairs a score or grade category with its count.",
+      "explanation": "Each row pairs a score or grade category with its count. Preserve the order of the categories as you transfer the counts, and check that their total equals the number of observations.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-34-artwork.webp",
+      "thumb": "lecture02-assets/slide-34-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-35",
+      "title": "Anxiety scores can repeat",
+      "number": 35,
+      "alt": "Sort the distinct observed totals. Count each appearance.",
+      "explanation": "Sort the distinct observed totals. Count each appearance.\n\nNine distinct values represent ten observations.\n\nCARS total: 27; f: 1\n\nCARS total: 32; f: 1\n\nCARS total: 50; f: 1\n\nCARS total: 55; f: 1\n\nCARS total: 57; f: 2\n\nCARS total: 60; f: 1\n\nCARS total: 61; f: 1\n\nCARS total: 82; f: 1\n\nCARS total: 88; f: 1",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-35-artwork.webp",
+      "thumb": "lecture02-assets/slide-35-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-36",
+      "title": "From frequency to proportion and percentage",
+      "number": 36,
+      "alt": "At CARS total 57, two out of ten participants have exactly that total.",
+      "explanation": "A frequency is a count. Divide the count by the number of observations for a proportion, then multiply by 100 for a percentage. Keep the denominator fixed across the table. Rounded percentages may not add to exactly 100.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mi>f</mi></mrow><mrow><mi>n</mi></mrow></mfrac><mo>×</mo><mn>100</mn></math>"
+      ],
+      "artwork": "lecture02-assets/slide-36-artwork.webp",
+      "thumb": "lecture02-assets/slide-36-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-37",
+      "title": "A cumulative count includes the current row",
+      "number": 37,
+      "alt": "An ordinary frequency counts only the displayed score.",
+      "explanation": "An ordinary frequency counts only the displayed score. A cumulative count includes each smaller score and the current row. Divide by the same overall total to express that running count as a proportion.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-37-artwork.webp",
+      "thumb": "lecture02-assets/slide-37-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-38",
+      "title": "Watch the count accumulate",
+      "number": 38,
+      "alt": "The first four scores contribute one each. At 57, two arrive together.",
+      "explanation": "The first four scores contribute one each. At 57, two arrive together.\n\nFour values below 57\n\nTwo tied at 57\n\nFour above 57\n\nThrough 55: 4. Add two scores of 57: CF = 6. Then 6/10 = 0.60 = 60%.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-38-artwork.webp",
+      "thumb": "lecture02-assets/slide-38-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-39",
+      "title": "Read the full CARS frequency table",
+      "number": 39,
+      "alt": "The score label is CARS total. The final cumulative percentage should be 100%.",
+      "explanation": "The score label is CARS total. The final cumulative percentage should be 100%.\n\nf = frequency. p = proportion. CF = cumulative frequency. CRF = cumulative percentage here.\n\nCARS: 27; f: 1; p: 0.1; %: 10; CF: 1; CRF (%): 10\n\nCARS: 32; f: 1; p: 0.1; %: 10; CF: 2; CRF (%): 20\n\nCARS: 50; f: 1; p: 0.1; %: 10; CF: 3; CRF (%): 30\n\nCARS: 55; f: 1; p: 0.1; %: 10; CF: 4; CRF (%): 40\n\nCARS: 57; f: 2; p: 0.2; %: 20; CF: 6; CRF (%): 60\n\nCARS: 60; f: 1; p: 0.1; %: 10; CF: 7; CRF (%): 70\n\nCARS: 61; f: 1; p: 0.1; %: 10; CF: 8; CRF (%): 80\n\nCARS: 82; f: 1; p: 0.1; %: 10; CF: 9; CRF (%): 90\n\nCARS: 88; f: 1; p: 0.1; %: 10; CF: 10; CRF (%): 100",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-39-artwork.webp",
+      "thumb": "lecture02-assets/slide-39-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-40",
+      "title": "Check · Exactly or at most?",
+      "number": 40,
+      "alt": "Check · Exactly or at most? Read the complete prompt in the explanation.",
+      "explanation": "Check · Exactly or at most?\n\nWhich number tells us the percentage of CARS totals at or below 57?\n\nA. 20%\n\nB. 60%\n\nC. 6%\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-40-artwork.webp",
+      "thumb": "lecture02-assets/slide-40-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-41",
+      "title": "Answer · Exactly or at most?",
+      "number": 41,
+      "alt": "The exact row for 57 contains two of ten observations, or 20%.",
+      "explanation": "B. The exact row for 57 contains two of ten observations, or 20%. Including the four observations at lower values gives a cumulative frequency of six. Under the course at-or-below convention the corresponding cumulative percentage is 60%.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mn>6</mn></mrow><mrow><mn>10</mn></mrow></mfrac><mo>×</mo><mn>100</mn><mo>=</mo><mn>60</mn></math>"
+      ],
+      "artwork": "lecture02-assets/slide-41-artwork.webp",
+      "thumb": "lecture02-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "One dataset, three different views",
+      "number": 42,
+      "alt": "The raw list preserves individual scores, the frequency table counts exact values, and the grouped display counts intervals.",
+      "explanation": "The raw list preserves individual scores, the frequency table counts exact values, and the grouped display counts intervals. The same observations underlie all three views. Grouping exposes the broader pattern but no longer tells which exact score each observation had.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-42-artwork.webp",
+      "thumb": "lecture02-assets/slide-42-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-43",
+      "title": "Pick a width, then check coverage",
+      "number": 43,
+      "alt": "The lecture’s width illustration and its listed CARS totals use different endpoints.",
+      "explanation": "The lecture’s width illustration and its listed CARS totals use different endpoints.\n\n(85 − 29)/10 = 5.6; choose convenient width 5\n\nListed CARS totals\n\nMin 27, max 88. Range = 61.\n\nTry about ten bins\n\n61/10 = 6.1 before adjustment\n\nUse the displayed width\n\nWidth 5 covers the scores in 13 bins.\n\nWidth 5 is a practical choice from the lecture. It is not ordinary rounding of 5.6.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-43-artwork.webp",
+      "thumb": "lecture02-assets/slide-43-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-44",
+      "title": "Create class limits in two steps",
+      "number": 44,
+      "alt": "For whole-unit scores, each width-five class contains five possible integers.",
+      "explanation": "For whole-unit scores, each width-five class contains five possible integers.\n\nStart on a multiple of 5: 25, 30, 35, …, 85.\n\nUL = LL + (width − 1)\n\n25 + (5 − 1) = 29\n\n85 + (5 − 1) = 89",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-44-artwork.webp",
+      "thumb": "lecture02-assets/slide-44-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-45",
+      "title": "The real boundaries meet at 29.5",
+      "number": 45,
+      "alt": "Apparent limits label the whole scores. Real limits separate adjacent intervals.",
+      "explanation": "For scores recorded to the nearest whole unit, the class labeled 25–29 has real boundaries 24.5 and 29.5. Its width is 5. Include the lower boundary and exclude the upper one so that a shared boundary goes into only the next class.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>29.5</mn><mo>−</mo><mn>24.5</mn><mo>=</mo><mn>5</mn></math>"
+      ],
+      "artwork": "lecture02-assets/slide-45-artwork.webp",
+      "thumb": "lecture02-assets/slide-45-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-46",
+      "title": "Recount each interval from the raw scores",
+      "number": 46,
+      "alt": "Use the real boundaries to assign each raw score to one interval, then tally the scores in that interval.",
+      "explanation": "Use the real boundaries to assign each raw score to one interval, then tally the scores in that interval. Keep zero-count intervals visible and check that the summed counts match the raw list.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-46-artwork.webp",
+      "thumb": "lecture02-assets/slide-46-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-47",
+      "title": "Check · How wide is 25–29?",
+      "number": 47,
+      "alt": "Check · How wide is 25–29? Read the complete prompt in the explanation.",
+      "explanation": "Check · How wide is 25–29?\n\nFor integer scores, the class label is 25–29. What is the width using real limits?\n\nA. 4\n\nB. 4.5\n\nC. 5\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-47-artwork.webp",
+      "thumb": "lecture02-assets/slide-47-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-48",
+      "title": "Answer · How wide is 25–29?",
+      "number": 48,
+      "alt": "C. The width is 29.5 − 24.5 = 5.",
+      "explanation": "C. The width is 29.5 − 24.5 = 5.\n\nSubtracting the apparent limits gives four. The histogram covers five one-unit positions, from the lower real edge to the upper real edge.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-48-artwork.webp",
+      "thumb": "lecture02-assets/slide-48-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-49",
+      "title": "Grouping trades detail for a clearer pattern",
+      "number": 49,
+      "alt": "Synthetic scores: 34, 35, 36, 36, 37, 38, 40, 40.",
+      "explanation": "Synthetic scores: 34, 35, 36, 36, 37, 38, 40, 40.\n\nFor 36–37: 3/8 = 0.375 → 37.5%; CF = 2 + 3 = 5; (5/8) × 100 = 62.5%.\n\nClass: 34–35; f: 2; Relative f: 0.250; %: 25.0; CF: 2; Cumulative %: 25.0\n\nClass: 36–37; f: 3; Relative f: 0.375; %: 37.5; CF: 5; Cumulative %: 62.5\n\nClass: 38–39; f: 1; Relative f: 0.125; %: 12.5; CF: 6; Cumulative %: 75.0\n\nClass: 40–41; f: 2; Relative f: 0.250; %: 25.0; CF: 8; Cumulative %: 100.0",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-49-artwork.webp",
+      "thumb": "lecture02-assets/slide-49-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-50",
+      "title": "Check · Place a boundary value",
+      "number": 50,
+      "alt": "Check · Place a boundary value Read the complete prompt in the explanation.",
+      "explanation": "Check · Place a boundary value\n\nUsing [54.5, 59.5) and [59.5, 64.5), where does 59.5 belong?\n\nA. In the second class only\n\nB. In both classes\n\nC. In the first class only\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-50-artwork.webp",
+      "thumb": "lecture02-assets/slide-50-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-51",
+      "title": "Answer · Place a boundary value",
+      "number": 51,
+      "alt": "A. It is the lower boundary of the second class.",
+      "explanation": "A. It is the lower boundary of the second class.\n\nEach interval includes its lower edge and stops before its upper edge. Counting the score only once preserves the sample size.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-51-artwork.webp",
+      "thumb": "lecture02-assets/slide-51-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-52",
+      "title": "Choose the graph for the variable",
+      "number": 52,
+      "alt": "Use a labelled horizontal axis for levels or values and a vertical axis for frequency.",
+      "explanation": "Use a labelled horizontal axis for levels or values and a vertical axis for frequency.\n\nNamed or ranked categories. Leave gaps between bars.\n\nNumerical intervals. Adjacent bins touch at shared real edges.\n\nPut points at the class midpoints and join neighboring points.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-52-artwork.webp",
+      "thumb": "lecture02-assets/slide-52-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-53",
+      "title": "The gaps show these bars are categories",
+      "number": 53,
+      "alt": "Keep every lecture grade level in scale order, including those with zero counts.",
+      "explanation": "Keep every lecture grade level in scale order, including those with zero counts.\n\nGrade (category) · Frequency (students) · Four grades occur; Σf = 10.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-53-artwork.webp",
+      "thumb": "lecture02-assets/slide-53-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-54",
+      "title": "From one table row to a graph",
+      "number": 54,
+      "alt": "Focus on the 55–59 class before viewing the full plots.",
+      "explanation": "Focus on the 55–59 class before viewing the full plots.\n\n55–59 | f = 3\n\nMidpoint = (55 + 59)/2 = 57. Width = 59.5 − 54.5 = 5. Frequency = 3.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-54-artwork.webp",
+      "thumb": "lecture02-assets/slide-54-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-55",
+      "title": "A histogram gives each bin its true width",
+      "number": 55,
+      "alt": "The touching bars represent neighboring intervals of five score points.",
+      "explanation": "The horizontal axis shows adjacent score intervals of width five and the vertical axis shows frequencies. Touching bars represent adjacent intervals, and zero-count intervals still occupy space. Because the class widths are equal, bar height tracks frequency. This rule does not generalize unchanged to unequal-width bins.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-55-artwork.webp",
+      "thumb": "lecture02-assets/slide-55-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-56",
+      "title": "A frequency polygon joins midpoint counts",
+      "number": 56,
+      "alt": "Use the same intervals and counts as in the histogram.",
+      "explanation": "The horizontal position of each plotted point is a class midpoint. For the 55–59 bin, the midpoint is 57 and its count is three. The connections summarize a pattern; they do not supply measurements between midpoints. The course example uses the observed class span.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-56-artwork.webp",
+      "thumb": "lecture02-assets/slide-56-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-57",
+      "title": "What information survives the display?",
+      "number": 57,
+      "alt": "A grouped graph summarizes values within bins.",
+      "explanation": "A grouped graph summarizes values within bins.\n\nPreserves each recorded distinct value and its count. Gives no row order or identity.\n\nPreserves interval counts. Exact scores within an interval cannot be recovered.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-57-artwork.webp",
+      "thumb": "lecture02-assets/slide-57-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-58",
+      "title": "Check · Select a graph for grouped scores",
+      "number": 58,
+      "alt": "Check · Select a graph for grouped scores Read the complete prompt in the explanation.",
+      "explanation": "Check · Select a graph for grouped scores\n\nWhich display shows the frequency of adjacent, equal-width score intervals?\n\nA. A pie chart with one slice per student\n\nB. A histogram with touching bins\n\nC. A nominal bar chart reordered by height\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-58-artwork.webp",
+      "thumb": "lecture02-assets/slide-58-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-59",
+      "title": "Answer · Select a graph for grouped scores",
+      "number": 59,
+      "alt": "B. A histogram preserves the numerical interval order.",
+      "explanation": "B. A histogram preserves the numerical interval order.\n\nLeave adjacent intervals in numerical order. A frequency polygon is another valid display when the midpoints and counts are the focus.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-59-artwork.webp",
+      "thumb": "lecture02-assets/slide-59-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-60",
+      "title": "Check · Recover an exact score?",
+      "number": 60,
+      "alt": "Check · Recover an exact score? Read the complete prompt in the explanation.",
+      "explanation": "Check · Recover an exact score?\n\nThe 55–59 bin contains three observations. What does the grouped graph alone prove?\n\nA. Three observations lie in the interval.\n\nB. Exactly two observations are 57.\n\nC. Every observation in the interval is below 57.\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-60-artwork.webp",
+      "thumb": "lecture02-assets/slide-60-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-61",
+      "title": "Answer · Recover an exact score?",
+      "number": 61,
+      "alt": "A. Three observations lie in the interval.",
+      "explanation": "A. Three observations lie in the interval.\n\nThe exact scores are available in the ungrouped table. The height of the grouped bar does not distinguish 55 from 57 or 59.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-61-artwork.webp",
+      "thumb": "lecture02-assets/slide-61-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-62",
+      "title": "Check the scale before the story",
+      "number": 62,
+      "alt": "Synthetic scores: group A 98, group B 100.",
+      "explanation": "Both panels encode the same two values, 98 and 100. The left panel starts its bars at zero, and the right starts at 96. The actual gap is two points in either panel, so a larger-looking gap reflects the chosen baseline.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-62-artwork.webp",
+      "thumb": "lecture02-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "Show the right information, at the right scale",
+      "number": 63,
+      "alt": "A graphic helps readers ask better questions about the evidence.",
+      "explanation": "A graphic helps readers ask better questions about the evidence.\n\nMake the graph earn its place. Ask what a reader gains from seeing it.\n\nLabel both axes with variables and units.\n\nUse brief titles, captions and a legend when needed.\n\nUse zero where length encodes value, or clearly mark the scale.\n\nMatch the visual emphasis to the evidence.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-63-artwork.webp",
+      "thumb": "lecture02-assets/slide-63-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-64",
+      "title": "One historical graphic, several dimensions",
+      "number": 64,
+      "alt": "Minard’s 1812–1813 campaign map layers information without a collection of separate charts.",
+      "explanation": "Minard’s 1812–1813 campaign map layers information without a collection of separate charts.\n\nSchematic · no historical measurements\n\nDate + temperature\n\nRoute and position · location and distance\n\nBand width · troop count | linked dates and temperatures · retreat context\n\nSchematic only · Band width, route/distance, direction, linked dates and temperatures.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-64-artwork.webp",
+      "thumb": "lecture02-assets/slide-64-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-65",
+      "title": "Perspective makes comparison harder",
+      "number": 65,
+      "alt": "Both drawings use the same illustrative counts, 55 and 30.",
+      "explanation": "Both drawings use the same illustrative counts, 55 and 30.\n\nFlat bars with a common baseline\n\nThe second display eliminates visual depth.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-65-artwork.webp",
+      "thumb": "lecture02-assets/slide-65-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-66",
+      "title": "When a part-to-whole question matters",
+      "number": 66,
+      "alt": "The same 55%, 30% and 15% appear in all three displays.",
+      "explanation": "The same 55%, 30% and 15% appear in all three displays.\n\nA = 55% B = 30% C = 15%\n\nPie: broad share of a whole. Waffle: countable units. Bars: compare close amounts precisely.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-66-artwork.webp",
+      "thumb": "lecture02-assets/slide-66-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-67",
+      "title": "Check · Choose the clearer display",
+      "number": 67,
+      "alt": "Check · Choose the clearer display Read the complete prompt in the explanation.",
+      "explanation": "Check · Choose the clearer display\n\nYou want readers to compare rates of 49%, 48% and 3% precisely. Which is clearest?\n\nA. A tilted three-dimensional pie\n\nB. Flat bars with aligned zero baselines\n\nC. Unlabelled bars with a clipped baseline\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-67-artwork.webp",
+      "thumb": "lecture02-assets/slide-67-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-68",
+      "title": "Answer · Choose the clearer display",
+      "number": 68,
+      "alt": "B. Aligned flat bars support precise comparison.",
+      "explanation": "B. Aligned flat bars support precise comparison.\n\nThe two large shares are close. A tilted pie distorts comparisons, and an unlabelled clipped axis hides the size of the difference.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-68-artwork.webp",
+      "thumb": "lecture02-assets/slide-68-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-69",
+      "title": "What can you now do with the data?",
+      "number": 69,
+      "alt": "A short checklist from measurement to display.",
+      "explanation": "A short checklist from measurement to display.\n\nExplain what the values mean and identify the measurement scale.\n\nTally each observation once and check that Σf = n.\n\nRead exact and cumulative percentages without confusing the two.\n\nChoose meaningful class widths and draw the graph that matches the question.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-69-artwork.webp",
+      "thumb": "lecture02-assets/slide-69-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-70",
+      "title": "Readings and practice",
+      "number": 70,
+      "alt": "Follow the original lecture’s problem recommendations and check the course space.",
+      "explanation": "Follow the original lecture’s problem recommendations and check the course space.\n\nComplete the Lecture 02 worksheet and use the course whiteboard.\n\nChapter 1 · End-of-chapter questions 6, 7, 21 and 22.\n\nChapter 2 · Practice problems 12, 19, 24 and 25.\n\nNext · Central tendency and variability (Chapters 3 and 4).",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-70-artwork.webp",
+      "thumb": "lecture02-assets/slide-70-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-71",
+      "title": "References",
+      "number": 71,
+      "alt": "Private supplementary reconstruction of the September 21, 2026 lecture.",
+      "explanation": "Private supplementary reconstruction of the September 21, 2026 lecture.\n\nPrivitera, G. J. (2018). Essential statistics for the behavioral sciences (2nd ed.). SAGE.\n\nPrivitera, G. J. (2024). Statistics for the behavioral sciences (4th ed.). SAGE.\n\nSigal, M. (2026, September 21). PSYC210 Lecture 2: Data types and visualization [Lecture slides and annotated slides]. Simon Fraser University.\n\nPSYC210 Teaching Team. (2026). Scales of measurement and frequency distributions [Tutorial slides]. Simon Fraser University.\n\nTufte, E. R. (2001). The visual display of quantitative information (2nd ed.). Graphics Press.",
+      "keywords": "",
+      "artwork": "lecture02-assets/slide-71-artwork.webp",
+      "thumb": "lecture02-assets/slide-71-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "releaseStatus": "public-v1.0",
+  "pdf": "pdf/lecture02-student.pdf"
+}

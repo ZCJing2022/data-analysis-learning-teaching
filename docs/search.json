@@ -4058,5 +4058,75 @@
     "title": "Week 09 — Correlation",
     "section": "Week 9 Takeaway",
     "text": "Week 9 Takeaway\nCorrelation measures how consistently two variables vary together. Pearson’s r standardizes covariance; Spearman applies the same idea to ranks; point-biserial and phi use binary codes. A coefficient alone does not show the shape of the data, prove a relationship in the population, or explain why it exists.\n\nPlot first, preserve the pairs, choose the coefficient that fits the question, calculate carefully, and separate statistical evidence from causal claims."
+  },
+  {
+    "objectID": "lecture-presentations/lecture09.html",
+    "href": "lecture-presentations/lecture09.html",
+    "title": "Lecture 09 — Correlation",
+    "section": "",
+    "text": "Loading presentation…\n\n\nStudy Guide · Practice Questions"
+  },
+  {
+    "objectID": "lecture-presentations/lecture07.html",
+    "href": "lecture-presentations/lecture07.html",
+    "title": "Lecture 07 — Independent-Samples t Tests",
+    "section": "",
+    "text": "Loading presentation…\n\n\nStudy Guide · Practice Questions"
+  },
+  {
+    "objectID": "lecture-presentations/lecture05.html",
+    "href": "lecture-presentations/lecture05.html",
+    "title": "Lecture 05 — Probability and the Central Limit Theorem",
+    "section": "",
+    "text": "Loading presentation…\n\n\nStudy Guide · Practice Questions"
+  },
+  {
+    "objectID": "lecture-presentations/lecture03.html",
+    "href": "lecture-presentations/lecture03.html",
+    "title": "Lecture 03 — Central Tendency and Variability",
+    "section": "",
+    "text": "Loading presentation…\n\n\nStudy Guide · Practice Questions"
+  },
+  {
+    "objectID": "lecture-presentations/lecture01.html",
+    "href": "lecture-presentations/lecture01.html",
+    "title": "Lecture 01 — Introduction to Statistics",
+    "section": "",
+    "text": "Loading presentation…\n\n\nStudy Guide · Practice Questions"
+  },
+  {
+    "objectID": "lecture-presentations/index.html",
+    "href": "lecture-presentations/index.html",
+    "title": "Lecture Presentations",
+    "section": "",
+    "text": "PSYC210 Web Lecture Presentations · Public Release v1.0\n\n\n\nLecture\nPresentation\nSlides\n\n\n\n\n01\nIntroduction to Statistics\n76\n\n\n02\nData Types and Visualization\n71\n\n\n03\nCentral Tendency and Variability\n82\n\n\n04\nStandard Scores\n84\n\n\n05\nProbability and the Central Limit Theorem\n79\n\n\n06\nHypothesis Testing\n64\n\n\n07\nIndependent-Samples t Tests\n71\n\n\n08\nRepeated t and Beyond\n73\n\n\n09\nCorrelation\n79\n\n\n10\nRegression · Pending\n\n\n\n11\nCategorical Data · Pending"
+  },
+  {
+    "objectID": "lecture-presentations/lecture02.html",
+    "href": "lecture-presentations/lecture02.html",
+    "title": "Lecture 02 — Data Types and Visualization",
+    "section": "",
+    "text": "Loading presentation…\n\n\nStudy Guide · Practice Questions"
+  },
+  {
+    "objectID": "lecture-presentations/lecture04.html",
+    "href": "lecture-presentations/lecture04.html",
+    "title": "Lecture 04 — Standard Scores",
+    "section": "",
+    "text": "Loading presentation…\n\n\nStudy Guide · Practice Questions"
+  },
+  {
+    "objectID": "lecture-presentations/lecture06.html",
+    "href": "lecture-presentations/lecture06.html",
+    "title": "Lecture 06 — Hypothesis Testing",
+    "section": "",
+    "text": "Loading presentation…\n\n\nStudy Guide · Practice Questions"
+  },
+  {
+    "objectID": "lecture-presentations/lecture08.html",
+    "href": "lecture-presentations/lecture08.html",
+    "title": "Lecture 08 — Repeated t and Beyond",
+    "section": "",
+    "text": "Loading presentation…\n\n\nStudy Guide · Practice Questions"
   }
 ]

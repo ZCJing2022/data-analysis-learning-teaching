@@ -1,0 +1,971 @@
+{
+  "number": 4,
+  "title": "Standard Scores",
+  "version": "V2",
+  "studyGuide": "../study-guides/week04-standard-scores.html",
+  "practice": "../study-guides/week04-standard-scores.html#assignment-style-practice",
+  "slideCount": 84,
+  "sections": [
+    {
+      "title": "I · From spread to relative position",
+      "start": 1
+    },
+    {
+      "title": "II · Standardize the measurement",
+      "start": 9
+    },
+    {
+      "title": "III · From observed data to a normal model",
+      "start": 19
+    },
+    {
+      "title": "IV · Use normal area and the course table",
+      "start": 35
+    },
+    {
+      "title": "V · Work forward, reverse and across scales",
+      "start": 49
+    },
+    {
+      "title": "VI · Preserve shape and apply the method",
+      "start": 68
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "Where does your score stand?",
+      "number": 1,
+      "alt": "PSYC210 · Lecture 04 · Standard Scores",
+      "explanation": "PSYC210 · Lecture 04 · Standard Scores\n\nPrivate supplementary resource · Adapted from Dr. Matthew Sigal’s lecture",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-01-artwork.webp",
+      "thumb": "lecture04-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "What you will be able to do",
+      "number": 2,
+      "alt": "Connect a score to the distribution it came from.",
+      "explanation": "Connect a score to the distribution it came from.\n\nUse center and spread to interpret a score’s relative position.\n\nMove between raw scores, z scores and other scales.\n\nUse shaded areas and the course table to answer normal-model questions.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-02-artwork.webp",
+      "thumb": "lecture04-assets/slide-02-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-03",
+      "title": "Review · where SD comes from",
+      "number": 3,
+      "alt": "Four scores have mean 2. The sum of the signed distances is zero.",
+      "explanation": "Four scores have mean 2. The sum of the signed distances is zero.\n\nScore: 1; Deviation: −1; Squared deviation: 1\n\nScore: 0; Deviation: −2; Squared deviation: 4\n\nScore: 6; Deviation: +4; Squared deviation: 16\n\nScore: 1; Deviation: −1; Squared deviation: 1\n\nScore: Totals; Deviation: 0; Squared deviation: 22",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-03-artwork.webp",
+      "thumb": "lecture04-assets/slide-03-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-04",
+      "title": "One set of scores, two denominators",
+      "number": 4,
+      "alt": "Decide whether the observations are the whole population or a sample.",
+      "explanation": "Decide whether the observations are the whole population or a sample.\n\nPopulation: σ² = SS ÷ N = 22 ÷ 4 = 5.5. σ ≈ 2.35.\n\nSample: s² = SS ÷ (n − 1) = 22 ÷ 3 ≈ 7.33. s ≈ 2.71.\n\nThree deviations can vary freely. The last is fixed by the zero-sum constraint.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-04-artwork.webp",
+      "thumb": "lecture04-assets/slide-04-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-05",
+      "title": "Move the scores together or change the scale",
+      "number": 5,
+      "alt": "Subtract one constant: the mean moves by the same amount. SD and variance stay fixed.",
+      "explanation": "Start with the Lecture 03 distinction.\n\nSubtract one constant: the mean moves by the same amount. SD and variance stay fixed.\n\nDivide by a positive constant k: SD is divided by k and variance by k².\n\nA right-skewed distribution often has many lower scores and a longer high-score tail.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-05-artwork.webp",
+      "thumb": "lecture04-assets/slide-05-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-06",
+      "title": "Two students both got 80",
+      "number": 6,
+      "alt": "The same score can occupy different positions.",
+      "explanation": "The same score can occupy different positions.\n\nClass A · mean 70, SD 5\n\n2 SD above the mean\n\nClass B · mean 80, SD 10\n\nAt the mean · 0 SD away\n\nRaw score (points)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-06-artwork.webp",
+      "thumb": "lecture04-assets/slide-06-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-07",
+      "title": "Check · what does 80 tell us?",
+      "number": 7,
+      "alt": "Check · what does 80 tell us? Read the complete prompt in the explanation.",
+      "explanation": "Check · what does 80 tell us?\n\nWhich class puts 80 farther above its mean?\n\nA. Class A, where 80 is two SDs above 70.\n\nB. Class B, where SD is larger.\n\nC. The standing is identical because both raw scores are 80.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-07-artwork.webp",
+      "thumb": "lecture04-assets/slide-07-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-08",
+      "title": "Answer · A · what does 80 tell us?",
+      "number": 8,
+      "alt": "Compare each score to its own center and spread.",
+      "explanation": "Compare each score to its own center and spread.\n\nClass A: (80 − 70) ÷ 5 = +2.\n\nClass B: (80 − 80) ÷ 10 = 0.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-08-artwork.webp",
+      "thumb": "lecture04-assets/slide-08-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-09",
+      "title": "Start with the raw score",
+      "number": 9,
+      "alt": "Center 70 points · selected score 85 points · SD 10 points",
+      "explanation": "Center 70 points · selected score 85 points · SD 10 points\n\nRaw score (points)\n\n+15 points from the center",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-09-artwork.webp",
+      "thumb": "lecture04-assets/slide-09-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-10",
+      "title": "Subtract 70 from every score",
+      "number": 10,
+      "alt": "Center 0 points · selected deviation 15 points · SD still 10 points",
+      "explanation": "Center 0 points · selected deviation 15 points · SD still 10 points\n\nThe origin moves to zero",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-10-artwork.webp",
+      "thumb": "lecture04-assets/slide-10-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-11",
+      "title": "Divide each deviation by 10",
+      "number": 11,
+      "alt": "Center 0 · selected z = +1.5 · SD = 1",
+      "explanation": "Center 0 · selected z = +1.5 · SD = 1\n\nz score (SD units)\n\nThe unit is now one original SD",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-11-artwork.webp",
+      "thumb": "lecture04-assets/slide-11-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-12",
+      "title": "Name the calculation · the z score",
+      "number": 12,
+      "alt": "Subtract the center and divide by the SD of the same scores.",
+      "explanation": "Subtract the mean of the reference distribution from the raw score and divide the difference by that distribution’s positive SD. The sign tells whether the raw score is below or above its mean. A raw-score z uses a score SD, not the standard error of a sample mean.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>z</mi><mo>=</mo><mfrac><mrow><mi>X</mi><mo>−</mo><mi>μ</mi></mrow><mrow><mi>σ</mi></mrow></mfrac></math>"
+      ],
+      "artwork": "lecture04-assets/slide-12-artwork.webp",
+      "thumb": "lecture04-assets/slide-12-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-13",
+      "title": "The sign gives direction",
+      "number": 13,
+      "alt": "Example: reaction-time mean 400 ms, SD 50 ms.",
+      "explanation": "Example: reaction-time mean 400 ms, SD 50 ms.\n\nFaster · z = −1\n\nAt mean · z = 0\n\nSlower · z = +2\n\nz score (SD units)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-13-artwork.webp",
+      "thumb": "lecture04-assets/slide-13-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-14",
+      "title": "Read the distance after the arithmetic",
+      "number": 14,
+      "alt": "Exam examples from the lecture.",
+      "explanation": "For 83 with mean 65 and SD 10, divide its 18-point departure by 10 to get +1.8 SD. A score of 80 with mean 70 and SD 5 is +2 SD. The same raw value can have a different z in another reference group.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-14-artwork.webp",
+      "thumb": "lecture04-assets/slide-14-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-15",
+      "title": "Check · which score is closest?",
+      "number": 15,
+      "alt": "Check · which score is closest? Read the complete prompt in the explanation.",
+      "explanation": "Check · which score is closest?\n\nChoose the smallest distance from z = 0.\n\nA. +0.50\n\nB. −0.25\n\nC. +1.00\n\nD. −2.00\n\nE. −1.00",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-15-artwork.webp",
+      "thumb": "lecture04-assets/slide-15-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-16",
+      "title": "Answer · B · which score is closest?",
+      "number": 16,
+      "alt": "Compare absolute magnitudes.",
+      "explanation": "Compare absolute magnitudes.\n\n|−0.25| = 0.25, smaller than 0.50, 1.00 and 2.00.\n\nThe minus sign gives the side of the mean.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-16-artwork.webp",
+      "thumb": "lecture04-assets/slide-16-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-17",
+      "title": "Check · which operation changes the unit?",
+      "number": 17,
+      "alt": "Check · which operation changes the unit? Read the complete prompt in the explanation.",
+      "explanation": "Check · which operation changes the unit?\n\nAfter subtracting 70, a scale still has SD 10. What makes its SD one?\n\nA. Subtract another 10.\n\nB. Reverse the sign.\n\nC. Divide every centered score by 10.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-17-artwork.webp",
+      "thumb": "lecture04-assets/slide-17-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-18",
+      "title": "Answer · C · which operation changes the unit?",
+      "number": 18,
+      "alt": "The positive divisor sets the unit size.",
+      "explanation": "The positive divisor sets the unit size.\n\nSubtracting one constant preserves distances.\n\nDividing each distance by 10 makes the original 10-point SD one unit.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-18-artwork.webp",
+      "thumb": "lecture04-assets/slide-18-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-19",
+      "title": "A bell curve is a model for some data",
+      "number": 19,
+      "alt": "The model has a center and a width.",
+      "explanation": "The model has a center and a width.\n\nMean μ sets the center. Positive SD σ sets the spread.\n\nThe model describes a continuous measurement, such as height.\n\nCompare the observed shape with the model before using its probabilities.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-19-artwork.webp",
+      "thumb": "lecture04-assets/slide-19-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-20",
+      "title": "Start with a coarse histogram",
+      "number": 20,
+      "alt": "Synthetic heights · n = 30 · each bin is 5 cm wide.",
+      "explanation": "Synthetic heights · n = 30 · each bin is 5 cm wide.\n\nDensity (per cm)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-20-artwork.webp",
+      "thumb": "lecture04-assets/slide-20-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-21",
+      "title": "Split the intervals as observations grow",
+      "number": 21,
+      "alt": "Synthetic heights · n = 50 · each bin is 2.5 cm wide.",
+      "explanation": "Synthetic heights · n = 50 · each bin is 2.5 cm wide.\n\nDensity (per cm)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-21-artwork.webp",
+      "thumb": "lecture04-assets/slide-21-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-22",
+      "title": "Compare the histogram with a smooth model",
+      "number": 22,
+      "alt": "Synthetic heights · n = 75 · each bin is 1.25 cm wide.",
+      "explanation": "Synthetic heights · n = 75 · each bin is 1.25 cm wide.\n\nDensity (per cm)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-22-artwork.webp",
+      "thumb": "lecture04-assets/slide-22-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-23",
+      "title": "Same observations, three vertical scales",
+      "number": 23,
+      "alt": "The three histograms use identical observations and horizontal bins.",
+      "explanation": "The three histograms use identical observations and horizontal bins. Frequency counts how many observations fall in each bin. Relative frequency divides each count by the total; density also divides by bin width so area, rather than height alone, represents probability.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-23-artwork.webp",
+      "thumb": "lecture04-assets/slide-23-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-24",
+      "title": "The curve has one peak and two matching tails",
+      "number": 24,
+      "alt": "Mean, median and mode coincide. Total probability area = 1.",
+      "explanation": "Mean, median and mode coincide. Total probability area = 1.\n\nStandardized position (z)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-24-artwork.webp",
+      "thumb": "lecture04-assets/slide-24-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-25",
+      "title": "Read the normal curve as a density",
+      "number": 25,
+      "alt": "The horizontal axis gives values. Probability is an area.",
+      "explanation": "The horizontal axis contains score values and the vertical axis is density. Probability belongs to areas under the curve. A larger density height at a point does not mean that exact point has positive probability in the continuous model.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-25-artwork.webp",
+      "thumb": "lecture04-assets/slide-25-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-26",
+      "title": "A new mean slides the curve sideways",
+      "number": 26,
+      "alt": "Both models have SD 1. Only their mean changes.",
+      "explanation": "Both models have SD 1. Only their mean changes.\n\nRaw score (illustrative units)\n\nTeal: μ = −1. Blue: μ = +1.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-26-artwork.webp",
+      "thumb": "lecture04-assets/slide-26-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-27",
+      "title": "A larger SD spreads the area out",
+      "number": 27,
+      "alt": "Teal: σ = 1. Blue: σ = 1.7.",
+      "explanation": "Both models are centered at zero.\n\nRaw score (illustrative units)\n\nTeal: σ = 1. Blue: σ = 1.7.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-27-artwork.webp",
+      "thumb": "lecture04-assets/slide-27-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-28",
+      "title": "A normal model becomes standard normal",
+      "number": 28,
+      "alt": "The panels use separate density scales to compare shape.",
+      "explanation": "The two scales mark the same positions before and after standardization. Subtracting the mean centers the scale and dividing by the SD puts it in SD units. A normal variable remains normal; standardizing an observed skewed distribution does not make it normal.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-28-artwork.webp",
+      "thumb": "lecture04-assets/slide-28-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-29",
+      "title": "Within 1 SD of the mean",
+      "number": 29,
+      "alt": "Standard normal · approximately 68.27% of the probability is shaded.",
+      "explanation": "Standard normal · approximately 68.27% of the probability is shaded.\n\nz score (SD units)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-29-artwork.webp",
+      "thumb": "lecture04-assets/slide-29-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-30",
+      "title": "Within 2 SDs of the mean",
+      "number": 30,
+      "alt": "Standard normal · approximately 95.45% of the probability is shaded.",
+      "explanation": "Standard normal · approximately 95.45% of the probability is shaded.\n\nz score (SD units)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-30-artwork.webp",
+      "thumb": "lecture04-assets/slide-30-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-31",
+      "title": "Within 3 SDs of the mean",
+      "number": 31,
+      "alt": "Standard normal · approximately 99.73% of the probability is shaded.",
+      "explanation": "Standard normal · approximately 99.73% of the probability is shaded.\n\nz score (SD units)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-31-artwork.webp",
+      "thumb": "lecture04-assets/slide-31-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-32",
+      "title": "Read one side of the normal model",
+      "number": 32,
+      "alt": "The other side has the same corresponding areas.",
+      "explanation": "The other side has the same corresponding areas.\n\nPositive-side region: 0 to 0.5; Approx. course shorthand: 19.1%; Normal-model area: 19.15%\n\nPositive-side region: 0 to 1; Approx. course shorthand: 34%; Normal-model area: 34.13%\n\nPositive-side region: 1 to 2; Approx. course shorthand: 14%; Normal-model area: 13.59%\n\nPositive-side region: Beyond 2; Approx. course shorthand: 2%; Normal-model area: 2.28%\n\nPositive-side region: 3 to 3.5; Approx. course shorthand: 0.1%; Normal-model area: 0.11%",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-32-artwork.webp",
+      "thumb": "lecture04-assets/slide-32-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-33",
+      "title": "Check · what does the empirical rule describe?",
+      "number": 33,
+      "alt": "Check · what does the empirical rule describe? Read the complete prompt in the explanation.",
+      "explanation": "Check · what does the empirical rule describe?\n\nA normal model has mean 70 and SD 10. About what percentage lies from 50 to 90?\n\nA. 95%\n\nB. 68%\n\nC. 99.7%",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-33-artwork.webp",
+      "thumb": "lecture04-assets/slide-33-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-34",
+      "title": "Answer · A · what does the empirical rule describe?",
+      "number": 34,
+      "alt": "The endpoints are two SDs on either side.",
+      "explanation": "The endpoints are two SDs on either side.\n\n50 gives z = −2 and 90 gives z = +2.\n\nP(−2 < Z < 2) ≈ 95.45%, usually rounded to about 95%.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-34-artwork.webp",
+      "thumb": "lecture04-assets/slide-34-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-35",
+      "title": "Probability is area under the curve",
+      "number": 35,
+      "alt": "The horizontal axis is a score or z value; the vertical axis is density.",
+      "explanation": "The horizontal axis is a score or z value; the vertical axis is density. To find a probability, shade the interval specified by the inequality and use its area. A single exact value in this continuous model has zero area.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-35-artwork.webp",
+      "thumb": "lecture04-assets/slide-35-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-36",
+      "title": "Between the mean and +1.20",
+      "number": 36,
+      "alt": "The area between the mean and z = 1.20 is 0.3849 on the course table.",
+      "explanation": "The area between the mean and z = 1.20 is 0.3849 on the course table. The mean is z = 0. This shaded band excludes the rest of the right half of the normal curve.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-36-artwork.webp",
+      "thumb": "lecture04-assets/slide-36-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-37",
+      "title": "Above +1.20",
+      "number": 37,
+      "alt": "P(Z > 1.20) ≈ 0.1151.",
+      "explanation": "The cutoff is +1.20 on the standardized horizontal scale. Read the shaded right tail, about 0.1151. Equivalently, subtract the center-to-1.20 area, 0.3849, from the right half, 0.5000.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-37-artwork.webp",
+      "thumb": "lecture04-assets/slide-37-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-38",
+      "title": "Below +1.20",
+      "number": 38,
+      "alt": "For the area below z = 1.20, join the entire left half of the curve, area 0.5000, with the band from 0 to 1.20, area 0.3849.",
+      "explanation": "For the area below z = 1.20, join the entire left half of the curve, area 0.5000, with the band from 0 to 1.20, area 0.3849. The combined area is 0.8849.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-38-artwork.webp",
+      "thumb": "lecture04-assets/slide-38-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-39",
+      "title": "Below −1.20",
+      "number": 39,
+      "alt": "The shaded left tail starts at z = −1.20 and extends left.",
+      "explanation": "The shaded left tail starts at z = −1.20 and extends left. Symmetry makes its area the same as the right tail beyond +1.20, about 0.1151.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-39-artwork.webp",
+      "thumb": "lecture04-assets/slide-39-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-40",
+      "title": "Above −1.20",
+      "number": 40,
+      "alt": "P(Z > −1.20) ≈ 0.8849.",
+      "explanation": "The shaded region starts at −1.20 and extends right. It comprises the region between −1.20 and zero plus the entire right half. Their total probability under the standard normal model is about .8849.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-40-artwork.webp",
+      "thumb": "lecture04-assets/slide-40-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-41",
+      "title": "Between two positive cutoffs",
+      "number": 41,
+      "alt": "Rounded table: 0.3849 − 0.1915 = 0.1934.",
+      "explanation": "Rounded table: 0.3849 − 0.1915 = 0.1934.\n\nz score (SD units)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-41-artwork.webp",
+      "thumb": "lecture04-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "Between cutoffs on opposite sides",
+      "number": 42,
+      "alt": "P(−0.50 < Z < 1.20) ≈ 0.5764.",
+      "explanation": "P(−0.50 < Z < 1.20) ≈ 0.5764.\n\nz score (SD units)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-42-artwork.webp",
+      "thumb": "lecture04-assets/slide-42-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-43",
+      "title": "Choose the operation from the shaded region",
+      "number": 43,
+      "alt": "Use the course columns. Keep the same z scale in every panel.",
+      "explanation": "Use the course columns. Keep the same z scale in every panel.\n\n0.5000 + 0.3849 = 0.8849\n\n0.1151 by reflection\n\n1 − 0.1151 = 0.8849\n\n+0.50 to +1.20\n\n0.3849 − 0.1915 = 0.1934\n\n−0.50 to +1.20\n\n0.1915 + 0.3849 = 0.5764",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-43-artwork.webp",
+      "thumb": "lecture04-assets/slide-43-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-44",
+      "title": "Check · subtract or add?",
+      "number": 44,
+      "alt": "Check · subtract or add? Read the complete prompt in the explanation.",
+      "explanation": "Check · subtract or add?\n\nFind the area between +0.50 and +1.20.\n\nA. Add the two center-column entries.\n\nB. Subtract 0.3849 from 0.1915.\n\nC. Subtract 0.1915 from 0.3849.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-44-artwork.webp",
+      "thumb": "lecture04-assets/slide-44-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-45",
+      "title": "Answer · C · subtract or add?",
+      "number": 45,
+      "alt": "The narrower center area is inside the broader one.",
+      "explanation": "The shaded interval from z = .50 to z = 1.20 is the difference of two cumulative areas. Subtract the left cumulative area at .50 from that at 1.20. With unrounded normal calculations the result rounds to .1935.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>Φ</mi><mo>(</mo><mn>1.20</mn><mo>)</mo><mo>−</mo><mi>Φ</mi><mo>(</mo><mn>.50</mn><mo>)</mo><mo>≈</mo><mn>.1935</mn></math>"
+      ],
+      "artwork": "lecture04-assets/slide-45-artwork.webp",
+      "thumb": "lecture04-assets/slide-45-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-46",
+      "title": "Use the two printed area columns",
+      "number": 46,
+      "alt": "Mini-table calculated to four decimals, in the course format.",
+      "explanation": "Mini-table calculated to four decimals, in the course format.\n\nPositive z: 0.50; Between mean and z: 0.1915; Beyond z: 0.3085\n\nPositive z: 0.95; Between mean and z: 0.3289; Beyond z: 0.1711\n\nPositive z: 0.96; Between mean and z: 0.3315; Beyond z: 0.1685\n\nPositive z: 1.00; Between mean and z: 0.3413; Beyond z: 0.1587\n\nPositive z: 1.20; Between mean and z: 0.3849; Beyond z: 0.1151\n\nPositive z: 2.00; Between mean and z: 0.4772; Beyond z: 0.0228",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-46-artwork.webp",
+      "thumb": "lecture04-assets/slide-46-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-47",
+      "title": "Check · pick the matching table column",
+      "number": 47,
+      "alt": "The normal curve shades the area left of −1.20 and marks zero at the peak.",
+      "explanation": "Check · pick the matching table column\n\nFor P(Z < −1.20), which course entry matches the shaded region?\n\nThe normal curve shades the area left of −1.20 and marks zero at the peak.\n\nA. Between mean and 1.20: 0.3849\n\nB. Beyond 1.20: 0.1151\n\nC. Cumulative below +1.20: 0.8849",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-47-artwork.webp",
+      "thumb": "lecture04-assets/slide-47-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-48",
+      "title": "Answer · B · pick the matching table column",
+      "number": 48,
+      "alt": "Reflect the left tail to the positive side.",
+      "explanation": "Reflect the left tail to the positive side.\n\nz score (SD units)\n\nBeyond +1.20 = below −1.20 = 0.1151.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-48-artwork.webp",
+      "thumb": "lecture04-assets/slide-48-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-49",
+      "title": "What proportion of scores is below 35?",
+      "number": 49,
+      "alt": "Top labels: raw scores · axis: z",
+      "explanation": "Model: normal, mean 40, SD 10.\n\nTop labels: raw scores · axis: z\n\nz = (35 − 40) ÷ 10 = −0.50.\n\nShade left. Use beyond 0.50 by symmetry.\n\nProportion below 35 ≈ 0.3085.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-49-artwork.webp",
+      "thumb": "lecture04-assets/slide-49-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-50",
+      "title": "Which grades are between 165 and 225?",
+      "number": 50,
+      "alt": "300-question exam · normal model with μ = 195 and σ = 30.",
+      "explanation": "300-question exam · normal model with μ = 195 and σ = 30.\n\nTop labels: raw scores · axis: z\n\nz₁ = (165 − 195) ÷ 30 = −1.\n\nz₂ = (225 − 195) ÷ 30 = +1.\n\nRounded table: 2 × 0.3413 = 68.26%.\n\nAbout 68.27% of exam grades.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-50-artwork.webp",
+      "thumb": "lecture04-assets/slide-50-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-51",
+      "title": "Which grades are below 195?",
+      "number": 51,
+      "alt": "300-question exam · normal model with μ = 195 and σ = 30.",
+      "explanation": "300-question exam · normal model with μ = 195 and σ = 30.\n\nTop labels: raw scores · axis: z\n\nz = (195 − 195) ÷ 30 = 0.\n\nSymmetry gives one half. No table lookup needed.\n\n50% of exam grades.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-51-artwork.webp",
+      "thumb": "lecture04-assets/slide-51-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-52",
+      "title": "Which grades are below 225?",
+      "number": 52,
+      "alt": "300-question exam · normal model with μ = 195 and σ = 30.",
+      "explanation": "300-question exam · normal model with μ = 195 and σ = 30.\n\nTop labels: raw scores · axis: z\n\nz = (225 − 195) ÷ 30 = +1.\n\nAdd the left half: 0.5000 + 0.3413 = 0.8413.\n\nAbout 84.13% of exam grades.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-52-artwork.webp",
+      "thumb": "lecture04-assets/slide-52-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-53",
+      "title": "Which direction are you going?",
+      "number": 53,
+      "alt": "Identify the unknown before opening the table.",
+      "explanation": "Identify the unknown before opening the table.\n\nPercentile rank = percentage at or below a score. Percentile value = the score cutoff.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-53-artwork.webp",
+      "thumb": "lecture04-assets/slide-53-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-54",
+      "title": "Shade the 17% upper tail first",
+      "number": 54,
+      "alt": "The cutoff has 83% to its left and 17% to its right.",
+      "explanation": "The cutoff has 83% to its left and 17% to its right.\n\n≈ 0.954\n\nz score (SD units)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-54-artwork.webp",
+      "thumb": "lecture04-assets/slide-54-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-55",
+      "title": "Bracket 17% in the beyond column",
+      "number": 55,
+      "alt": "Compare the two table entries surrounding 0.1700.",
+      "explanation": "Compare the two table entries surrounding 0.1700.\n\nz: 0.95; Beyond: 0.1711; Distance from 0.1700: 0.0011\n\nz: 0.96; Beyond: 0.1685; Distance from 0.1700: 0.0015",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-55-artwork.webp",
+      "thumb": "lecture04-assets/slide-55-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-56",
+      "title": "Read the cutoff two ways",
+      "number": 56,
+      "alt": "Course table: z ≈ 0.95. Inverse CDF: z ≈ 0.954165.",
+      "explanation": "An upper-tail area of .17 corresponds to a left cumulative area of .83. The course table’s nearest Beyond entry is .1711 at z = .95. The inverse normal CDF gives approximately .954165. These are results at two different levels of precision.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-56-artwork.webp",
+      "thumb": "lecture04-assets/slide-56-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-57",
+      "title": "Shade the 95th-percentile cutoff",
+      "number": 57,
+      "alt": "95% left · 5% right · z ≈ 1.64485.",
+      "explanation": "95% left · 5% right · z ≈ 1.64485.\n\n≈ 1.645\n\nz score (SD units)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-57-artwork.webp",
+      "thumb": "lecture04-assets/slide-57-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-58",
+      "title": "Convert a percentile cutoff to a score",
+      "number": 58,
+      "alt": "Normal model with mean 100 and SD 15.",
+      "explanation": "A 95th percentile has 95% of its model area to the left. The inverse normal quantile is about 1.64485. On the raw scale with mean 100 and SD 15, add 15 times the unrounded z to 100, giving approximately 124.67 points.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>X</mi><mo>=</mo><mi>μ</mi><mo>+</mo><mi>zσ</mi><mo>≈</mo><mn>124.67</mn></math>"
+      ],
+      "artwork": "lecture04-assets/slide-58-artwork.webp",
+      "thumb": "lecture04-assets/slide-58-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-59",
+      "title": "Check · reverse from an area",
+      "number": 59,
+      "alt": "The normal curve shows the shaded upper tail to the right of a positive cutoff marked 0.95.",
+      "explanation": "Check · reverse from an area\n\nThe upper tail is 17%. Which lookup makes sense?\n\nThe normal curve shows the shaded upper tail to the right of a positive cutoff marked 0.95.\n\nA. Find 0.17 below a positive z.\n\nB. Use 0.17 as the z score.\n\nC. Find 0.17 in the beyond column.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-59-artwork.webp",
+      "thumb": "lecture04-assets/slide-59-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-60",
+      "title": "Answer · C · reverse from an area",
+      "number": 60,
+      "alt": "The shaded tail identifies the column.",
+      "explanation": "The shaded tail identifies the column.\n\n≈ 0.954\n\nz score (SD units)\n\nBeyond 0.1711 → table z ≈ 0.95; inverse cdf gives z ≈ 0.954165.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-60-artwork.webp",
+      "thumb": "lecture04-assets/slide-60-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-61",
+      "title": "Put different variables into SD units",
+      "number": 61,
+      "alt": "Illustrative z values from the source. The required means and SDs are unavailable.",
+      "explanation": "Illustrative z values from the source. The required means and SDs are unavailable.\n\nVariable: Social anxiety; Raw reading: 43; Illustrative z: −0.5; Interpretation: Half an SD below its mean\n\nVariable: Height; Raw reading: 66 inches; Illustrative z: +0.3; Interpretation: Three tenths of an SD above its mean\n\nVariable: Emotional intelligence; Raw reading: 106; Illustrative z: +2.0; Interpretation: Two SDs above its mean",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-61-artwork.webp",
+      "thumb": "lecture04-assets/slide-61-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-62",
+      "title": "Carry the same z to a different scale",
+      "number": 62,
+      "alt": "An original scale has mean 30 and SD 5. A new scale has mean 100 and SD 50.",
+      "explanation": "An original scale has mean 30 and SD 5. A new scale has mean 100 and SD 50.\n\nLocate 40 on the original scale: (40 − 30) ÷ 5 = +2.\n\nIf the model is normal, area from mean to +2 ≈ 0.4772, and beyond ≈ 0.0228.\n\nKeep z = +2: (X − 100) ÷ 50 = 2 → X − 100 = 100 → X = 200.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-62-artwork.webp",
+      "thumb": "lecture04-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "An IQ-like normal reference scale",
+      "number": 63,
+      "alt": "Illustrative mean 100 and SD 15. Test-specific norms can differ.",
+      "explanation": "Illustrative mean 100 and SD 15. Test-specific norms can differ.\n\nIQ-like scale (points)",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-63-artwork.webp",
+      "thumb": "lecture04-assets/slide-63-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-64",
+      "title": "One position, four scales",
+      "number": 64,
+      "alt": "The reference line marks the same relative position, z = +1.5, on every scale.",
+      "explanation": "The reference line marks the same relative position, z = +1.5, on every scale. On each row take that scale’s mean and add 1.5 times its SD. The raw labels differ, but the position relative to the center and spread is shared.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-64-artwork.webp",
+      "thumb": "lecture04-assets/slide-64-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-65",
+      "title": "What stays the same across scales?",
+      "number": 65,
+      "alt": "A shared standardized distance answers one specific question.",
+      "explanation": "A shared standardized distance answers one specific question.\n\nSame z → same number of SDs from the relevant mean.\n\nSame percentile rank follows when the standardized shapes correspond.\n\nEqual z scores do not establish that different constructs measure the same thing.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-65-artwork.webp",
+      "thumb": "lecture04-assets/slide-65-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-66",
+      "title": "Check · move back to the raw scale",
+      "number": 66,
+      "alt": "Check · move back to the raw scale Read the complete prompt in the explanation.",
+      "explanation": "Check · move back to the raw scale\n\nA score has z = +1.5 on a scale with mean 50 and SD 10. What is X?\n\nA. 65\n\nB. 55\n\nC. 35",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-66-artwork.webp",
+      "thumb": "lecture04-assets/slide-66-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-67",
+      "title": "Answer · A · move back to the raw scale",
+      "number": 67,
+      "alt": "Move 1.5 SDs above 50.",
+      "explanation": "Move 1.5 SDs above 50.\n\nX = 50 + 1.5 × 10 = 65.\n\n15 is the deviation. Add it to the mean to get the score.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-67-artwork.webp",
+      "thumb": "lecture04-assets/slide-67-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-68",
+      "title": "Standardize the lecture’s skewed data",
+      "number": 68,
+      "alt": "Mean ≈ 11.7333 and sample SD ≈ 2.7637. Use unrounded values.",
+      "explanation": "Mean ≈ 11.7333 and sample SD ≈ 2.7637. Use unrounded values.\n\nRaw score: 10; Frequency: 8; Sample z (rounded): −0.627\n\nRaw score: 11; Frequency: 3; Sample z (rounded): −0.265\n\nRaw score: 14; Frequency: 2; Sample z (rounded): +0.820\n\nRaw score: 16; Frequency: 1; Sample z (rounded): +1.544\n\nRaw score: 19; Frequency: 1; Sample z (rounded): +2.629",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-68-artwork.webp",
+      "thumb": "lecture04-assets/slide-68-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-69",
+      "title": "Same pattern, different labels",
+      "number": 69,
+      "alt": "Watch the eight lowest scores and the long right tail.",
+      "explanation": "Watch the eight lowest scores and the long right tail.\n\nRaw score · repeated low values\n\nStandardized (z) · same pattern",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-69-artwork.webp",
+      "thumb": "lecture04-assets/slide-69-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-70",
+      "title": "Check · does standardizing fix skew?",
+      "number": 70,
+      "alt": "Check · does standardizing fix skew? Read the complete prompt in the explanation.",
+      "explanation": "Check · does standardizing fix skew?\n\nA right-skewed sample now has mean 0 and sample SD 1. Can we use the normal table just from that?\n\nA. Yes, because the mean is 0.\n\nB. No, we still need a suitable normal model.\n\nC. Yes, because SD is 1.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-70-artwork.webp",
+      "thumb": "lecture04-assets/slide-70-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-71",
+      "title": "Answer · B · does standardizing fix skew?",
+      "number": 71,
+      "alt": "Location and scale leave shape intact.",
+      "explanation": "Location and scale leave shape intact.\n\nThe high-score tail remains on the same side.\n\nThe normal table belongs to a specified probability model.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-71-artwork.webp",
+      "thumb": "lecture04-assets/slide-71-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-72",
+      "title": "Apply the methods to a second set",
+      "number": 72,
+      "alt": "Draw the distribution. Compare the lower-score cluster with the high-score tail.",
+      "explanation": "Use the worksheet observations for practice.\n\nDraw the distribution. Compare the lower-score cluster with the high-score tail.\n\nCompute its mean and sample SD. Center each score, then divide by that SD.\n\nCheck the resulting mean and sample SD. Explain why a positive table suffices.\n\nExplain why a proportion cannot be negative and why other standard scales exist.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-72-artwork.webp",
+      "thumb": "lecture04-assets/slide-72-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-73",
+      "title": "When the observation is a sample mean",
+      "number": 73,
+      "alt": "Sampling distributions preview · standardize an individual score or a mean.",
+      "explanation": "Sampling distributions preview · standardize an individual score or a mean.\n\nIndividual score: divide by σ. Sample mean: divide by σ ÷ √n.\n\nFor independent observations with common finite variance, σ ÷ √n is the sampling SD of the mean.\n\nFor this sample mean: standard error = 12 ÷ √16 = 3.\n\n2 = (x̄ − 60) ÷ 3 → x̄ − 60 = 6 → x̄ = 66.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-73-artwork.webp",
+      "thumb": "lecture04-assets/slide-73-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-74",
+      "title": "Practice with a second count model",
+      "number": 74,
+      "alt": "Continuous normal approximation to discrete counts · μ = 600, σ = 20.",
+      "explanation": "Continuous normal approximation to discrete counts · μ = 600, σ = 20.\n\nTop labels: raw scores · axis: z\n\n580 gives z = −1. 620 gives z = +1.\n\nUse the course’s normal approximation without continuity correction.\n\nBetween: 68.27%. Below mean: 50%. Below 620: 84.13%.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-74-artwork.webp",
+      "thumb": "lecture04-assets/slide-74-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-75",
+      "title": "Which of Pluto’s variables can be standardized?",
+      "number": 75,
+      "alt": "Can the values be expressed in SD units? Numerical distance and positive SD are enough.",
+      "explanation": "Two questions guide the observed-data comparisons.\n\nCan the values be expressed in SD units? Numerical distance and positive SD are enough.\n\nAre normal probabilities appropriate? Inspect shape and consider the research context.\n\nAge, IQ, height and summed CARS are numerical. Grade is ordered. Browser is nominal.\n\nTen observations give limited evidence about a population distribution.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-75-artwork.webp",
+      "thumb": "lecture04-assets/slide-75-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-76",
+      "title": "Age · observed data and fitted reference",
+      "number": 76,
+      "alt": "Dots count observed scores. The curve shows fitted probability density.",
+      "explanation": "Dots count observed scores. The curve shows fitted probability density.\n\nObserved sample · 10 scores\n\nNormal reference · fitted to the same sample\n\nRaw Age scale on both rows · reference mean 61.70 · sample SD 18.00",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-76-artwork.webp",
+      "thumb": "lecture04-assets/slide-76-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-77",
+      "title": "IQ · observed data and fitted reference",
+      "number": 77,
+      "alt": "Dots count observed scores. The curve shows fitted probability density.",
+      "explanation": "Dots count observed scores. The curve shows fitted probability density.\n\nObserved sample · 10 scores\n\nNormal reference · fitted to the same sample\n\nRaw IQ scale on both rows · reference mean 97.00 · sample SD 9.60",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-77-artwork.webp",
+      "thumb": "lecture04-assets/slide-77-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-78",
+      "title": "Height · observed data and fitted reference",
+      "number": 78,
+      "alt": "Dots count observed scores. The curve shows fitted probability density.",
+      "explanation": "Dots count observed scores. The curve shows fitted probability density.\n\nObserved sample · 10 scores\n\nNormal reference · fitted to the same sample\n\nRaw Height scale on both rows · reference mean 68.30 · sample SD 4.47",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-78-artwork.webp",
+      "thumb": "lecture04-assets/slide-78-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-79",
+      "title": "CARS · observed data and fitted reference",
+      "number": 79,
+      "alt": "Dots count observed scores. The curve shows fitted probability density.",
+      "explanation": "Dots count observed scores. The curve shows fitted probability density.\n\nObserved sample · 10 scores\n\nNormal reference · fitted to the same sample\n\nRaw CARS scale on both rows · reference mean 56.90 · sample SD 18.82",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-79-artwork.webp",
+      "thumb": "lecture04-assets/slide-79-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-80",
+      "title": "Check · does the fitted curve establish normality?",
+      "number": 80,
+      "alt": "Check · does the fitted curve establish normality? Read the complete prompt in the explanation.",
+      "explanation": "Check · does the fitted curve establish normality?\n\nPluto’s ten heights can be standardized. What follows?\n\nA. A fitted normal curve proves the population is normal.\n\nB. Standardization is possible; the normal model needs separate support.\n\nC. Dot stack height and curve height measure the same thing.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-80-artwork.webp",
+      "thumb": "lecture04-assets/slide-80-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-81",
+      "title": "Answer · B · does the fitted curve establish normality?",
+      "number": 81,
+      "alt": "The observed dots and model answer different questions.",
+      "explanation": "The observed dots and model answer different questions.\n\nObserved sample · 10 scores\n\nNormal reference · fitted to the same sample\n\nRaw Height scale on both rows · reference mean 68.30 · sample SD 4.47",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-81-artwork.webp",
+      "thumb": "lecture04-assets/slide-81-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-82",
+      "title": "Locate the score, then decide on a model",
+      "number": 82,
+      "alt": "Center, shape and spread still guide the answer.",
+      "explanation": "Center, shape and spread still guide the answer.\n\nCompute z with a meaningful numerical scale and positive SD.\n\nCheck the normal model. Convert the cutoff, shade the area, and read the table.\n\nShade first. Find z from the area, then convert back to the raw scale.\n\nKeep z and use the new mean and SD.\n\nIf normality lacks support, describe the observed data without normal-table probabilities.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-82-artwork.webp",
+      "thumb": "lecture04-assets/slide-82-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-83",
+      "title": "Reading and practice",
+      "number": 83,
+      "alt": "Next topic · probability and sampling distributions.",
+      "explanation": "Next topic · probability and sampling distributions.\n\nChapter 5, pp. 159–161: problems 5, 8, 11, 14, 20 and 27.\n\nWatch: What is a Standard Normal Distribution?\n\nWork the Week 04 worksheet and practice shading before using the table.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-83-artwork.webp",
+      "thumb": "lecture04-assets/slide-83-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-84",
+      "title": "References",
+      "number": 84,
+      "alt": "Course lecture, worksheet and the supplied textbook excerpts.",
+      "explanation": "Course lecture, worksheet and the supplied textbook excerpts.\n\nSigal, M. (2026, October 5). Standard scores [Lecture slides]. Simon Fraser University.\n\nPrivitera, G. J. (2018). Essential statistics for the behavioral sciences (2nd ed.). SAGE.\n\nPrivitera, G. J. (2024). Statistics for the behavioral sciences (4th ed.). SAGE.",
+      "keywords": "",
+      "artwork": "lecture04-assets/slide-84-artwork.webp",
+      "thumb": "lecture04-assets/slide-84-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "releaseStatus": "public-v1.0",
+  "pdf": "pdf/lecture04-student.pdf"
+}

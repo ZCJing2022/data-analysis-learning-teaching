@@ -1,0 +1,901 @@
+{
+  "number": 1,
+  "title": "Introduction to Statistics",
+  "version": "V2.1",
+  "studyGuide": "../study-guides/week01-basic-concepts.html",
+  "practice": "../study-guides/week01-basic-concepts.html#assignment-style-practice",
+  "slideCount": 76,
+  "sections": [
+    {
+      "title": "I · Why learn statistics?",
+      "start": 1
+    },
+    {
+      "title": "II · From curiosity to evidence",
+      "start": 6
+    },
+    {
+      "title": "III · From data to conclusions",
+      "start": 17
+    },
+    {
+      "title": "IV · Designs and evidence",
+      "start": 25
+    },
+    {
+      "title": "V · Mathematics and summation",
+      "start": 37
+    },
+    {
+      "title": "VI · Integration and practice",
+      "start": 64
+    },
+    {
+      "title": "References",
+      "start": 76
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "Does music help you concentrate?",
+      "number": 1,
+      "alt": "PSYC210 · Lecture 01 · Introduction to Statistics",
+      "explanation": "PSYC210 · Lecture 01 · Introduction to Statistics\n\nPrivate supplementary resource · Adapted from Dr. Matthew Sigal’s lecture",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-01-artwork.webp",
+      "thumb": "lecture01-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "What you’ll learn in PSYC210",
+      "number": 2,
+      "alt": "The course builds the skills you’ll use to evaluate psychological research.",
+      "explanation": "The course builds the skills you’ll use to evaluate psychological research.\n\nRecognize what counts as data in psychology.\n\nExplain common research and statistical terms.\n\nChoose and calculate a suitable statistical test.\n\nPresent results in numbers, tables, and graphs.\n\nDraw conclusions that the evidence supports.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-02-artwork.webp",
+      "thumb": "lecture01-assets/slide-02-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-03",
+      "title": "What you’ll be able to do today",
+      "number": 3,
+      "alt": "Turn a familiar observation into a testable research question.",
+      "explanation": "Lecture 01 objectives\n\nTurn a familiar observation into a testable research question.\n\nDefine variables and explain what a design can support.\n\nDistinguish data summaries from population conclusions.\n\nCalculate with brackets, fractions and indexed sums.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-03-artwork.webp",
+      "thumb": "lecture01-assets/slide-03-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-04",
+      "title": "Give each learning activity a job",
+      "number": 4,
+      "alt": "Practice a little at a time, then explain your reasoning to someone else.",
+      "explanation": "Practice a little at a time, then explain your reasoning to someone else.\n\nBuild the ideas and see worked examples.\n\nUse the chapter and companion practice for another explanation.\n\nTutorial and lab\n\nWork with data, ask questions, and learn with peers.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-04-artwork.webp",
+      "thumb": "lecture01-assets/slide-04-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-05",
+      "title": "Treat your first impression as a guess",
+      "number": 5,
+      "alt": "Statistics helps us collect, summarize, interpret and communicate data.",
+      "explanation": "Statistics helps us collect, summarize, interpret and communicate data.\n\nA familiar claim\n\n“Music helps me focus.”\n\nEvidence we could collect\n\nGive both groups the same task. Record correct answers.\n\nBelief bias: a claim can seem more convincing when it fits what we already believe.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-05-artwork.webp",
+      "thumb": "lecture01-assets/slide-05-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-06",
+      "title": "Science looks for regularities",
+      "number": 6,
+      "alt": "A regularity is a recurring pattern. The lecture calls a dependable relationship a scientific law.",
+      "explanation": "A regularity is a recurring pattern. The lecture calls a dependable relationship a scientific law.\n\nWhat happens, and how often?\n\nWhich events tend to occur together?\n\nSearch for causes\n\nWhat changes when we change one condition?",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-06-artwork.webp",
+      "thumb": "lecture01-assets/slide-06-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-07",
+      "title": "A theory lets evidence challenge it",
+      "number": 7,
+      "alt": "A theory explains a pattern. It is falsifiable if evidence could count against it.",
+      "explanation": "A theory explains a pattern. It is falsifiable if evidence could count against it.\n\nWith the same task and setting, rested students will respond faster.\n\nWhat would count against it?\n\nA well-designed study repeatedly finds equal or slower responses after rest.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-07-artwork.webp",
+      "thumb": "lecture01-assets/slide-07-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-08",
+      "title": "Start with something you notice",
+      "number": 8,
+      "alt": "Optional textbook connection · Hypothetical juice investigation",
+      "explanation": "Optional textbook connection · Hypothetical juice investigation\n\nSome students leave more grapefruit juice in their glasses.\n\nWould students drink more if the juice tasted sweeter?\n\nServe equal amounts. Record millilitres consumed.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-08-artwork.webp",
+      "thumb": "lecture01-assets/slide-08-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-09",
+      "title": "How a question becomes evidence",
+      "number": 9,
+      "alt": "A surprising result can send you back to the question, the theory, or the measurement.",
+      "explanation": "Read from observation through question, hypothesis, measurement, and analysis. The return arrow matters: an ambiguous result may require a better measure or a revised explanation before collecting more evidence.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-09-artwork.webp",
+      "thumb": "lecture01-assets/slide-09-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-10",
+      "title": "How could we measure anxiety?",
+      "number": 10,
+      "alt": "A psychological construct is an idea we cannot observe directly, such as anxiety.",
+      "explanation": "A psychological construct is an idea we cannot observe directly, such as anxiety.\n\nChoose a rating from 0 to 10 before a quiz.\n\nRecord time spent avoiding the first practice question.\n\nAn operational definition specifies exactly how we measure or manipulate a variable.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-10-artwork.webp",
+      "thumb": "lecture01-assets/slide-10-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-11",
+      "title": "Variables have values and roles",
+      "number": 11,
+      "alt": "A variable can take different values across people, times or conditions.",
+      "explanation": "A variable can take different values across people, times or conditions.\n\nTV on or off\n\nIndependent variable or predictor\n\nA condition manipulated in an experiment or a variable used to predict.\n\nDependent variable or response\n\nThe measured outcome.\n\nAn outside influence. A confounding variable also varies with the predictor and affects the outcome.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-11-artwork.webp",
+      "thumb": "lecture01-assets/slide-11-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-12",
+      "title": "What does “calmer” mean in this study?",
+      "number": 12,
+      "alt": "The lecture reports 22 children with ADHD. What could “calmer” mean here?",
+      "explanation": "The lecture reports 22 children with ADHD. What could “calmer” mean here?\n\nFive minutes with an adult.\n\nFive minutes with a dog.\n\nHeart rate and blood pressure after the interactions.\n\nSomervil et al. (2009), as cited in the original lecture.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-12-artwork.webp",
+      "thumb": "lecture01-assets/slide-12-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-13",
+      "title": "Write the prediction in plain language",
+      "number": 13,
+      "alt": "A research hypothesis says what you expect to observe.",
+      "explanation": "A research hypothesis says what you expect to observe.\n\nWatching TV during a task will change reaction time.\n\nWatching TV during a task will make responses slower.\n\nOther lecture examples ask whether extroversion relates to school achievement or mnemonics affect exam performance.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-13-artwork.webp",
+      "thumb": "lecture01-assets/slide-13-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-14",
+      "title": "Can assessment weighting affect anxiety?",
+      "number": 14,
+      "alt": "Worksheet-inspired scenario · Hypothetical, with no findings asserted.",
+      "explanation": "Worksheet-inspired scenario · Hypothetical, with no findings asserted.\n\nChange the weights\n\nCompare course sections with different quiz weights.\n\nGive everyone the same anxiety survey at the same point.\n\nDefine the target\n\nStudents in a specified set of introductory statistics sections.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-14-artwork.webp",
+      "thumb": "lecture01-assets/slide-14-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-15",
+      "title": "Check 1 · What is the measured response?",
+      "number": 15,
+      "alt": "Check 1 · What is the measured response? Read the complete prompt in the explanation.",
+      "explanation": "Check 1 · What is the measured response?\n\nDifferent quiz weights are compared across introductory statistics sections.\n\nA. Each student’s anxiety survey score\n\nB. The quiz weight\n\nC. The section name\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-15-artwork.webp",
+      "thumb": "lecture01-assets/slide-15-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-16",
+      "title": "Answer · What is the measured response?",
+      "number": 16,
+      "alt": "A. Each student’s anxiety survey score.",
+      "explanation": "A. Each student’s anxiety survey score.\n\nThe same survey captures the outcome for every student. The quiz weight is what differs across the settings being compared. A section name identifies a group.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-16-artwork.webp",
+      "thumb": "lecture01-assets/slide-16-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-17",
+      "title": "A dataset keeps the measurements together",
+      "number": 17,
+      "alt": "Each raw score is one recorded value. Together the records form a dataset.",
+      "explanation": "Each raw score is one recorded value. Together the records form a dataset.\n\nStudent: A; Button-press time (ms): 240\n\nStudent: B; Button-press time (ms): 260\n\nStudent: C; Button-press time (ms): 260\n\nStudent: D; Button-press time (ms): 280",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-17-artwork.webp",
+      "thumb": "lecture01-assets/slide-17-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-18",
+      "title": "Three ways to describe four scores",
+      "number": 18,
+      "alt": "Descriptive statistics organize and summarize the observations we have.",
+      "explanation": "Descriptive statistics organize and summarize the observations we have.\n\nReaction time (ms) · One dot per student · Illustrative data\n\nMean 260 ms · Range 40 ms · 260 ms occurs twice",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-18-artwork.webp",
+      "thumb": "lecture01-assets/slide-18-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-19",
+      "title": "Calculate the mean and range",
+      "number": 19,
+      "alt": "Illustrative button-press times · 240, 260, 260 and 280 ms",
+      "explanation": "On the dot plot each point is one button-press time. Count both observations at 260 ms. Add 240 + 260 + 260 + 280 = 1,040 and divide by four for a mean of 260 ms. Subtract the smallest time from the largest for a range of 40 ms. The mean summarizes the set, while the range uses only its endpoints.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>mean</mi><mo>=</mo><mfrac><mrow><mn>240</mn><mo>+</mo><mn>260</mn><mo>+</mo><mn>260</mn><mo>+</mo><mn>280</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mn>260</mn></math>",
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>280</mn><mo>−</mo><mn>240</mn><mo>=</mo><mn>40</mn></math>"
+      ],
+      "artwork": "lecture01-assets/slide-19-artwork.webp",
+      "thumb": "lecture01-assets/slide-19-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-20",
+      "title": "Pick a sample. Then reason back.",
+      "number": 20,
+      "alt": "Inferential statistics use sample data to learn about a population, with uncertainty.",
+      "explanation": "The population is the group the research question concerns. The sample is the set of observations actually measured. A population quantity is a parameter and a sample quantity is a statistic. The move from sample back to population requires a defensible sampling and inference plan.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-20-artwork.webp",
+      "thumb": "lecture01-assets/slide-20-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-21",
+      "title": "Same kind of summary, different group",
+      "number": 21,
+      "alt": "A statistic is a numerical characteristic of a sample. A parameter is a numerical characteristic of a population.",
+      "explanation": "A statistic is a numerical characteristic of a sample. A parameter is a numerical characteristic of a population.\n\nQuantity: Number of students; Population: N; Sample: n = 4\n\nQuantity: Mean reaction time; Population: μ (usually unknown); Sample: X̄ = 260 ms",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-21-artwork.webp",
+      "thumb": "lecture01-assets/slide-21-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-22",
+      "title": "Check 2 · Who is in the population?",
+      "number": 22,
+      "alt": "Check 2 · Who is in the population? Read the complete prompt in the explanation.",
+      "explanation": "Check 2 · Who is in the population?\n\nFour students are measured to learn about students enrolled at one university this term.\n\nA. Students at every university\n\nB. The four measured students\n\nC. All students enrolled at that university this term\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-22-artwork.webp",
+      "thumb": "lecture01-assets/slide-22-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-23",
+      "title": "Answer · Who is in the population?",
+      "number": 23,
+      "alt": "C. All students enrolled at that university this term.",
+      "explanation": "C. All students enrolled at that university this term.\n\nThe research question defines the group we want to understand. The four measured students are the sample drawn from that group.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-23-artwork.webp",
+      "thumb": "lecture01-assets/slide-23-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-24",
+      "title": "Turn the question into a statement about μ",
+      "number": 24,
+      "alt": "Historical lecture benchmark · Average button-press reaction time of 262 ms.",
+      "explanation": "Historical lecture benchmark · Average button-press reaction time of 262 ms.\n\nTV during the task changes reaction time.\n\nA claim about a parameter: μTV ≠ 262 ms, where μTV is the population mean with TV.\n\nCompare like with like\n\nWord recall and button-press time measure different things.\n\nLimit of the claim\n\nA difference from 262 ms alone cannot establish a TV effect.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-24-artwork.webp",
+      "thumb": "lecture01-assets/slide-24-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-25",
+      "title": "What changes across three designs?",
+      "number": 25,
+      "alt": "Same research question · Is TV exposure related to reaction time?",
+      "explanation": "Same research question · Is TV exposure related to reaction time?\n\nTV / no TV\n\nRecruit; randomly assign TV or no TV.\n\nMeasure the same button-press task.\n\nCan support a causal claim with a fair comparison.\n\nRecruit from existing TV and no-TV routines.\n\nGive both groups the same task.\n\nCompare groups; other differences may explain the result.\n\nRecruit and record each person’s usual TV exposure.\n\nPair exposure and reaction time for each person.\n\nEstimate association; several explanations remain.\n\nTrue experiment: manipulation + random assignment + comparison/control.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-25-artwork.webp",
+      "thumb": "lecture01-assets/slide-25-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-26",
+      "title": "Sampling and assignment",
+      "number": 26,
+      "alt": "Selection determines who enters. Assignment determines which condition they receive.",
+      "explanation": "Read the two processes in order. Sampling determines who enters the study and can support generalization to the target group. Assignment determines which condition the recruited participants receive and can support a causal comparison. A study can randomly assign volunteers without randomly sampling the target population.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-26-artwork.webp",
+      "thumb": "lecture01-assets/slide-26-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-27",
+      "title": "Comparing existing groups",
+      "number": 27,
+      "alt": "A quasi-experiment uses an experiment-like comparison or intervention but lacks one or more features of a true experiment.",
+      "explanation": "A quasi-experiment uses an experiment-like comparison or intervention but lacks one or more features of a true experiment.\n\nExisting TV routines\n\nStart with existing groups\n\nThe TV routine is a quasi-independent grouping variable.\n\nMeasure both groups\n\nKeep the button-press task comparable.\n\nOther differences between the groups may explain the result.\n\nCheck for manipulation, random assignment, and comparison/control.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-27-artwork.webp",
+      "thumb": "lecture01-assets/slide-27-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-28",
+      "title": "Could sleep explain the association?",
+      "number": 28,
+      "alt": "Two hypothetical paths · Either would need evidence of its own.",
+      "explanation": "Two hypothetical paths · Either would need evidence of its own.\n\nSleep habits affect TV exposure and reaction time.\n\nTV exposure ← Sleep habits → Reaction time\n\nTV exposure changes sleep, which then affects reaction time.\n\nTV exposure → Sleep changes → Reaction time",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-28-artwork.webp",
+      "thumb": "lecture01-assets/slide-28-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-29",
+      "title": "Check 3 · Which action assigns by chance?",
+      "number": 29,
+      "alt": "Check 3 · Which action assigns by chance? Read the complete prompt in the explanation.",
+      "explanation": "Check 3 · Which action assigns by chance?\n\nThe investigator already has 20 volunteers.\n\nA. Invite a random list of university students\n\nB. Flip a coin for each volunteer’s TV or no-TV condition\n\nC. Record the volunteers’ existing TV routines\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-29-artwork.webp",
+      "thumb": "lecture01-assets/slide-29-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-30",
+      "title": "Answer · Which action assigns by chance?",
+      "number": 30,
+      "alt": "B. Flip a coin to choose each volunteer’s condition.",
+      "explanation": "B. Flip a coin to choose each volunteer’s condition.\n\nAssignment happens after recruitment and sets the condition. A randomly chosen invitation list concerns selection. Recording a routine is observational.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-30-artwork.webp",
+      "thumb": "lecture01-assets/slide-30-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-31",
+      "title": "Why can a sample look different?",
+      "number": 31,
+      "alt": "A representative sample reflects the population on features that matter to the question.",
+      "explanation": "A representative sample reflects the population on features that matter to the question.\n\n■ Marked shirt = club member\n\nRandom draw A\n\nDifferent by chance\n\nRandom draw B\n\nRecruit from one club\n\nSampling error: chance variation. Sampling bias: a systematic distortion from selection.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-31-artwork.webp",
+      "thumb": "lecture01-assets/slide-31-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-32",
+      "title": "A shorter window can change the story",
+      "number": 32,
+      "alt": "Illustrative index · The two graphs use the same observations where the years overlap.",
+      "explanation": "Illustrative index · The two graphs use the same observations where the years overlap.\n\nIllustrative index by year",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-32-artwork.webp",
+      "thumb": "lecture01-assets/slide-32-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-33",
+      "title": "Same values, different vertical scales",
+      "number": 33,
+      "alt": "Illustrative production index. A is 98 and B is 100.",
+      "explanation": "The bars have the same values, 98 and 100. The zero-baseline panel displays their two-point gap against the whole scale. The 96-baseline panel shows heights of 2 and 4, making the difference look much larger. Read tick marks before interpreting bar lengths.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-33-artwork.webp",
+      "thumb": "lecture01-assets/slide-33-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-34",
+      "title": "Check 4 · Did the numerical gap change?",
+      "number": 34,
+      "alt": "Check 4 · Did the numerical gap change? Read the complete prompt in the explanation.",
+      "explanation": "Check 4 · Did the numerical gap change?\n\nValues remain 98 and 100. The second chart starts at 96.\n\nTrue or false: The numerical difference is larger in the second chart.\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-34-artwork.webp",
+      "thumb": "lecture01-assets/slide-34-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-35",
+      "title": "Answer · Did the numerical gap change?",
+      "number": 35,
+      "alt": "False. 100 − 98 = 2 index points on either chart.",
+      "explanation": "False. 100 − 98 = 2 index points on either chart.\n\nFrom 96 the visible lengths are 2 and 4. They look very different even though the same two original values are plotted.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-35-artwork.webp",
+      "thumb": "lecture01-assets/slide-35-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-36",
+      "title": "A correct calculation can mislead",
+      "number": 36,
+      "alt": "Does IQ relate to school performance? Several explanations deserve a fair test.",
+      "explanation": "Does IQ relate to school performance? Several explanations deserve a fair test.\n\nWhich IQ measure and which school outcome?\n\nCould prior instruction or access to resources relate to both?\n\nState the design, the measures, and the uncertainty.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-36-artwork.webp",
+      "thumb": "lecture01-assets/slide-36-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-37",
+      "title": "Order of operations tells you what to do next",
+      "number": 37,
+      "alt": "PEDMAS or BEDMAS is a reading order for calculations.",
+      "explanation": "PEDMAS or BEDMAS is a reading order for calculations.\n\nParentheses or brackets\n\nMultiplication and division · left to right\n\nAddition and subtraction · left to right",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-37-artwork.webp",
+      "thumb": "lecture01-assets/slide-37-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-38",
+      "title": "Work inside the numerator first",
+      "number": 38,
+      "alt": "The fraction bar groups the entire numerator.",
+      "explanation": "The fraction bar groups the entire numerator. Square 10, multiply by 3, then add 75. The numerator is 375. Divide that completed result by 150 to get 2.5.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-38-artwork.webp",
+      "thumb": "lecture01-assets/slide-38-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-39",
+      "title": "Adding too early changes the problem",
+      "number": 39,
+      "alt": "The intended numerator uses 10² × 3 + 75.",
+      "explanation": "The intended numerator uses 10² × 3 + 75. Grouping 3 + 75 first changes the operation to 10² × 78, giving 52 after division instead of 2.5.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-39-artwork.webp",
+      "thumb": "lecture01-assets/slide-39-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-40",
+      "title": "Brackets tell you what belongs together",
+      "number": 40,
+      "alt": "Evaluate [(15 × 2) − (5 + 7)] ÷ 6.",
+      "explanation": "Evaluate [(15 × 2) − (5 + 7)] ÷ 6.\n\n15 × 2 = 30 and 5 + 7 = 12\n\n[30 − 12] = 18\n\n18 ÷ 6 = 3",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-40-artwork.webp",
+      "thumb": "lecture01-assets/slide-40-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-41",
+      "title": "Absolute value is distance from zero",
+      "number": 41,
+      "alt": "A distance is nonnegative, even when the starting number is negative.",
+      "explanation": "A distance is nonnegative, even when the starting number is negative.\n\n|−4| = 4 |4| = 4 |−39| = 39",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-41-artwork.webp",
+      "thumb": "lecture01-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "An inequality compares positions",
+      "number": 42,
+      "alt": "A value farther right on the number line is greater.",
+      "explanation": "A value farther right on the number line is greater.\n\n−21 < 21 10 > 9 5 ≤ 5 5 ≥ 5\n\n≤ and ≥ include equality.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-42-artwork.webp",
+      "thumb": "lecture01-assets/slide-42-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-43",
+      "title": "Make the pieces the same size",
+      "number": 43,
+      "alt": "Start with 1/3 + 1/9 − 1/27. Rewrite each fraction in twenty-sevenths.",
+      "explanation": "Start with 1/3 + 1/9 − 1/27. Rewrite each fraction in twenty-sevenths.\n\n1/3 = 9/27\n\n1/9 = 3/27\n\n(9 + 3 − 1)/27 = 11/27 ≈ 0.407 ≈ 40.7%",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-43-artwork.webp",
+      "thumb": "lecture01-assets/slide-43-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-44",
+      "title": "The signs tell you the direction",
+      "number": 44,
+      "alt": "For nonzero factors, matching signs give a positive product and different signs give a negative product.",
+      "explanation": "For nonzero factors, matching signs give a positive product and different signs give a negative product.\n\nIf either factor is zero, the product is zero.\n\nExample: 3 × 2; Result: 6; Pattern: Same signs\n\nExample: (−3) × 2; Result: −6; Pattern: Different signs\n\nExample: 3 × (−2); Result: −6; Pattern: Different signs\n\nExample: (−3) × (−2); Result: 6; Pattern: Same signs",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-44-artwork.webp",
+      "thumb": "lecture01-assets/slide-44-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-45",
+      "title": "Keep both sides in balance",
+      "number": 45,
+      "alt": "Solve 15x + 10 = 40. The goal is to find one x.",
+      "explanation": "Solve 15x + 10 = 40. The goal is to find one x.\n\n15x + 10\n\n−10 on both sides\n\n15x + 10 − 10 = 40 − 10\n\n15x = 30\n\n15x ÷ 15 = 30 ÷ 15\n\nx = 2\n\nCheck · 15 × 2 + 10 = 40",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-45-artwork.webp",
+      "thumb": "lecture01-assets/slide-45-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-46",
+      "title": "A square turns a side length into area",
+      "number": 46,
+      "alt": "Three rows of three make nine squares. The principal square root reverses the area calculation.",
+      "explanation": "Three rows of three make nine squares. The principal square root reverses the area calculation.\n\n3² = 9\n\n√9 = 3\n\n3⁴ = 81",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-46-artwork.webp",
+      "thumb": "lecture01-assets/slide-46-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-47",
+      "title": "Check 5 · What is 18 ÷ 3 × 2?",
+      "number": 47,
+      "alt": "Check 5 · What is 18 ÷ 3 × 2? Read the complete prompt in the explanation.",
+      "explanation": "Check 5 · What is 18 ÷ 3 × 2?\n\nThe expression has no brackets.\n\nA. 12\n\nB. 3\n\nC. 27\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-47-artwork.webp",
+      "thumb": "lecture01-assets/slide-47-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-48",
+      "title": "Answer · What is 18 ÷ 3 × 2?",
+      "number": 48,
+      "alt": "A. 18 ÷ 3 × 2 = 6 × 2 = 12.",
+      "explanation": "A. 18 ÷ 3 × 2 = 6 × 2 = 12.\n\nDivision and multiplication share precedence. Work left to right. Multiplying first answers 18 ÷ (3 × 2) = 3, a different expression.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-48-artwork.webp",
+      "thumb": "lecture01-assets/slide-48-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-49",
+      "title": "Read every part of the summation sign",
+      "number": 49,
+      "alt": "General notation · The upper limit n is the number of observations.",
+      "explanation": "The large sigma tells you to add. The index i labels a row. The lower and upper limits specify the rows to include, and the expression to the right specifies what to add from each row. Changing a limit changes the included rows without changing the dataset.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub></math>"
+      ],
+      "artwork": "lecture01-assets/slide-49-artwork.webp",
+      "thumb": "lecture01-assets/slide-49-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-50",
+      "title": "Sigma is a compact instruction to add",
+      "number": 50,
+      "alt": "The three rows assign indices 1, 2 and 3 to the values 1, 5 and 10.",
+      "explanation": "The three rows assign indices 1, 2 and 3 to the values 1, 5 and 10. The lower limit of the sum is i = 1 and the upper limit is 3. Include both endpoints, so the sum is 1 + 5 + 10 = 16.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>3</mn></munderover><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mn>1</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>16</mn></math>"
+      ],
+      "artwork": "lecture01-assets/slide-50-artwork.webp",
+      "thumb": "lecture01-assets/slide-50-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-51",
+      "title": "A new start index selects fewer rows",
+      "number": 51,
+      "alt": "The dataset still has the same three values, 1, 5 and 10.",
+      "explanation": "The dataset still has the same three values, 1, 5 and 10. The lower limit moves from i = 1 to i = 2 and the upper limit stays at 3. Skip the first row; sum the observations in rows 2 and 3 to get 5 + 10 = 15.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>2</mn></mrow><mn>3</mn></munderover><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mn>5</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>15</mn></math>"
+      ],
+      "artwork": "lecture01-assets/slide-51-artwork.webp",
+      "thumb": "lecture01-assets/slide-51-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-52",
+      "title": "Do we add 2 once or to each score?",
+      "number": 52,
+      "alt": "Write parentheses so readers can see the scope of the summation.",
+      "explanation": "The parentheses place the +2 inside the summation, so add it once per included row. Outside the sum, add 2 only once. In this example 1 + 5 + 10 = 16, so adding 2 to three rows gives 22 while adding it once gives 18.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-52-artwork.webp",
+      "thumb": "lecture01-assets/slide-52-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-53",
+      "title": "Check 6 · Which values get the +2?",
+      "number": 53,
+      "alt": "Check 6 · Which values get the +2? Read the complete prompt in the explanation.",
+      "explanation": "Check 6 · Which values get the +2?\n\nFor X = (1, 5, 10), sum (xᵢ + 2) from i = 2 to i = 3.\n\nA. 17\n\nB. 22\n\nC. 19\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>2</mn></mrow><mn>3</mn></munderover><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><mn>2</mn><mo>)</mo></math>"
+      ],
+      "artwork": "lecture01-assets/slide-53-artwork.webp",
+      "thumb": "lecture01-assets/slide-53-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-54",
+      "title": "Answer · Which values get the +2?",
+      "number": 54,
+      "alt": "C. (5 + 2) + (10 + 2) = 7 + 12 = 19.",
+      "explanation": "C. (5 + 2) + (10 + 2) = 7 + 12 = 19.\n\nThe limits skip x₁ = 1. The parentheses put 2 inside each included term. Adding 2 only after summing the selected scores would give 17.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-54-artwork.webp",
+      "thumb": "lecture01-assets/slide-54-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-55",
+      "title": "Build a table for paired observations",
+      "number": 55,
+      "alt": "Original practice data · Keep X and Y from the same person on one row.",
+      "explanation": "Original practice data · Keep X and Y from the same person on one row.\n\nRead across for paired scores. Add down for column totals.\n\ni: 1; X: 2; Y: 1\n\ni: 2; X: 4; Y: 3\n\ni: 3; X: 1; Y: 2\n\ni: 4; X: 5; Y: 4",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-55-artwork.webp",
+      "thumb": "lecture01-assets/slide-55-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-56",
+      "title": "Calculate row by row before summing",
+      "number": 56,
+      "alt": "Compare the columns one row at a time.",
+      "explanation": "Compare the columns one row at a time. Pair the X and Y entries from the same observation before calculating the sum, difference or product for that row. Add the completed entries down the requested column.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-56-artwork.webp",
+      "thumb": "lecture01-assets/slide-56-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-57",
+      "title": "A sum of squares differs from a squared sum",
+      "number": 57,
+      "alt": "Original practice data · X = (2, 4, 1, 5).",
+      "explanation": "The left panel squares each of 2, 4, 1 and 5 before adding 4 + 16 + 1 + 25 = 46. The right panel adds the raw values first and then squares 12 to get 144. Follow the grouping of the exponent to choose the calculation.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>4</mn><mo>+</mo><mn>16</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>46</mn></math>",
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mo>(</mo><mn>2</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>5</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>144</mn></math>"
+      ],
+      "artwork": "lecture01-assets/slide-57-artwork.webp",
+      "thumb": "lecture01-assets/slide-57-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-58",
+      "title": "Three ways to square paired data",
+      "number": 58,
+      "alt": "Additional worked example · Same four pairs. Their row totals are 3, 7, 3 and 9.",
+      "explanation": "Additional worked example · Same four pairs. Their row totals are 3, 7, 3 and 9.\n\nAdd then square per row\n\nΣ(xᵢ + yᵢ)² = 9 + 49 + 9 + 81 = 148\n\nSquare each score first\n\nΣxᵢ² + Σyᵢ² = 46 + 30 = 76\n\nSquare the grand total\n\n(Σ(xᵢ + yᵢ))² = 22² = 484",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-58-artwork.webp",
+      "thumb": "lecture01-assets/slide-58-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-59",
+      "title": "Pair first or add separately?",
+      "number": 59,
+      "alt": "Original practice data · Use rows 2–4 for the paired calculation.",
+      "explanation": "Original practice data · Use rows 2–4 for the paired calculation.\n\nΣxᵢyᵢ = 4×3 + 1×2 + 5×4 = 34\n\nAdd separately first\n\n(Σxᵢ)(Σyᵢ) = (4+1+5)(3+2+4) = 90",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-59-artwork.webp",
+      "thumb": "lecture01-assets/slide-59-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-60",
+      "title": "Read the limits on each separate sum",
+      "number": 60,
+      "alt": "Each summation sign has its own interval of indices.",
+      "explanation": "Each summation sign has its own interval of indices. Read the lower and upper limit for the first sum, compute that total, and then repeat for the second sum. Combine the two totals only after the selected rows in each sum have been counted.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-60-artwork.webp",
+      "thumb": "lecture01-assets/slide-60-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-61",
+      "title": "A constant multiplier can move outside Σ",
+      "number": 61,
+      "alt": "Original practice data · Both expressions use all four X scores.",
+      "explanation": "Original practice data · Both expressions use all four X scores.\n\nMultiply within rows\n\n2×2 + 2×4 + 2×1 + 2×5 = 24\n\nFactor the multiplier\n\n2(2 + 4 + 1 + 5) = 2 × 12 = 24\n\nSum the pair totals\n\nΣ(xᵢ + yᵢ) = 12 + 10 = 22\n\nSum the differences\n\nΣ(xᵢ − yᵢ) = 12 − 10 = 2",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-61-artwork.webp",
+      "thumb": "lecture01-assets/slide-61-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-62",
+      "title": "Check 7 · Which operation comes first?",
+      "number": 62,
+      "alt": "Check 7 · Which operation comes first? Read the complete prompt in the explanation.",
+      "explanation": "Check 7 · Which operation comes first?\n\nFor X = (2, 4, 1, 5), calculate Σxᵢ² for i = 1 through 3.\n\nA. 46\n\nB. 21\n\nC. 49\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>3</mn></munderover><msup><msub><mi>x</mi><mi>i</mi></msub><mn>2</mn></msup></math>"
+      ],
+      "artwork": "lecture01-assets/slide-62-artwork.webp",
+      "thumb": "lecture01-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "Answer · Which operation comes first?",
+      "number": 63,
+      "alt": "B. 2² + 4² + 1² = 4 + 16 + 1 = 21.",
+      "explanation": "B. 2² + 4² + 1² = 4 + 16 + 1 = 21.\n\nThe exponent applies to each selected score. Including the fourth score gives 46. Squaring the sum of the first three scores gives 49.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-63-artwork.webp",
+      "thumb": "lecture01-assets/slide-63-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-64",
+      "title": "A claim is only as good as its evidence",
+      "number": 64,
+      "alt": "Follow the links and ask where uncertainty enters.",
+      "explanation": "Follow the links and ask where uncertainty enters.\n\n↶ New evidence can revise an earlier step.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-64-artwork.webp",
+      "thumb": "lecture01-assets/slide-64-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-65",
+      "title": "Plan a fair music comparison",
+      "number": 65,
+      "alt": "Hypothetical investigation · Does background music change attention-task performance?",
+      "explanation": "Hypothetical investigation · Does background music change attention-task performance?\n\nMean correct scores differ between music and silence.\n\nSame 10-item task. Count correct answers under each listening condition.\n\nRecruit and allocate\n\nSix volunteers. Randomly allocate three to each condition.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-65-artwork.webp",
+      "thumb": "lecture01-assets/slide-65-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-66",
+      "title": "Compare the observed scores",
+      "number": 66,
+      "alt": "Synthetic data · Six volunteers completed the same task.",
+      "explanation": "Synthetic data · Six volunteers completed the same task.\n\nMusic · 3 volunteers\n\n(5 + 7 + 9) ÷ 3 = 7 correct\n\nSilence · 3 volunteers\n\n(6 + 8 + 10) ÷ 3 = 8 correct\n\n8 − 7 = 1 correct item",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-66-artwork.webp",
+      "thumb": "lecture01-assets/slide-66-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-67",
+      "title": "Check 8 · What does the music study show?",
+      "number": 67,
+      "alt": "Check 8 · What does the music study show? Read the complete prompt in the explanation.",
+      "explanation": "Check 8 · What does the music study show?\n\nSix volunteers were randomly assigned. Music averaged 7 correct and silence averaged 8.\n\nA. Silence scored one item higher in this sample.\n\nB. Volunteers were a random sample of all students.\n\nC. Music always harms concentration.\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-67-artwork.webp",
+      "thumb": "lecture01-assets/slide-67-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-68",
+      "title": "Answer · What does the music study show?",
+      "number": 68,
+      "alt": "A. Silence scored one item higher in this sample.",
+      "explanation": "A. Silence scored one item higher in this sample.\n\n8 − 7 = 1 correct item. Random assignment helps the comparison, while six volunteers from one task leave uncertainty about the population.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-68-artwork.webp",
+      "thumb": "lecture01-assets/slide-68-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-69",
+      "title": "Math reference · Numbers and equations",
+      "number": 69,
+      "alt": "Choose the rule that matches the symbol or operation.",
+      "explanation": "Choose the rule that matches the symbol or operation.\n\nInequalities compare values. ≤ and ≥ also allow equality.\n\nAbsolute value measures distance from zero.\n\nNonzero factors: same signs give +; different signs give −. Any factor of 0 gives 0.\n\nTo solve an equation, do the same operation on both sides.\n\nPowers multiply repeated factors. √ gives the principal root.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-69-artwork.webp",
+      "thumb": "lecture01-assets/slide-69-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-70",
+      "title": "Keep this math reference nearby",
+      "number": 70,
+      "alt": "Decide what the symbols ask for before reaching for a calculator.",
+      "explanation": "Decide what the symbols ask for before reaching for a calculator.\n\nWhen you see…: Grouped expressions and powers; Start by…: Work inside groups, then apply exponents.\n\nWhen you see…: × and ÷, then + and −; Start by…: Work left to right within each precedence level.\n\nWhen you see…: Fractions being added or subtracted; Start by…: Find a common denominator.\n\nWhen you see…: Vertical bars or a square root; Start by…: Read distance from zero or the principal root.\n\nWhen you see…: Σ with limits and parentheses; Start by…: Select rows, act within each term, then add.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-70-artwork.webp",
+      "thumb": "lecture01-assets/slide-70-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-71",
+      "title": "Check 9 · Two calculations, two checks",
+      "number": 71,
+      "alt": "Check 9 · Two calculations, two checks Read the complete prompt in the explanation.",
+      "explanation": "Check 9 · Two calculations, two checks\n\nCalculate 1/2 − 1/4 and solve 4x + 3 = 15.\n\nShow how you make equal-sized fraction pieces.\n\nCheck the equation by substituting your answer.\n\nThink first. Then explain your reasoning.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-71-artwork.webp",
+      "thumb": "lecture01-assets/slide-71-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-72",
+      "title": "Answer · Two calculations, two checks",
+      "number": 72,
+      "alt": "1/2 − 1/4 = 2/4 − 1/4 = 1/4 = 25%.",
+      "explanation": "1/2 − 1/4 = 2/4 − 1/4 = 1/4 = 25%.\n\n4x + 3 = 15 → 4x = 12 → x = 3. Check: 4 × 3 + 3 = 15. Subtract 3 on both sides before dividing by 4.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-72-artwork.webp",
+      "thumb": "lecture01-assets/slide-72-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-73",
+      "title": "Optional preview · Raw scores to frequencies",
+      "number": 73,
+      "alt": "Illustrative quiz scores · 1, 2, 2, 3, 3, 3, 4, 4, 5",
+      "explanation": "Illustrative quiz scores · 1, 2, 2, 3, 3, 3, 4, 4, 5\n\nX: quiz score · Y: frequency (count)\n\nEach interval is one score unit wide. Adjacent intervals share a boundary, so the bars touch.\n\nInterval: [0.5, 1.5); Frequency: 1\n\nInterval: [1.5, 2.5); Frequency: 2\n\nInterval: [2.5, 3.5); Frequency: 3\n\nInterval: [3.5, 4.5); Frequency: 2\n\nInterval: [4.5, 5.5); Frequency: 1",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-73-artwork.webp",
+      "thumb": "lecture01-assets/slide-73-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-74",
+      "title": "What you can do after Lecture 01",
+      "number": 74,
+      "alt": "Use the concept map and these capabilities to plan practice.",
+      "explanation": "Use the concept map and these capabilities to plan practice.\n\nExplain how a research claim becomes a measurement plan.\n\nIdentify what variables and research designs can tell you.\n\nDescribe a sample and qualify conclusions about a population.\n\nRead and calculate indexed sums with the correct scope.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-74-artwork.webp",
+      "thumb": "lecture01-assets/slide-74-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-75",
+      "title": "Practice before the next lecture",
+      "number": 75,
+      "alt": "Attempt the questions, then explain your reasoning in the tutorial.",
+      "explanation": "Attempt the questions, then explain your reasoning in the tutorial.\n\nComplete the Lecture 1 worksheet.\n\nPrivitera Ch. 1 · Learning Checks 1 and 2.\n\nEnd of Ch. 1 · Questions 1–5, 14, 20, and 31.\n\nAppendix A · Read A.1–A.11 and try questions 3–5 in each section.\n\nNext · Data types (Ch. 1.4–1.6) and graphs (Ch. 2).",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-75-artwork.webp",
+      "thumb": "lecture01-assets/slide-75-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-80",
+      "title": "References",
+      "number": 76,
+      "alt": "Supplementary learning resource adapted from the original PSYC210 course materials.",
+      "explanation": "Supplementary learning resource adapted from the original PSYC210 course materials.\n\nPrivitera, G. J. (2018). Essential statistics for the behavioral sciences (2nd ed.). SAGE.\n\nSigal, M. (2026, September 14). PSYC210: Introduction to data analysis. Lecture 1: Introductions [Lecture slides and annotated slides]. Simon Fraser University.\n\nSigal, M. (2026). PSYC210 Lecture 1 worksheet [Course worksheet]. Simon Fraser University.\n\nPSYC210 tutorials: Summation operator [Course handout]. (2026). Simon Fraser University.\n\nPSYC210 tutorials: Frequency tables and histograms [Course handout]. (2026). Simon Fraser University.",
+      "keywords": "",
+      "artwork": "lecture01-assets/slide-80-artwork.webp",
+      "thumb": "lecture01-assets/slide-80-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "releaseStatus": "public-v1.0",
+  "pdf": "pdf/lecture01-student.pdf"
+}

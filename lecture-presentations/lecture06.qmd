@@ -1,0 +1,26 @@
+---
+title: "Lecture 06 — Hypothesis Testing"
+toc: false
+page-layout: full
+css: viewer.css
+---
+
+```{=html}
+<div class="lecture-viewer" id="lecture-viewer"><p role="status">Loading presentation…</p></div>
+<script type="module">
+import {mount} from "./viewer.js";
+const viewer = document.getElementById("lecture-viewer");
+try {
+  const response = await fetch("./lecture06-assets/manifest.json");
+  if (!response.ok) throw new Error(response.statusText);
+  mount(viewer, await response.json());
+} catch (error) {
+  viewer.textContent = "The presentation could not load. Reload the page or contact the course team.";
+  console.error(error);
+}
+</script>
+```
+
+::: {.lv-resources}
+[Study Guide](../study-guides/week06-hypothesis-testing.qmd) · [Practice Questions](../study-guides/week06-hypothesis-testing.qmd#assignment-style-practice)
+:::

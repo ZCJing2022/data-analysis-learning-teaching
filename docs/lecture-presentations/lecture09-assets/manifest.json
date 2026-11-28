@@ -1,0 +1,992 @@
+{
+  "number": 9,
+  "title": "Correlation",
+  "version": "Final locked Lecture 09",
+  "studyGuide": "../study-guides/week09-correlation.html",
+  "practice": "../study-guides/week09-correlation.html#assignment-style-practice",
+  "slideCount": 79,
+  "sections": [
+    {
+      "title": "Reading paired data",
+      "start": 1
+    },
+    {
+      "title": "Covariance and Pearson r",
+      "start": 13
+    },
+    {
+      "title": "Inference and interpretation",
+      "start": 29
+    },
+    {
+      "title": "Ranks and binary coefficients",
+      "start": 58
+    },
+    {
+      "title": "Scientific reporting and prediction",
+      "start": 73
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "Correlation!",
+      "number": 1,
+      "alt": "Read the four plotted points from left to right. Each dot represents two measurements from one observation. The overall pattern rises.",
+      "explanation": "Read the four plotted points from left to right. Each dot represents two measurements from one observation. The overall pattern rises.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-01-artwork.webp",
+      "thumb": "lecture09-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "What you will be able to do",
+      "number": 2,
+      "alt": "Start with the scatterplot, then describe its direction, strength and form. From there, choose a coefficient and decide what kind of inference the design supports.",
+      "explanation": "Start with the scatterplot, then describe its direction, strength and form. From there, choose a coefficient and decide what kind of inference the design supports.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-02-artwork.webp",
+      "thumb": "lecture09-assets/slide-02-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-03",
+      "title": "From group comparisons to relationships",
+      "number": 3,
+      "alt": "A paired t test reduces each pair to a difference on a comparable scale. Correlation keeps both measurements and asks how they vary together.",
+      "explanation": "A paired t test reduces each pair to a difference on a comparable scale. Correlation keeps both measurements and asks how they vary together.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-03-artwork.webp",
+      "thumb": "lecture09-assets/slide-03-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-04",
+      "title": "How do two measurements vary together?",
+      "number": 4,
+      "alt": "The graphic contrasts a before-and-after comparison with two different measurements taken together. Practice time and quiz score can form a pair even though subtracting them would have little meaning.",
+      "explanation": "The graphic contrasts a before-and-after comparison with two different measurements taken together. Practice time and quiz score can form a pair even though subtracting them would have little meaning.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-04-artwork.webp",
+      "thumb": "lecture09-assets/slide-04-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-05",
+      "title": "One row becomes one point",
+      "number": 5,
+      "alt": "Choose one row and use its X value as the horizontal coordinate and its Y value as the vertical coordinate. Keep the two measurements from the same row together.",
+      "explanation": "Choose one row and use its X value as the horizontal coordinate and its Y value as the vertical coordinate. Keep the two measurements from the same row together.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-05-artwork.webp",
+      "thumb": "lecture09-assets/slide-05-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-06",
+      "title": "Which point represents Hogarth’s row X = 5 and Y = 10?",
+      "number": 6,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. (10,5)\n\nB. (5,10)\n\nC. Two points, one for each value",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-06-artwork.webp",
+      "thumb": "lecture09-assets/slide-06-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-07",
+      "title": "Answer B",
+      "number": 7,
+      "alt": "Hogarth’s point is (5, 10). Switching the axes would put it at (10, 5), a different location.",
+      "explanation": "Hogarth’s point is (5, 10). Switching the axes would put it at (10, 5), a different location.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-07-artwork.webp",
+      "thumb": "lecture09-assets/slide-07-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-08",
+      "title": "Regression toward the mean is an average tendency",
+      "number": 8,
+      "alt": "A very high or low first measurement often has a less extreme companion measurement on average when the association is imperfect. The pattern describes an average across observations.",
+      "explanation": "A very high or low first measurement often has a less extreme companion measurement on average when the association is imperfect. The pattern describes an average across observations.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-08-artwork.webp",
+      "preview": "lecture09-assets/slide-08-preview.webp",
+      "thumb": "lecture09-assets/slide-08-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-09",
+      "title": "Read direction, strength and form",
+      "number": 9,
+      "alt": "Read direction from the tilt, linear strength from clustering around a line, and form from the shape of the cloud.",
+      "explanation": "Read direction from the tilt, linear strength from clustering around a line, and form from the shape of the cloud.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-09-artwork.webp",
+      "preview": "lecture09-assets/slide-09-preview.webp",
+      "thumb": "lecture09-assets/slide-09-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-10",
+      "title": "Slope is not correlation strength",
+      "number": 10,
+      "alt": "The steepness of a fitted line depends on the measurement units. The two panels illustrate how a different vertical scale can preserve the same linear tightness.",
+      "explanation": "The steepness of a fitted line depends on the measurement units. The two panels illustrate how a different vertical scale can preserve the same linear tightness.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-10-artwork.webp",
+      "preview": "lecture09-assets/slide-10-preview.webp",
+      "thumb": "lecture09-assets/slide-10-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-11",
+      "title": "A positive rescaling makes a line three times steeper. What happens to r?",
+      "number": 11,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. It triples\n\nB. It reverses sign\n\nC. It is unchanged",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-11-artwork.webp",
+      "thumb": "lecture09-assets/slide-11-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-12",
+      "title": "Answer C",
+      "number": 12,
+      "alt": "The line becomes steeper and Pearson’s r stays the same. The scaling multiplies both the covariance and the vertical standard deviation by the same positive factor.",
+      "explanation": "The line becomes steeper and Pearson’s r stays the same. The scaling multiplies both the covariance and the vertical standard deviation by the same positive factor.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-12-artwork.webp",
+      "thumb": "lecture09-assets/slide-12-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-13",
+      "title": "From variance to covariance",
+      "number": 13,
+      "alt": "Variance uses squared deviations of one variable. Covariance uses a product of deviations from two variables on the same row.",
+      "explanation": "Variance uses squared deviations of one variable. Covariance uses a product of deviations from two variables on the same row.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-13-artwork.webp",
+      "thumb": "lecture09-assets/slide-13-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-14",
+      "title": "Deviation signs determine the contribution",
+      "number": 14,
+      "alt": "A scatterplot with horizontal and vertical mean lines uses quadrant placement to show positive and negative cross-products.",
+      "explanation": "The horizontal axis is X and the vertical axis is Y. The mean lines split the plot into four quadrants. For each point, subtract the X mean from its horizontal coordinate and subtract the Y mean from its vertical coordinate. Multiplying the two signed deviations produces a positive value in the upper right and lower left, and a negative value in the other two quadrants. A point on either mean line contributes zero.",
+      "keywords": "signed cross products centered deviation covariance",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>SP</mi><mo>=</mo><mi>Σ</mi><mo>(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mover><mi>X</mi><mo>¯</mo></mover><mo>)</mo><mo>(</mo><msub><mi>Y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>Y</mi><mo>¯</mo></mover><mo>)</mo></math>"
+      ],
+      "artwork": "lecture09-assets/slide-14-artwork.webp",
+      "preview": "lecture09-assets/slide-14-preview.webp",
+      "thumb": "lecture09-assets/slide-14-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-15",
+      "title": "A pair falls below both means. What sign does its product have?",
+      "number": 15,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. Positive\n\nB. Negative\n\nC. Zero",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-15-artwork.webp",
+      "thumb": "lecture09-assets/slide-15-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-16",
+      "title": "Answer A",
+      "number": 16,
+      "alt": "A negative deviation multiplied by another negative deviation gives a positive product.",
+      "explanation": "A negative deviation multiplied by another negative deviation gives a positive product.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-16-artwork.webp",
+      "thumb": "lecture09-assets/slide-16-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-17",
+      "title": "Mya: a positive cross-product",
+      "number": 17,
+      "alt": "Mya’s X and Y values lie on the same side of their respective means. Her row therefore contributes a positive product.",
+      "explanation": "Locate Mya at (1, 3). The mean lines meet at (2.75, 5.5), so her horizontal deviation is −1.75 and her vertical deviation is −2.5. The highlighted rectangle has side lengths 1.75 and 2.5. Both deviations are negative, so the signed product is +4.375. The sign comes from the quadrant and the magnitude comes from the rectangle’s area.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mo>(</mo><mo>−</mo><mn>1.75</mn><mo>)</mo><mo>×</mo><mo>(</mo><mo>−</mo><mn>2.5</mn><mo>)</mo><mo>=</mo><mn>4.375</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-17-artwork.webp",
+      "preview": "lecture09-assets/slide-17-preview.webp",
+      "thumb": "lecture09-assets/slide-17-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-18",
+      "title": "Hogarth: a positive cross-product",
+      "number": 18,
+      "alt": "Hogarth lies above both means. Multiplying those two positive deviations gives another positive contribution.",
+      "explanation": "Locate Hogarth at (5, 10), above both mean lines. Subtract the means to get +2.25 and +4.5. Their product is +10.125. Hogarth and Mya both contribute positively, but Hogarth’s point is farther from both means and contributes a larger product.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>2.25</mn><mo>×</mo><mn>4.5</mn><mo>=</mo><mn>10.125</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-18-artwork.webp",
+      "preview": "lecture09-assets/slide-18-preview.webp",
+      "thumb": "lecture09-assets/slide-18-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-19",
+      "title": "Every pair contributes one signed product",
+      "number": 19,
+      "alt": "Compute and sum one signed cross-product for each pair. The products describe joint deviation from the two means.",
+      "explanation": "Read across each paired row. The signed products are 1.875, 4.375, 10.125 and .125. Adding them gives SP = 16.5. Divide by n − 1 = 3 to obtain sample covariance 5.5. Covariance keeps the product of the measurement units, so its magnitude changes if the units change.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>SP</mi><mo>=</mo><mn>1.875</mn><mo>+</mo><mn>4.375</mn><mo>+</mo><mn>10.125</mn><mo>+</mo><mn>.125</mn><mo>=</mo><mn>16.5</mn></math>",
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mn>16.5</mn></mrow><mrow><mn>4</mn><mo>−</mo><mn>1</mn></mrow></mfrac><mo>=</mo><mn>5.5</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-19-artwork.webp",
+      "thumb": "lecture09-assets/slide-19-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-20",
+      "title": "Cross-products and squared deviations differ",
+      "number": 20,
+      "alt": "Squared deviations measure variation within each column. Signed cross-products measure how the two columns vary together across paired rows.",
+      "explanation": "The paired products contribute to SP, while the squared deviations stay within their own columns. Together the four X squared deviations sum to 8.75 and the Y squared deviations sum to 33. Dividing each sum by n − 1 = 3 and taking square roots gives sample standard deviations of about 1.7078 and 3.3166. Preserve the signs of the cross-products.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msqrt><mfrac><mrow><mn>8.75</mn></mrow><mrow><mn>3</mn></mrow></mfrac></msqrt><mo>≈</mo><mn>1.7078</mn></math>",
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msqrt><mfrac><mrow><mn>33</mn></mrow><mrow><mn>3</mn></mrow></mfrac></msqrt><mo>≈</mo><mn>3.3166</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-20-artwork.webp",
+      "thumb": "lecture09-assets/slide-20-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-21",
+      "title": "Pearson’s r is standardized covariance",
+      "number": 21,
+      "alt": "Two calculation panels show the covariance and sums-of-products routes to Pearson’s r. Both give approximately +.971008.",
+      "explanation": "The two panels calculate the same Pearson correlation. Divide covariance 5.5 by the product of the sample standard deviations, or divide SP = 16.5 by the square root of 8.75 × 33. Both routes give r ≈ +.971008 with unrounded inputs. The positive sign describes an increasing linear pattern. The result is unitless and describes these paired observations.",
+      "keywords": "product moment Pearson coefficient 0.971008",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>r</mi><mo>=</mo><mfrac><msub><mi>s</mi><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mrow><msub><mi>s</mi><mi>X</mi></msub><msub><mi>s</mi><mi>Y</mi></msub></mrow></mfrac></math>"
+      ],
+      "artwork": "lecture09-assets/slide-21-artwork.webp",
+      "thumb": "lecture09-assets/slide-21-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-22",
+      "title": "Units change covariance, but not r",
+      "number": 22,
+      "alt": "Changing to a positively rescaled unit changes the covariance and the corresponding standard deviation together. Their common scaling factor cancels.",
+      "explanation": "Both panels show the same observations, with X measured in hours on the left and minutes on the right. Multiplying X by 60 multiplies its deviations, sample standard deviation and covariance with Y by 60. Thus covariance rises from 5.5 to 330. The common factor cancels in Pearson’s ratio, so r remains +.971008.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>60</mn><mo>×</mo><mn>5.5</mn><mo>=</mo><mn>330</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-22-artwork.webp",
+      "preview": "lecture09-assets/slide-22-preview.webp",
+      "thumb": "lecture09-assets/slide-22-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-23",
+      "title": "Pearson’s r: average standardized products",
+      "number": 23,
+      "alt": "Convert each measurement to a z score within its own column. Sum the paired z-score products and divide by n − 1 for this sample convention.",
+      "explanation": "The axes now measure X and Y in sample standard deviation units around their respective means. Multiply the paired z scores and sum the four products to get about 2.9130. Divide by 3, the sample divisor n − 1, to get +.971008. Pairing the standardized scores by observation is essential.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>r</mi><mo>≈</mo><mfrac><mrow><mn>2.9130</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>≈</mo><mn>.9710</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-23-artwork.webp",
+      "preview": "lecture09-assets/slide-23-preview.webp",
+      "thumb": "lecture09-assets/slide-23-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-24",
+      "title": "What changes r — and what does not?",
+      "number": 24,
+      "alt": "Adding a constant or multiplying by a positive constant preserves r. Reversing just one scale reverses the sign of r.",
+      "explanation": "Compare the slope directions and spacing across the four panels. Adding a constant shifts the X mean by the same amount and leaves centered deviations unchanged. Multiplying by a positive constant scales both the deviations and the X standard deviation. Multiplying one variable by a negative constant flips the sign of r. A constant variable has zero spread, making Pearson r undefined.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-24-artwork.webp",
+      "preview": "lecture09-assets/slide-24-preview.webp",
+      "thumb": "lecture09-assets/slide-24-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-25",
+      "title": "Why r cannot exceed one in magnitude",
+      "number": 25,
+      "alt": "The absolute cross-product sum is bounded by the product of the two deviation-vector lengths. That bound limits the standardized coefficient to the interval from −1 to +1.",
+      "explanation": "The absolute cross-product sum is bounded by the product of the two deviation-vector lengths. That bound limits the standardized coefficient to the interval from −1 to +1.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-25-artwork.webp",
+      "preview": "lecture09-assets/slide-25-preview.webp",
+      "thumb": "lecture09-assets/slide-25-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-26",
+      "title": "Three routes give the same r",
+      "number": 26,
+      "alt": "The paired-deviation, standardized-score and covariance routes agree when the same rows and sample conventions are used.",
+      "explanation": "All three routes start from the same paired observations. The covariance and standard deviations each use n − 1, so their common divisor cancels in the ratio. The sums-of-products route uses centered X and Y values directly. The standardized-score route divides the sum of paired z products by n − 1 because those z scores use sample SDs. The four-pair result is +.971008.",
+      "keywords": "covariance standard deviation z scores SP SS",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>r</mi><mo>=</mo><mfrac><mrow><mn>16.5</mn></mrow><msqrt><mrow><mn>8.75</mn><mo>×</mo><mn>33</mn></mrow></msqrt></mfrac><mo>≈</mo><mn>.971008</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-26-artwork.webp",
+      "thumb": "lecture09-assets/slide-26-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-27",
+      "title": "X changes from hours to minutes in the four pairs. What changes?",
+      "number": 27,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. Only r increases\n\nB. Covariance increases by 60 and r is unchanged\n\nC. Both covariance and r increase by 60",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-27-artwork.webp",
+      "thumb": "lecture09-assets/slide-27-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-28",
+      "title": "Answer B",
+      "number": 28,
+      "alt": "The X standard deviation and the sample covariance are multiplied by 60. Pearson’s r remains the same.",
+      "explanation": "Convert hours to minutes by multiplying every X value by 60. Each centered X deviation and the X sample SD also scale by 60, so covariance is 60 × 5.5 = 330. The correlation ratio cancels the factor of 60 and stays +.971008.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-28-artwork.webp",
+      "thumb": "lecture09-assets/slide-28-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-29",
+      "title": "Testing a population linear correlation",
+      "number": 29,
+      "alt": "The null hypothesis sets the population Pearson correlation to zero. Choose the tail direction from the stated alternative and use n − 2 degrees of freedom for the classical test.",
+      "explanation": "For this two-sided test, the null sets population Pearson correlation ρ to zero and the alternative allows either sign. Choose α before inspecting the result. With n complete independent pairs, the classical reference test uses n − 2 degrees of freedom. Compare the observed |r| with the table cutoff or compute the two-sided p value under the null model.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-29-artwork.webp",
+      "thumb": "lecture09-assets/slide-29-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-30",
+      "title": "Use the correct row and column in the r table",
+      "number": 30,
+      "alt": "Find the sample’s degrees of freedom and the column for the chosen significance level and tail rule. For a two-sided test, compare the magnitude of r to the corresponding cutoff.",
+      "explanation": "Rows of the Pearson critical-value table correspond to degrees of freedom. Four complete pairs give df = 4 − 2 = 2. At two-sided α = .05, the critical magnitude is .950. The observed magnitude .971 exceeds the cutoff. When a rounded result lies near a cutoff, use unrounded values or the exact parametric p value under the model.",
+      "keywords": "critical value hypothesis test 0.950 significance alpha",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>df</mi><mo>=</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo>=</mo><mn>2</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-30-artwork.webp",
+      "thumb": "lecture09-assets/slide-30-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-31",
+      "title": "Small samples require larger |r| to reject",
+      "number": 31,
+      "alt": "A graph shows that critical absolute r decreases as the number of independent pairs increases. The .01 curve is above the .05 curve.",
+      "explanation": "The horizontal axis is number of independent pairs and the vertical axis is critical |r|. For the solid two-sided .05 curve, the marked cutoffs at n = 4, 10, 25 and 50 are .950, .632, .396 and .279. The dashed .01 curve requires larger magnitudes. In small samples, chance associations can be strong under the null.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-31-artwork.webp",
+      "preview": "lecture09-assets/slide-31-preview.webp",
+      "thumb": "lecture09-assets/slide-31-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-32",
+      "title": "The same r can lead to different decisions",
+      "number": 32,
+      "alt": "Compare each sample’s critical value with the same observed magnitude. The larger sample can give stronger evidence against a zero population correlation.",
+      "explanation": "The observed r stays at +.60 in both number lines. At n = 10 this is below .632, so p ≈ .0667 and the two-sided .05 test does not reject. At n = 25 it exceeds .396, so p ≈ .00152 and the test rejects. The coefficient describes the same effect magnitude in both examples, while the tests reflect different sampling uncertainty.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-32-artwork.webp",
+      "preview": "lecture09-assets/slide-32-preview.webp",
+      "thumb": "lecture09-assets/slide-32-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-33",
+      "title": "The exact parametric p value comes from a null model",
+      "number": 33,
+      "alt": "A t distribution with two degrees of freedom shades both tails beyond plus or minus 5.744563.",
+      "explanation": "The curve is the null t distribution with 2 degrees of freedom. Insert the four-pair r ≈ .971008 into the transformation to obtain t ≈ 5.744563. The two shaded regions beyond ±5.744563 together have probability about .0289917, including the parts beyond the drawn axis. At α = .05 this rejects a zero population linear correlation under the classical model.",
+      "keywords": "p value null model 0.0289917 t test",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>t</mi><mo>=</mo><mi>r</mi><msqrt><mfrac><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><mrow><mn>1</mn><mo>−</mo><msup><mi>r</mi><mn>2</mn></msup></mrow></mfrac></msqrt></math>",
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>t</mi><mo>≈</mo><mn>5.744563</mn><mo>,</mo><mi>p</mi><mo>≈</mo><mn>.0289917</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-33-artwork.webp",
+      "preview": "lecture09-assets/slide-33-preview.webp",
+      "thumb": "lecture09-assets/slide-33-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-34",
+      "title": "A negative r can be statistically significant",
+      "number": 34,
+      "alt": "A two-sided test uses the magnitude for the decision. Retain the negative sign when interpreting the direction.",
+      "explanation": "At n = 20, df = 18. The two-sided .05 cutoff magnitude is about .443763. The observed r = −.45 lies just beyond the negative cutoff, giving p ≈ .0465. Use r’s sign to describe the direction, and |r| to compare with the two-sided cutoff.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-34-artwork.webp",
+      "thumb": "lecture09-assets/slide-34-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-35",
+      "title": "With n = 4 and two-sided α = .05, does |r| = .971 exceed the cutoff?",
+      "number": 35,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. No, use the .01 cutoff .990\n\nB. No, read the df = 4 row\n\nC. Yes, compare .971 with .950 at df = 2",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-35-artwork.webp",
+      "thumb": "lecture09-assets/slide-35-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-36",
+      "title": "Answer C",
+      "number": 36,
+      "alt": "The two-sided cutoff with two degrees of freedom is .950. The observed magnitude .971 exceeds it.",
+      "explanation": "With four pairs, use df = 2. The two-sided .05 cutoff is .950. The sample magnitude .971 is higher, so reject the null of zero population linear correlation under the classical assumptions. Four observations still give a limited view of the relationship.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-36-artwork.webp",
+      "thumb": "lecture09-assets/slide-36-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-37",
+      "title": "A weak positive r can contain many exceptions",
+      "number": 37,
+      "alt": "A positive coefficient summarizes an overall tendency. Individual pairs can depart substantially from the fitted line.",
+      "explanation": "A positive coefficient summarizes an overall tendency. Individual pairs can depart substantially from the fitted line.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-37-artwork.webp",
+      "preview": "lecture09-assets/slide-37-preview.webp",
+      "thumb": "lecture09-assets/slide-37-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-38",
+      "title": "What can correlation help us study?",
+      "number": 38,
+      "alt": "Association can help describe patterns, generate hypotheses, inform prediction and evaluate measures. The research design determines which interpretation is justified.",
+      "explanation": "Association can help describe patterns, generate hypotheses, inform prediction and evaluate measures. The research design determines which interpretation is justified.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-38-artwork.webp",
+      "thumb": "lecture09-assets/slide-38-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-39",
+      "title": "Association does not establish causal direction",
+      "number": 39,
+      "alt": "A scatterplot can be consistent with either causal direction or with a third variable influencing both measurements. Distinguishing those accounts takes additional evidence.",
+      "explanation": "The diagrams show how different causal structures can produce an observed association. X might influence Y, Y might influence X, or another variable might influence both. A correlation coefficient alone cannot distinguish these possibilities. Look for the study design, temporal order and evidence about competing explanations.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-39-artwork.webp",
+      "thumb": "lecture09-assets/slide-39-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-40",
+      "title": "Two time trends can appear strongly associated",
+      "number": 40,
+      "alt": "Two constructed standardized time series generally rise over the same ten periods.",
+      "explanation": "The horizontal axis is time and the vertical axis places both constructed series on a common standardized scale. Both series generally rise across the observed periods, so a scatterplot of their paired values can have a strong positive correlation. Time dependence and shared trends change what the coefficient can support. A causal claim needs evidence about mechanisms and alternatives.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-40-artwork.webp",
+      "preview": "lecture09-assets/slide-40-preview.webp",
+      "thumb": "lecture09-assets/slide-40-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-41",
+      "title": "Two annual series rise together. What can their large r establish?",
+      "number": 41,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. A strong descriptive linear association for those observations\n\nB. That the first series caused the second\n\nC. That the observations are independent",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-41-artwork.webp",
+      "thumb": "lecture09-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "Answer A",
+      "number": 42,
+      "alt": "The result establishes an observed association in the series. A causal interpretation requires evidence beyond their shared trend.",
+      "explanation": "The result establishes an observed association in the series. A causal interpretation requires evidence beyond their shared trend.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-42-artwork.webp",
+      "thumb": "lecture09-assets/slide-42-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-43",
+      "title": "Range restriction changes observed correlation",
+      "number": 43,
+      "alt": "Two scatterplots on common axes compare the full cloud with points selected from the narrow X band 8 to 12.",
+      "explanation": "Both panels use common X and Y axes. The right panel keeps only the five points whose X values fall between 8 and 12. The remaining cloud has less X spread, and its r is about .661 in the constructed example, compared with .979 in the full set. The smaller coefficient describes the selected observations. Range restriction can change the magnitude or pattern in either direction.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-43-artwork.webp",
+      "preview": "lecture09-assets/slide-43-preview.webp",
+      "thumb": "lecture09-assets/slide-43-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-44",
+      "title": "A single observation can alter r substantially",
+      "number": 44,
+      "alt": "An added point at (16, 0) in the right-hand scatterplot substantially reduces the slope and correlation.",
+      "explanation": "Compare the common-axis plots before and after adding the point (16, 0). Its large positive X deviation and low Y position pull the coefficient down, from about .892 to .089 in the constructed example. Check whether an extreme value reflects a mistake or a real observation. Report sensitivity to the point with a reasoned inclusion decision.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-44-artwork.webp",
+      "preview": "lecture09-assets/slide-44-preview.webp",
+      "thumb": "lecture09-assets/slide-44-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-45",
+      "title": "Zero linear correlation does not mean no relationship",
+      "number": 45,
+      "alt": "A symmetric U shape can produce positive and negative cross-products that cancel. The scatterplot still shows a systematic relationship.",
+      "explanation": "The graph uses integer X values from −4 to 4 and plots Y = X². Each pair of opposite X values shares the same Y deviation, so the signed cross-products cancel and Pearson r is zero. The curve gives an exact relationship. A single linear coefficient fails to describe its U-shaped form.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-45-artwork.webp",
+      "preview": "lecture09-assets/slide-45-preview.webp",
+      "thumb": "lecture09-assets/slide-45-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-46",
+      "title": "If X ranges from −4 to 4 and Y = X², what does r = 0 tell us?",
+      "number": 46,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. X and Y are independent\n\nB. There is no linear association in these pairs\n\nC. Spearman must equal +1",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-46-artwork.webp",
+      "thumb": "lecture09-assets/slide-46-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-47",
+      "title": "Answer B",
+      "number": 47,
+      "alt": "Pearson’s r of zero describes the absence of an overall linear association in these data. The quadratic relationship is visible in the plot.",
+      "explanation": "The two halves of the U shape have opposite directions. Their centered cross-products cancel, which gives zero linear correlation. Because Y is determined by X here, zero Pearson correlation cannot establish independence. A scatterplot exposes the systematic pattern.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-47-artwork.webp",
+      "thumb": "lecture09-assets/slide-47-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-48",
+      "title": "Inspect the spread, not only the fitted line",
+      "number": 48,
+      "alt": "Compare the vertical spread at different X values. Similar fitted lines can accompany quite different scatter patterns.",
+      "explanation": "Compare the vertical spread at different X values. Similar fitted lines can accompany quite different scatter patterns.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-48-artwork.webp",
+      "preview": "lecture09-assets/slide-48-preview.webp",
+      "thumb": "lecture09-assets/slide-48-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-49",
+      "title": "Computing r is not the same as justifying inference",
+      "number": 49,
+      "alt": "A coefficient is descriptive once the paired measurements are available. Classical inference also depends on conditions for sampling and the null model.",
+      "explanation": "A descriptive r can be calculated from paired quantitative observations with nonzero variation in both columns. The exact classical t test additionally relies on a suitable sampling model, typically independent pairs from a bivariate normal population under the null. Inspect the scatterplot and consider whether repeated measurements or other dependence undermine that model.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-49-artwork.webp",
+      "thumb": "lecture09-assets/slide-49-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-50",
+      "title": "Which condition concerns the exact classical Pearson test?",
+      "number": 50,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. Only that both histograms look normal\n\nB. The two measurements must be independent within a pair\n\nC. Independent units and an appropriate bivariate-normal null model",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-50-artwork.webp",
+      "thumb": "lecture09-assets/slide-50-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-51",
+      "title": "Answer C",
+      "number": 51,
+      "alt": "Independent paired observations and a bivariate normal population model support the exact classical test under the null.",
+      "explanation": "Independent paired observations and a bivariate normal population model support the exact classical test under the null.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-51-artwork.webp",
+      "thumb": "lecture09-assets/slide-51-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-52",
+      "title": "Correlation is itself an effect size",
+      "number": 52,
+      "alt": "Interpret r in context as an effect size describing linear association. The sign gives direction and the magnitude gives linear strength.",
+      "explanation": "Interpret r in context as an effect size describing linear association. The sign gives direction and the magnitude gives linear strength.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-52-artwork.webp",
+      "thumb": "lecture09-assets/slide-52-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-53",
+      "title": "Square r to describe fitted linear variation",
+      "number": 53,
+      "alt": "A scatterplot overlays a horizontal mean-only line and a fitted line, alongside a bar showing about 94.3 percent fitted variation.",
+      "explanation": "The flat line predicts mean Y for every X, and the fitted line predicts a different mean Y for each X. In simple least squares with an intercept, r² = R² = .942857 for the four pairs. About 94.3% of sample Y variation around its mean is accounted for by the fitted line. This describes fit in this sample, not a causal or out-of-sample proportion.",
+      "keywords": "coefficient of determination R squared 0.942857",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mi>r</mi></mrow><mrow><mn>2</mn></mrow></msup><mo>=</mo><msup><mrow><mi>R</mi></mrow><mrow><mn>2</mn></mrow></msup><mo>≈</mo><mn>.942857</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-53-artwork.webp",
+      "preview": "lecture09-assets/slide-53-preview.webp",
+      "thumb": "lecture09-assets/slide-53-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-54",
+      "title": "r is not a percentage of variation",
+      "number": 54,
+      "alt": "Square r before writing a percentage of variation. The square loses the sign, so use r to report direction.",
+      "explanation": "The filled bars show squared correlations: +.70 gives .49, while either +.50 or −.50 gives .25. The signs separate the directions, but opposite signs with the same magnitude explain the same proportion of sample Y variation in simple least squares with an intercept. The proportion is about variation, rather than the fraction of individuals.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-54-artwork.webp",
+      "thumb": "lecture09-assets/slide-54-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-55",
+      "title": "The textbook editions use different observations",
+      "number": 55,
+      "alt": "The editions use different observations in this example. Keep the data and coefficient from the same edition when checking a calculation.",
+      "explanation": "The editions use different observations in this example. Keep the data and coefficient from the same edition when checking a calculation.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-55-artwork.webp",
+      "preview": "lecture09-assets/slide-55-preview.webp",
+      "thumb": "lecture09-assets/slide-55-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-56",
+      "title": "In simple OLS with an intercept, what does r = −.50 imply?",
+      "number": 56,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. The fitted line accounts for 25% of sample Y variation\n\nB. 50% of individuals decrease\n\nC. The line causes 25% of outcomes",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-56-artwork.webp",
+      "thumb": "lecture09-assets/slide-56-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-57",
+      "title": "Answer A",
+      "number": 57,
+      "alt": "Squaring −.50 gives .25. The fitted line accounts for 25% of sample variation in Y in this simple regression with an intercept.",
+      "explanation": "For a simple least-squares line with an intercept, squaring −.50 gives .25. The fitted line accounts for 25% of sample Y variation around the mean. Keep the negative sign of r when describing direction. Neither calculation assigns a causal fraction.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mo>(</mo><mo>−</mo><mn>0.50</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>0.25</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-57-artwork.webp",
+      "thumb": "lecture09-assets/slide-57-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-58",
+      "title": "Ranks reveal consistent order in a curved relationship",
+      "number": 58,
+      "alt": "A monotonic pattern consistently increases or decreases as X rises. Ranking can capture consistent order even when the raw plot curves.",
+      "explanation": "In the raw score plot, increasing X is associated with decreasing Y along a curve. In the rank plot, the five paired ranks run from (1, 5) through (5, 1), so Spearman’s r is −1. The rank coefficient describes consistent decreasing order. It ignores the unequal raw-score gaps and does not imply a perfect straight line for the raw values.",
+      "keywords": "Spearman rank order monotonic",
+      "artwork": "lecture09-assets/slide-58-artwork.webp",
+      "preview": "lecture09-assets/slide-58-preview.webp",
+      "thumb": "lecture09-assets/slide-58-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-59",
+      "title": "Rank each column, but keep the original rows",
+      "number": 59,
+      "alt": "Rank values within each column, then place both ranks back on their original paired row.",
+      "explanation": "Rank each column with the smallest value as rank 1. For example, the raw pair (3, 12) has ranks (1, 5). Then restore each rank to its original observation row. Sorting each column and joining the sorted positions would change the pairings and could reverse the result.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-59-artwork.webp",
+      "thumb": "lecture09-assets/slide-59-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-60",
+      "title": "Calculate Pearson’s r on the ranks",
+      "number": 60,
+      "alt": "Apply Pearson’s formula to the two columns of ranks. Preserve the direction of the relationship by using a consistent ranking convention.",
+      "explanation": "In the rank table each column has mean 3. The products −4, −1, 0, −1 and −4 sum to −10, and each rank sum of squares is 10. Divide −10 by √(10 × 10) to obtain −1. The shortcut based on squared rank differences agrees for untied ranks.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>r</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mn>10</mn></mrow><msqrt><mrow><mn>10</mn><mo>×</mo><mn>10</mn></mrow></msqrt></mfrac><mo>=</mo><mo>−</mo><mn>1</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-60-artwork.webp",
+      "thumb": "lecture09-assets/slide-60-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-61",
+      "title": "Ties receive the average of occupied ranks",
+      "number": 61,
+      "alt": "A sorted rank table highlights tied positions 1 and 2 for the 3s, and 4, 5 and 6 for the 6s.",
+      "explanation": "The sorted values are 3, 3, 5, 6, 6, 6 and 12. The 3s jointly occupy slots 1 and 2, giving 1.5 each. The 6s occupy slots 4, 5 and 6, giving 5 each. Return the fractional ranks to their original observation order before correlating the two columns.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mn>1</mn><mo>+</mo><mn>2</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>1.5</mn><mo>,</mo><mfrac><mrow><mn>4</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>6</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>=</mo><mn>5</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-61-artwork.webp",
+      "thumb": "lecture09-assets/slide-61-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-62",
+      "title": "The untied shortcut is not exact when ranks tie",
+      "number": 62,
+      "alt": "The simple squared-rank-difference shortcut assumes untied ranks. With ties, average the occupied ranks and correlate the resulting columns.",
+      "explanation": "In this textbook extension, averaging the occupied ranks and then using the Pearson formula gives SP = 32 and rank sums of squares 41.5 and 42. The resulting Spearman coefficient is .766481. The untied shortcut gives .767857 on the same numbers because its derivation assumes untied ranks. Use the average-ranks Pearson result.",
+      "keywords": "average ranks tie correction .766481 .767857",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mn>32</mn></mrow><msqrt><mrow><mn>41.5</mn><mo>×</mo><mn>42</mn></mrow></msqrt></mfrac><mo>≈</mo><mn>.766481</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-62-artwork.webp",
+      "thumb": "lecture09-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "Spearman’s critical table uses n, not n − 2",
+      "number": 63,
+      "alt": "Enter the course Spearman table using the number of pairs. Follow the applicable tail rule and pay attention to the table’s handling of ties.",
+      "explanation": "The course Spearman table uses the number of pairs n. In contrast, the Pearson table uses n − 2 degrees of freedom. For five untied pairs there are 120 permutations, and exactly two have absolute rank correlation of one. The table or exact permutation calculation must correspond to the stated tail rule and tie conditions.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-63-artwork.webp",
+      "thumb": "lecture09-assets/slide-63-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-64",
+      "title": "State the Spearman inference rule",
+      "number": 64,
+      "alt": "State the prespecified alternative, the number of pairs and the rule used for the critical value. Report the coefficient and direction alongside the decision.",
+      "explanation": "For the five untied pairs and a two-sided .05 test, the absolute coefficient of 1 meets the course table’s 1.000 cutoff. Under exchangeable independent pairings, 2 of the 120 permutations are this extreme, giving exact p ≈ .0167. With ties, the ordinary untied table may not give exact coverage.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>p</mi><mo>=</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>120</mn></mrow></mfrac><mo>≈</mo><mn>.0167</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-64-artwork.webp",
+      "thumb": "lecture09-assets/slide-64-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-65",
+      "title": "Three tied values occupy slots 4, 5 and 6. Which rank goes to each?",
+      "number": 65,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. 4\n\nB. 5\n\nC. 6",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-65-artwork.webp",
+      "thumb": "lecture09-assets/slide-65-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-66",
+      "title": "Answer B",
+      "number": 66,
+      "alt": "All three observations get rank 5. Averaging preserves the total rank sum.",
+      "explanation": "The three equal values occupy slots 4, 5 and 6. Their average occupied rank is (4 + 5 + 6)/3 = 5. Assign 5 to each observation and return the ranks to their original rows.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-66-artwork.webp",
+      "thumb": "lecture09-assets/slide-66-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-67",
+      "title": "Point-biserial: binary and quantitative data",
+      "number": 67,
+      "alt": "When one variable has two groups and the other is quantitative, correlate the quantitative values with consistently coded 0 and 1 group labels.",
+      "explanation": "The chart compares quantitative outcomes at binary codes 0 and 1. Group 0 has scores 2, 4 and 6 (mean 4), and group 1 has 4, 6 and 8 (mean 6). Apply Pearson correlation to the six code–score pairs to obtain point-biserial r ≈ +.522233. Reversing which group is coded 1 reverses the sign.",
+      "keywords": "point biserial binary continuous",
+      "artwork": "lecture09-assets/slide-67-artwork.webp",
+      "preview": "lecture09-assets/slide-67-preview.webp",
+      "thumb": "lecture09-assets/slide-67-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-68",
+      "title": "Point-biserial and the pooled independent t test",
+      "number": 68,
+      "alt": "Point-biserial correlation and the pooled independent-samples t statistic are algebraically related. The sign depends on the group-coding and subtraction conventions.",
+      "explanation": "For those six pairs, SP = 3, the code sum of squares is 1.5, and the outcome sum of squares is 22. The point-biserial coefficient is 3/√(1.5 × 22) ≈ .522233. Comparing group 1 minus group 0 gives pooled t ≈ 1.224745 with df = 4. The squared relationship uses the pooled statistic, and the sign requires consistent group orientation.",
+      "keywords": "pooled independent sample t test Welch point biserial",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mi>r</mi></mrow><mrow><mn>2</mn></mrow></msup><mo>=</mo><mfrac><msup><mrow><mi>t</mi></mrow><mrow><mn>2</mn></mrow></msup><mrow><msup><mrow><mi>t</mi></mrow><mrow><mn>2</mn></mrow></msup><mo>+</mo><mi>df</mi></mrow></mfrac></math>"
+      ],
+      "artwork": "lecture09-assets/slide-68-artwork.webp",
+      "thumb": "lecture09-assets/slide-68-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-69",
+      "title": "Phi: two binary variables",
+      "number": 69,
+      "alt": "A two-by-two table has diagonal counts of 14, off-diagonal counts of 6, and margins of 20.",
+      "explanation": "Read the four counts in row-major order as a = 14, b = 6, c = 6 and d = 14. The signed contrast is ad − bc = 160. All four margins are 20; the square root of their product is 400. Phi is +.40. Recode a variable and the sign can change even though the association has the same magnitude.",
+      "keywords": "phi signed contingency table",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>φ</mi><mo>=</mo><mfrac><mrow><mn>14</mn><mo>×</mo><mn>14</mn><mo>−</mo><mn>6</mn><mo>×</mo><mn>6</mn></mrow><mrow><mn>400</mn></mrow></mfrac><mo>=</mo><mn>.40</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-69-artwork.webp",
+      "thumb": "lecture09-assets/slide-69-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-70",
+      "title": "Chi-square gives the magnitude of phi, not its sign",
+      "number": 70,
+      "alt": "For the uncorrected Pearson chi-square statistic in a two-by-two table, phi’s magnitude is the square root of chi-square divided by n. Use the coding to recover its sign.",
+      "explanation": "With the same two-by-two counts, uncorrected Pearson chi-square is 6.40 for 40 observations. Divide by 40 and take the square root to obtain |φ| = .40. Reversing one binary code swaps two categories and changes phi from +.40 to −.40. Chi-square stays 6.40; its nonnegative square root cannot recover the sign.",
+      "keywords": "uncorrected Pearson chi square phi magnitude 0.40 6.40",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mo>|</mo><mi>φ</mi><mo>|</mo><mo>=</mo><msqrt><mfrac><msup><mi>χ</mi><mn>2</mn></msup><mi>n</mi></mfrac></msqrt></math>",
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msqrt><mfrac><mrow><mn>6.40</mn></mrow><mrow><mn>40</mn></mrow></mfrac></msqrt><mo>=</mo><mn>.40</mn></math>"
+      ],
+      "artwork": "lecture09-assets/slide-70-artwork.webp",
+      "thumb": "lecture09-assets/slide-70-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-71",
+      "title": "What happens to phi if one binary code is reversed?",
+      "number": 71,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. Phi and χ² both reverse signs\n\nB. Phi stays fixed and χ² doubles\n\nC. Phi reverses sign and uncorrected χ² is unchanged",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-71-artwork.webp",
+      "thumb": "lecture09-assets/slide-71-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-72",
+      "title": "Answer C",
+      "number": 72,
+      "alt": "Reversing either one of the binary codes reverses phi’s sign and preserves its magnitude.",
+      "explanation": "Reversing one binary code reverses the signed cell contrast, changing phi from +.40 to −.40. Uncorrected Pearson chi-square remains 6.40 because the relabeling just exchanges cells and their expected counts.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-72-artwork.webp",
+      "thumb": "lecture09-assets/slide-72-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-73",
+      "title": "Choose the coefficient from the question",
+      "number": 73,
+      "alt": "Choose Pearson for quantitative linear association, Spearman for rank-based monotonic association, point-biserial for one binary and one quantitative variable, and phi for two binary variables.",
+      "explanation": "Choose Pearson for quantitative linear association, Spearman for rank-based monotonic association, point-biserial for one binary and one quantitative variable, and phi for two binary variables.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-73-artwork.webp",
+      "thumb": "lecture09-assets/slide-73-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-74",
+      "title": "Report association as evidence, not proof",
+      "number": 74,
+      "alt": "State the variables, coefficient, direction, magnitude, sample size and inferential evidence. Draw conclusions that respect the study design.",
+      "explanation": "State the variables, coefficient, direction, magnitude, sample size and inferential evidence. Draw conclusions that respect the study design.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-74-artwork.webp",
+      "preview": "lecture09-assets/slide-74-preview.webp",
+      "thumb": "lecture09-assets/slide-74-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-75",
+      "title": "Which coefficient matches two ordinal measures with a decreasing monotonic pattern?",
+      "number": 75,
+      "alt": "Concept check with three choices. The choices are listed in the slide explanation.",
+      "explanation": "Consider the question and select the best answer.\n\nA. Spearman\n\nB. Point-biserial\n\nC. Phi",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-75-artwork.webp",
+      "thumb": "lecture09-assets/slide-75-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-76",
+      "title": "Answer A",
+      "number": 76,
+      "alt": "Use Spearman’s correlation. A decreasing monotonic association has a negative coefficient when both rank columns use the same ordering convention.",
+      "explanation": "Use Spearman’s correlation. A decreasing monotonic association has a negative coefficient when both rank columns use the same ordering convention.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-76-artwork.webp",
+      "thumb": "lecture09-assets/slide-76-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-77",
+      "title": "From describing relationships to prediction",
+      "number": 77,
+      "alt": "Correlation describes the association between two measurements. A fitted regression equation uses one measurement to estimate the mean response for a given predictor value.",
+      "explanation": "Correlation describes the association between two measurements. A fitted regression equation uses one measurement to estimate the mean response for a given predictor value.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-77-artwork.webp",
+      "preview": "lecture09-assets/slide-77-preview.webp",
+      "thumb": "lecture09-assets/slide-77-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-78",
+      "title": "Practice and next lecture",
+      "number": 78,
+      "alt": "Use the related Week 09 practice to rehearse reading plots, calculating coefficients and choosing a suitable method.",
+      "explanation": "Use the related Week 09 practice to rehearse reading plots, calculating coefficients and choosing a suitable method.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-78-artwork.webp",
+      "thumb": "lecture09-assets/slide-78-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-79",
+      "title": "References",
+      "number": 79,
+      "alt": "Use the references on the original slide to identify the lecture and the supporting textbook readings.",
+      "explanation": "Use the references on the original slide to identify the lecture and the supporting textbook readings.",
+      "keywords": "",
+      "artwork": "lecture09-assets/slide-79-artwork.webp",
+      "thumb": "lecture09-assets/slide-79-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "releaseStatus": "public-v1.0",
+  "pdf": "pdf/lecture09-student.pdf"
+}

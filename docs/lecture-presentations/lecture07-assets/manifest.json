@@ -1,0 +1,852 @@
+{
+  "number": 7,
+  "title": "Independent-Samples t Tests",
+  "version": "Final locked",
+  "studyGuide": "../study-guides/week07-t-tests-independent.html",
+  "practice": "../study-guides/week07-t-tests-independent.html#assignment-style-practice",
+  "slideCount": 71,
+  "sections": [
+    {
+      "title": "From z to t",
+      "start": 1
+    },
+    {
+      "title": "One-sample t",
+      "start": 16
+    },
+    {
+      "title": "Independent samples",
+      "start": 29
+    },
+    {
+      "title": "Pooling and recall",
+      "start": 38
+    },
+    {
+      "title": "Assumptions and Welch",
+      "start": 54
+    },
+    {
+      "title": "Interpretation and practice",
+      "start": 63
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "Beyond Z / Under the t",
+      "number": 1,
+      "alt": "How unusual is the gap if the benchmark holds?",
+      "explanation": "One-sample and independent-samples t tests\n\nObserved student mean\n\nHow unusual is the gap if the benchmark holds?",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-01-artwork.webp",
+      "thumb": "lecture07-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "What you will be able to do",
+      "number": 2,
+      "alt": "Use the study design to choose a comparison and explain the evidence.",
+      "explanation": "Use the study design to choose a comparison and explain the evidence.\n\nExplain why estimating σ changes the reference distribution and the critical values.\n\nCalculate and interpret a one-sample t test and its confidence interval.\n\nBuild the sampling distribution of independent mean differences and compute pooled and Welch t.\n\nReport the observed difference, uncertainty and standardized magnitude.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-02-artwork.webp",
+      "thumb": "lecture07-assets/slide-02-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-03",
+      "title": "What carries over from z?",
+      "number": 3,
+      "alt": "A sample mean would change if we repeated the study.",
+      "explanation": "A sample mean would change if we repeated the study.\n\nMean describes the center. Variance averages squared departures using the appropriate divisor.\n\nA sampling distribution describes a statistic over repeated samples. Its SD is the standard error.\n\nA z statistic counts standard errors from the null in a standard normal reference model.\n\nChoose H₀, H₁ and α, calculate the statistic, then interpret p, the interval and effect size.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-03-artwork.webp",
+      "thumb": "lecture07-assets/slide-03-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-04",
+      "title": "Same question, a different denominator",
+      "number": 4,
+      "alt": "What changes when population variability is unknown?",
+      "explanation": "Both statistics compare the sample mean with the same population benchmark. When the population SD is known, divide the difference by σ/√n and use z. With an estimated sample SD, divide by s/√n and use t with n − 1 degrees of freedom under the classical sampling model.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>t</mi><mo>=</mo><mfrac><mrow><mi>x̄</mi><mo>−</mo><msub><mi>μ</mi><mn>0</mn></msub></mrow><mfrac><mi>s</mi><msqrt><mi>n</mi></msqrt></mfrac></mfrac></math>"
+      ],
+      "artwork": "lecture07-assets/slide-04-artwork.webp",
+      "thumb": "lecture07-assets/slide-04-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-05",
+      "title": "Estimating spread adds uncertainty",
+      "number": 5,
+      "alt": "Three synthetic samples each have n = 5 and mean 10. Their dots are [8, 9, 10, 11, 12], [4, 7, 10, 13, 16], and [9, 10, 10, 10, 11]. Their respective s and estimated SE are (1.58, .71), (4.74, 2.12), and (.71, .32). The three plots share a score scale.",
+      "explanation": "Three synthetic samples each have n = 5 and mean 10. Their dots are [8, 9, 10, 11, 12], [4, 7, 10, 13, 16], and [9, 10, 10, 10, 11]. Their respective s and estimated SE are (1.58, .71), (4.74, 2.12), and (.71, .32). The three plots share a score scale.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-05-artwork.webp",
+      "preview": "lecture07-assets/slide-05-preview.webp",
+      "thumb": "lecture07-assets/slide-05-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-06",
+      "title": "Degrees of freedom: one constraint",
+      "number": 6,
+      "alt": "The sample mean fixes the sum of the deviations at zero.",
+      "explanation": "The sample mean fixes the sum of the deviations at zero.\n\nFour can vary freely\n\n−4 − 2 + 0 + 2 + 4 = 0 → df = 5 − 1 = 4",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-06-artwork.webp",
+      "thumb": "lecture07-assets/slide-06-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-07",
+      "title": "Five scores share a fitted mean. How many deviations are free?",
+      "number": 7,
+      "alt": "Five scores share a fitted mean. How many deviations are free? Read the complete prompt in the explanation.",
+      "explanation": "Five scores share a fitted mean. How many deviations are free?\n\nA. Five\n\nB. Four\n\nC. Three",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-07-artwork.webp",
+      "thumb": "lecture07-assets/slide-07-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-08",
+      "title": "Answer B · Five scores share a fitted mean. How many deviations are free?",
+      "number": 8,
+      "alt": "Four deviations are free.",
+      "explanation": "Four deviations are free.\n\nFor a mean of 10, deviations −2, −1, 0 and +1 sum to −2. The fifth must be +2. df = 5 − 1 = 4.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-08-artwork.webp",
+      "thumb": "lecture07-assets/slide-08-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-09",
+      "title": "Student’s t is a family of distributions",
+      "number": 9,
+      "alt": "Four symmetric density curves share axes from −5 to +5. Standard normal has the highest peak, t with df = 2 the lowest. t with df = 7 and 30 approaches the normal as df increases. The low-df curves put more probability far from zero.",
+      "explanation": "Four symmetric density curves share axes from −5 to +5. Standard normal has the highest peak, t with df = 2 the lowest. t with df = 7 and 30 approaches the normal as df increases. The low-df curves put more probability far from zero.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-09-artwork.webp",
+      "preview": "lecture07-assets/slide-09-preview.webp",
+      "thumb": "lecture07-assets/slide-09-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-10",
+      "title": "The tails are heavier at low df",
+      "number": 10,
+      "alt": "Normal and t with df = 3 share axes and cutoffs −2.5 and +2.5. The combined shaded tail areas are .0124 under the normal and .0877 under t.",
+      "explanation": "The horizontal axis is the standardized statistic and the vertical axis is density. At low degrees of freedom, Student’s t distributions place more area in their tails than the standard normal. As degrees of freedom increase, their tails approach those of z.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-10-artwork.webp",
+      "preview": "lecture07-assets/slide-10-preview.webp",
+      "thumb": "lecture07-assets/slide-10-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-11",
+      "title": "Critical t values move toward 1.96",
+      "number": 11,
+      "alt": "A logarithmic df axis shows positive two-sided .05 cutoffs descending toward the horizontal normal limit 1.960. At df 1, 2, 10, 59 and 120 the cutoffs are 12.706, 4.303, 2.228, 2.001 and 1.980.",
+      "explanation": "A logarithmic df axis shows positive two-sided .05 cutoffs descending toward the horizontal normal limit 1.960. At df 1, 2, 10, 59 and 120 the cutoffs are 12.706, 4.303, 2.228, 2.001 and 1.980.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-11-artwork.webp",
+      "preview": "lecture07-assets/slide-11-preview.webp",
+      "thumb": "lecture07-assets/slide-11-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-12",
+      "title": "Read the t table with three decisions",
+      "number": 12,
+      "alt": "At df = 7, the table aligns two-tail .05 with one-tail .025 at magnitude 2.365. The curve shades .025 below −2.365 and .025 above +2.365, totaling .05.",
+      "explanation": "At df = 7, the table aligns two-tail .05 with one-tail .025 at magnitude 2.365. The curve shades .025 below −2.365 and .025 above +2.365, totaling .05.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-12-artwork.webp",
+      "preview": "lecture07-assets/slide-12-preview.webp",
+      "thumb": "lecture07-assets/slide-12-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-13",
+      "title": "A one-tailed test puts all α on one side",
+      "number": 13,
+      "alt": "For a pre-specified H₁: μ > μ₀, shade to the right.",
+      "explanation": "For a pre-specified H₁: μ > μ₀, shade to the right.\n\ndf = 7\n\nUpper-tail area = .05\n\nFor H₁: μ < μ₀, mirror at −1.895.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-13-artwork.webp",
+      "thumb": "lecture07-assets/slide-13-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-14",
+      "title": "Which cutoff is conservative if the table omits df = 59?",
+      "number": 14,
+      "alt": "Which cutoff is conservative if the table omits df = 59? Read the complete prompt in the explanation.",
+      "explanation": "Which cutoff is conservative if the table omits df = 59?\n\nA. Use df = 60 because it is closer\n\nB. Use the normal cutoff 1.960\n\nC. Use df = 40 if it is the next smaller row",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-14-artwork.webp",
+      "thumb": "lecture07-assets/slide-14-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-15",
+      "title": "Answer C · Which cutoff is conservative if the table omits df = 59?",
+      "number": 15,
+      "alt": "Choose df = 40 in that table.",
+      "explanation": "Choose df = 40 in that table.\n\nAt two-sided α = .05, ±2.021 is slightly harder to cross than the exact df 59 cutoffs ±2.001.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-15-artwork.webp",
+      "thumb": "lecture07-assets/slide-15-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-16",
+      "title": "Leisure reading: sample versus benchmark",
+      "number": 16,
+      "alt": "Eight weekly reading scores [7, 9, 2, 6, 13, 10, 4, 5] sit on a common hours axis with the fixed reference 4.3 and sample mean 7.0. H₀ says target μ = 4.3 and H₁ says μ ≠ 4.3. n = 8 and df = 7.",
+      "explanation": "Eight weekly reading scores [7, 9, 2, 6, 13, 10, 4, 5] sit on a common hours axis with the fixed reference 4.3 and sample mean 7.0. H₀ says target μ = 4.3 and H₁ says μ ≠ 4.3. n = 8 and df = 7.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-16-artwork.webp",
+      "preview": "lecture07-assets/slide-16-preview.webp",
+      "thumb": "lecture07-assets/slide-16-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-17",
+      "title": "From eight scores to an estimated SE",
+      "number": 17,
+      "alt": "Start from the eight reading scores, which total 56 and average 7.",
+      "explanation": "Start from the eight reading scores, which total 56 and average 7. Subtract 7 from each score; for example, 13 gives +6 and contributes 36 hours squared. The squared deviations total 88. Divide by seven for sample variance 12.5714, take the square root for s ≈ 3.5456 hours, and divide by √8 for estimated SE ≈ 1.2536 hours.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-17-artwork.webp",
+      "thumb": "lecture07-assets/slide-17-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-18",
+      "title": "The reading result does not cross the boundary",
+      "number": 18,
+      "alt": "The t₇ density shades the rejection regions outside ±2.365. Observed t = (7 − 4.3)/1.253566 = 2.15385 lands just inside the positive boundary. Two-sided p = .0682242, so at α = .05 fail to reject H₀.",
+      "explanation": "The t distribution has 7 degrees of freedom. The observed statistic (7 − 4.3)/1.253566 ≈ 2.15385 is inside the two-sided critical bounds ±2.365. The two-sided p value is about .0682242. At α = .05 the data do not justify rejecting the benchmark, though the estimated mean is higher.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-18-artwork.webp",
+      "preview": "lecture07-assets/slide-18-preview.webp",
+      "thumb": "lecture07-assets/slide-18-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-19",
+      "title": "The reading interval includes the benchmark",
+      "number": 19,
+      "alt": "The 95% confidence interval is centered on the observed mean of 7 hours.",
+      "explanation": "The 95% confidence interval is centered on the observed mean of 7 hours. The margin is 2.364624 times 1.253566; using unrounded values gives [4.04, 9.96] hours. The source’s 9.95 upper endpoint uses rounded intermediates. The 4.3-hour benchmark lies inside either interval.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-19-artwork.webp",
+      "preview": "lecture07-assets/slide-19-preview.webp",
+      "thumb": "lecture07-assets/slide-19-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-20",
+      "title": "When can we trust a one-sample t?",
+      "number": 20,
+      "alt": "Define the population mean and check how the scores were obtained.",
+      "explanation": "Define the population mean and check how the scores were obtained.\n\nUse independent observations of a quantitative outcome.\n\nUnder independent normal sampling, the null statistic has exactly t with n − 1 df.\n\nFor larger samples, approximate inference can work when the sampling mean behaves normally.\n\nAt small n, inspect severe skew and extreme scores. Treat the benchmark as fixed.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-20-artwork.webp",
+      "thumb": "lecture07-assets/slide-20-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-21",
+      "title": "An effect can be substantial without significance",
+      "number": 21,
+      "alt": "Both comparisons start with the same difference, 7 − 4.3 = 2.7 hours.",
+      "explanation": "Both comparisons start with the same difference, 7 − 4.3 = 2.7 hours. Dividing by the sample SD about 3.546 gives d ≈ .762; dividing by the estimated SE about 1.254 gives t ≈ 2.154. The two-sided p value is about .068. A notable point estimate and enough uncertainty to include the benchmark can coexist.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-21-artwork.webp",
+      "preview": "lecture07-assets/slide-21-preview.webp",
+      "thumb": "lecture07-assets/slide-21-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-22",
+      "title": "Which conclusion follows when the reading CI includes 4.3?",
+      "number": 22,
+      "alt": "Which conclusion follows when the reading CI includes 4.3? Read the complete prompt in the explanation.",
+      "explanation": "Which conclusion follows when the reading CI includes 4.3?\n\nA. The matching two-sided test fails to reject at .05\n\nB. The populations have equal means\n\nC. The effect is exactly zero",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-22-artwork.webp",
+      "thumb": "lecture07-assets/slide-22-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-23",
+      "title": "Answer A · Which conclusion follows when the reading CI includes 4.3?",
+      "number": 23,
+      "alt": "Fail to reject at α = .05.",
+      "explanation": "Fail to reject at α = .05.\n\nThe interval [4.04, 9.96] includes 4.3. The data remain compatible with a range of means, including departures from the benchmark.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-23-artwork.webp",
+      "thumb": "lecture07-assets/slide-23-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-24",
+      "title": "CARS: compare the observed sample with 75",
+      "number": 24,
+      "alt": "Ten CARS totals [27, 82, 32, 57, 50, 61, 55, 88, 57, 60] appear on one axis. The two scores of 57 are stacked. The mean is 56.9 and the fixed reference is 75. SS = 3188.9, s² = 354.3222, s = 18.823, estimated SE = 5.952, t(9) = −3.041.",
+      "explanation": "Ten CARS totals [27, 82, 32, 57, 50, 61, 55, 88, 57, 60] appear on one axis. The two scores of 57 are stacked. The mean is 56.9 and the fixed reference is 75. SS = 3188.9, s² = 354.3222, s = 18.823, estimated SE = 5.952, t(9) = −3.041.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-24-artwork.webp",
+      "preview": "lecture07-assets/slide-24-preview.webp",
+      "thumb": "lecture07-assets/slide-24-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-25",
+      "title": "CARS calculation from scores to t",
+      "number": 25,
+      "alt": "Test μ = 75 against μ ≠ 75 with α = .05.",
+      "explanation": "The ten observed totals give a sample mean of 56.9 and a sum of squared deviations of 3188.9. Dividing the latter by 9 and taking the square root gives s ≈ 18.823. Divide by √10 to get an SE of about 5.9525. The negative difference from 75 gives t(9) ≈ −3.04074.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-25-artwork.webp",
+      "thumb": "lecture07-assets/slide-25-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-26",
+      "title": "CARS: the observed statistic is in the left rejection region",
+      "number": 26,
+      "alt": "The t₉ curve shades below −2.262 and above +2.262. Observed t = −3.04074 is in the left rejection region, and two-sided p = .0140011. Reject H₀ at .05. The 95% interval for μ is [43.43, 70.37] and d ≈ −.962.",
+      "explanation": "The t₉ curve shades below −2.262 and above +2.262. Observed t = −3.04074 is in the left rejection region, and two-sided p = .0140011. Reject H₀ at .05. The 95% interval for μ is [43.43, 70.37] and d ≈ −.962.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-26-artwork.webp",
+      "preview": "lecture07-assets/slide-26-preview.webp",
+      "thumb": "lecture07-assets/slide-26-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-27",
+      "title": "A negative t falls below the lower cutoff. What follows?",
+      "number": 27,
+      "alt": "A negative t falls below the lower cutoff. What follows? Read the complete prompt in the explanation.",
+      "explanation": "A negative t falls below the lower cutoff. What follows?\n\nA. The result cannot be significant\n\nB. Reject H₀ in the two-sided test\n\nC. Move all α to the left after seeing t",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-27-artwork.webp",
+      "thumb": "lecture07-assets/slide-27-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-28",
+      "title": "Answer B · A negative t falls below the lower cutoff. What follows?",
+      "number": 28,
+      "alt": "Reject H₀ in the two-sided test.",
+      "explanation": "Reject H₀ in the two-sided test.\n\nAt df = 9, −3.041 is below −2.262. The negative sign indicates that 56.9 was below 75. Both tails contribute to p.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-28-artwork.webp",
+      "thumb": "lecture07-assets/slide-28-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-29",
+      "title": "One benchmark or two independent groups?",
+      "number": 29,
+      "alt": "The research design determines the quantity being estimated.",
+      "explanation": "The research design determines the quantity being estimated.\n\nSample mean − benchmark\n\nx̄ − μ₀\n\nTwo independent samples\n\nMean of group 1 − mean of group 2\n\nx̄₁ − x̄₂",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-29-artwork.webp",
+      "thumb": "lecture07-assets/slide-29-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-30",
+      "title": "The parameter is a difference of two means",
+      "number": 30,
+      "alt": "Population target Δ = μ₁ − μ₂. Sample estimate D = x̄₁ − x̄₂.",
+      "explanation": "Assign group labels before subtracting.\n\nPopulation target Δ = μ₁ − μ₂. Sample estimate D = x̄₁ − x̄₂.\n\nFor the usual two-sided test, H₀: Δ = 0 and H₁: Δ ≠ 0.\n\nMore generally, choose a hypothesized difference Δ₀ before analysis.\n\nt = (D − Δ₀) / estimated SE(D).",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-30-artwork.webp",
+      "thumb": "lecture07-assets/slide-30-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-31",
+      "title": "One mean difference comes from two samples",
+      "number": 31,
+      "alt": "An exact illustrative population: values 0 and 2, each with probability 0.5.",
+      "explanation": "An exact illustrative population: values 0 and 2, each with probability 0.5.\n\nGroup 1 possible sample means\n\n(0, 0) → 0\n\n(0, 2) → 1\n\n(2, 0) → 1\n\n(2, 2) → 2\n\nGroup 2 possible sample means\n\nOne pair: 2 − 1 = 1. Repeat for every possible pair of samples.\n\nSupplementary example • Independent draws with replacement; n₁ = n₂ = 2.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-31-artwork.webp",
+      "thumb": "lecture07-assets/slide-31-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-32",
+      "title": "Build the distribution of mean differences",
+      "number": 32,
+      "alt": "Each of the 16 equally likely ordered sample pairs contributes one difference.",
+      "explanation": "Each of the 16 equally likely ordered sample pairs contributes one difference.\n\nCenter = 0 Variance = 1 SE = 1\n\nSupplementary exact example • Both populations have mean 1 and variance 1.\n\nx̄₁ − x̄₂; 0; 1; 1; 2\n\n0; 0; -1; -1; -2\n\n1; 1; 0; 0; -1\n\n1; 1; 0; 0; -1\n\n2; 2; 1; 1; 0",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-32-artwork.webp",
+      "thumb": "lecture07-assets/slide-32-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-33",
+      "title": "Independent sampling variances add",
+      "number": 33,
+      "alt": "Subtracting means does not subtract their uncertainty.",
+      "explanation": "Subtracting means does not subtract their uncertainty.\n\nSE = 2\n\nVariance = 4\n\nSE = 3\n\nVariance = 9\n\nVariance of difference = 4 + 9 = 13\n\nSE of the difference = √13 ≈ 3.606",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-33-artwork.webp",
+      "thumb": "lecture07-assets/slide-33-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-34",
+      "title": "Where the two contributions come from",
+      "number": 34,
+      "alt": "The variance of each mean is the population variance divided by its sample size.",
+      "explanation": "The variance of each mean is the population variance divided by its sample size.\n\nVar(x̄₁ − x̄₂) = σ₁²/n₁ + σ₂²/n₂ when the sample means are independent.\n\nEstimate the two contributions separately with s₁²/n₁ and s₂²/n₂.\n\nThe estimated SE of the difference is √(s₁²/n₁ + s₂²/n₂) with separate variances.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-34-artwork.webp",
+      "thumb": "lecture07-assets/slide-34-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-35",
+      "title": "Same mean difference, different uncertainty",
+      "number": 35,
+      "alt": "Both illustrative normal sampling models use the same density axes and center 0. The observed difference 3 is at the same horizontal position. It is 3 SE units away for SE 1 and 1 SE unit away for SE 3.",
+      "explanation": "Both illustrative normal sampling models use the same density axes and center 0. The observed difference 3 is at the same horizontal position. It is 3 SE units away for SE 1 and 1 SE unit away for SE 3.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-35-artwork.webp",
+      "preview": "lecture07-assets/slide-35-preview.webp",
+      "thumb": "lecture07-assets/slide-35-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-36",
+      "title": "Independent sample means have SE 2 and SE 3. What is the SE of their difference?",
+      "number": 36,
+      "alt": "Independent sample means have SE 2 and SE 3. What is the SE of their difference? Read the complete prompt in the explanation.",
+      "explanation": "Independent sample means have SE 2 and SE 3. What is the SE of their difference?\n\nA. 1\n\nB. 5\n\nC. √13 ≈ 3.606",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-36-artwork.webp",
+      "thumb": "lecture07-assets/slide-36-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-37",
+      "title": "Answer C · Independent sample means have SE 2 and SE 3. What is the SE of their difference?",
+      "number": 37,
+      "alt": "The SE is √13 ≈ 3.606.",
+      "explanation": "The SE is √13 ≈ 3.606.\n\nThe variances are 2² = 4 and 3² = 9. Add 4 + 9, then take the square root.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-37-artwork.webp",
+      "thumb": "lecture07-assets/slide-37-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-38",
+      "title": "The pooled test uses one common variance",
+      "number": 38,
+      "alt": "Estimate that variance from within each group, then construct the SE.",
+      "explanation": "Estimate that variance from within each group, then construct the SE.\n\nFor group j, SSⱼ sums (xᵢⱼ − x̄ⱼ)² over i = 1 to nⱼ. Then dfⱼ = nⱼ − 1.\n\nsₚ² = (SS₁ + SS₂)/(df₁ + df₂) = (df₁s₁² + df₂s₂²)/(df₁ + df₂).\n\nEstimated SEₚ(D) = √[sₚ²/n₁ + sₚ²/n₂].\n\nt = (D − Δ₀)/SEₚ(D), with df = n₁ + n₂ − 2.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-38-artwork.webp",
+      "thumb": "lecture07-assets/slide-38-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-39",
+      "title": "Pool sums of squares, not raw scores",
+      "number": 39,
+      "alt": "A pooled variance combines within-group variation under a common-variance model.",
+      "explanation": "Calculate each group’s squared deviations from its own mean, then combine the two sums of squares. Divide by the combined within-group degrees of freedom. This produces a common variance estimate under the equal-variance model without erasing the groups’ mean difference.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-39-artwork.webp",
+      "thumb": "lecture07-assets/slide-39-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-40",
+      "title": "Unequal sizes: weight by degrees of freedom",
+      "number": 40,
+      "alt": "Larger groups contribute more information to a common variance estimate.",
+      "explanation": "Larger groups contribute more information to a common variance estimate.\n\nGroup 1 · df = 4 · variance = 9\n\nSS = 36\n\nGroup 2 · df = 12 · variance = 4\n\nSS = 48\n\nsₚ² = [4(9) + 12(4)]/(4 + 12) = 5.25\n\nThe unweighted average 6.50 gives both groups equal weight.\n\nSupplementary summary example • n₁ = 5, s₁² = 9; n₂ = 13, s₂² = 4.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-40-artwork.webp",
+      "thumb": "lecture07-assets/slide-40-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-41",
+      "title": "Use the pooled variance twice",
+      "number": 41,
+      "alt": "Each mean contributes its own sampling variance even when the population variance is shared.",
+      "explanation": "Each mean contributes its own sampling variance even when the population variance is shared.\n\nShared variance estimate = 20\n\n20 / 10 = 2\n\nSE = √(2 + 2) = 2 df = 9 + 9 = 18\n\nLecture slides 29 and 35 • Recall example.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-41-artwork.webp",
+      "thumb": "lecture07-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "The variances are 9 and 4 with df 4 and 12. Which estimate pools them?",
+      "number": 42,
+      "alt": "The variances are 9 and 4 with df 4 and 12. Which estimate pools them? Read the complete prompt in the explanation.",
+      "explanation": "The variances are 9 and 4 with df 4 and 12. Which estimate pools them?\n\nA. 5.25\n\nB. 6.50\n\nC. 13.00",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-42-artwork.webp",
+      "thumb": "lecture07-assets/slide-42-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-43",
+      "title": "Answer A · The variances are 9 and 4 with df 4 and 12. Which estimate pools them?",
+      "number": 43,
+      "alt": "The pooled variance is 5.25.",
+      "explanation": "The pooled variance is 5.25.\n\nWithin-group SS values are 4 × 9 = 36 and 12 × 4 = 48. Divide the total 84 by 16 df.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-43-artwork.webp",
+      "thumb": "lecture07-assets/slide-43-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-44",
+      "title": "Mental imagery: two disjoint groups",
+      "number": 44,
+      "alt": "The experimental group forms mental images; the control group memorizes the same list.",
+      "explanation": "The experimental group forms mental images; the control group memorizes the same list.\n\nMemorize + form images\n\nMemorize the list\n\nSame outcome: number of pairs recalled",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-44-artwork.webp",
+      "thumb": "lecture07-assets/slide-44-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-45",
+      "title": "Set the recall hypotheses before calculating t",
+      "number": 45,
+      "alt": "Use experimental minus control for every result.",
+      "explanation": "Use experimental minus control for every result.\n\nH₀: μimagery − μcontrol = 0. H₁: μimagery − μcontrol ≠ 0.\n\nTwo groups of 10 give pooled df = (10 − 1) + (10 − 1) = 18.\n\nWith two-sided α = .05, Appendix C.2 gives cutoffs ±2.101.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-45-artwork.webp",
+      "thumb": "lecture07-assets/slide-45-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-46",
+      "title": "Recall scores: show the observations first",
+      "number": 46,
+      "alt": "The experimental dots represent [18, 31, 19, 29, 23, 26, 29, 21, 30, 24]. Control dots are [24, 13, 23, 17, 16, 20, 17, 15, 19, 26]. Repeat scores stack. Marks show group means 25 and 19, a difference of +6 pairs.",
+      "explanation": "The experimental dots represent [18, 31, 19, 29, 23, 26, 29, 21, 30, 24]. Control dots are [24, 13, 23, 17, 16, 20, 17, 15, 19, 26]. Repeat scores stack. Marks show group means 25 and 19, a difference of +6 pairs.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-46-artwork.webp",
+      "preview": "lecture07-assets/slide-46-preview.webp",
+      "thumb": "lecture07-assets/slide-46-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-47",
+      "title": "Recall scores: calculate the pooled t statistic",
+      "number": 47,
+      "alt": "The difference is six; the estimated SE of that difference is two.",
+      "explanation": "The groups each have n = 10, with means 25 and 19 and sums of squares 200 and 160. Pool their spreads as (200 + 160)/18 = 20. The estimated SE is √(20/10 + 20/10) = 2. The difference of six means gives t(18) = 3.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>t</mi><mo>=</mo><mfrac><mrow><mn>25</mn><mo>−</mo><mn>19</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mn>3</mn></math>"
+      ],
+      "artwork": "lecture07-assets/slide-47-artwork.webp",
+      "thumb": "lecture07-assets/slide-47-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-48",
+      "title": "Recall: the obtained t exceeds the critical magnitude",
+      "number": 48,
+      "alt": "On the t₁₈ density, both regions beyond ±2.101 are shaded. The observed line t = +3 lies in the right rejection region. Two-sided p = .0076854. Reject the zero-difference null.",
+      "explanation": "On the t₁₈ density, both regions beyond ±2.101 are shaded. The observed line t = +3 lies in the right rejection region. Two-sided p = .0076854. Reject the zero-difference null.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-48-artwork.webp",
+      "preview": "lecture07-assets/slide-48-preview.webp",
+      "thumb": "lecture07-assets/slide-48-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-49",
+      "title": "Recall: estimate the difference, not two separate means",
+      "number": 49,
+      "alt": "The interval estimates the experimental-minus-control population mean difference directly.",
+      "explanation": "The interval estimates the experimental-minus-control population mean difference directly. It is centered at 6 pairs recalled, and the 95% endpoints are 1.80 and 10.20. Zero falls left of the entire interval; comparing separate intervals for each group does not answer the same question.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-49-artwork.webp",
+      "preview": "lecture07-assets/slide-49-preview.webp",
+      "thumb": "lecture07-assets/slide-49-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-50",
+      "title": "Where should you look to test a zero mean difference at .05?",
+      "number": 50,
+      "alt": "Where should you look to test a zero mean difference at .05? Read the complete prompt in the explanation.",
+      "explanation": "Where should you look to test a zero mean difference at .05?\n\nA. At the overlap of raw scores\n\nB. At zero in the matched 95% interval for Δ\n\nC. At whether the two means are positive",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-50-artwork.webp",
+      "thumb": "lecture07-assets/slide-50-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-51",
+      "title": "Answer B · Where should you look to test a zero mean difference at .05?",
+      "number": 51,
+      "alt": "Use the 95% interval for the difference.",
+      "explanation": "Use the 95% interval for the difference.\n\nThe interval [1.80, 10.20] excludes zero. With the same two-sided pooled model, the test rejects at .05.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-51-artwork.webp",
+      "thumb": "lecture07-assets/slide-51-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-52",
+      "title": "Read a boxplot from the inside out",
+      "number": 52,
+      "alt": "Synthetic scores 1 through 8 and 18 produce type 7 quartiles Q₁ = 3, median 5 and Q₃ = 7. IQR = 4. The fences are −3 and 13. Whiskers extend to observed scores 1 and 8, and the point at 18 is flagged.",
+      "explanation": "Synthetic scores 1 through 8 and 18 produce type 7 quartiles Q₁ = 3, median 5 and Q₃ = 7. IQR = 4. The fences are −3 and 13. Whiskers extend to observed scores 1 and 8, and the point at 18 is flagged.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-52-artwork.webp",
+      "preview": "lecture07-assets/slide-52-preview.webp",
+      "thumb": "lecture07-assets/slide-52-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-53",
+      "title": "Recall distributions: inspect both groups",
+      "number": 53,
+      "alt": "On a common recall scale, experimental quartiles are 21.50, 25 and 29 with whiskers 18 and 31. Control quartiles are 16.25, 18 and 22.25 with whiskers 13 and 26. Dots show raw scores and diamonds mark means 25 and 19.",
+      "explanation": "On a common recall scale, experimental quartiles are 21.50, 25 and 29 with whiskers 18 and 31. Control quartiles are 16.25, 18 and 22.25 with whiskers 13 and 26. Dots show raw scores and diamonds mark means 25 and 19.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-53-artwork.webp",
+      "preview": "lecture07-assets/slide-53-preview.webp",
+      "thumb": "lecture07-assets/slide-53-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-54",
+      "title": "Design and distribution checks come first",
+      "number": 54,
+      "alt": "Three illustrations distinguish separate observations, a quantitative outcome with a distribution, and a common population variance for the pooled method.",
+      "explanation": "Three illustrations distinguish separate observations, a quantitative outcome with a distribution, and a common population variance for the pooled method.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-54-artwork.webp",
+      "preview": "lecture07-assets/slide-54-preview.webp",
+      "thumb": "lecture07-assets/slide-54-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-55",
+      "title": "Separate the design from the variance model",
+      "number": 55,
+      "alt": "Check whether each observation contributes independent information.",
+      "explanation": "Check whether each observation contributes independent information.\n\nUse two independent groups and a quantitative outcome.\n\nUnder independent normal populations with common variance, pooled t is exact.\n\nInspect skew and unusual values in each group. Larger samples may support approximate inference.\n\nWelch allows different variances. Dependence still requires a different approach.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-55-artwork.webp",
+      "thumb": "lecture07-assets/slide-55-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-56",
+      "title": "Variance ratios are screening heuristics",
+      "number": 56,
+      "alt": "Experimental variance 22.22 and control variance 17.78 are shown as bars. The larger divided by the smaller gives 1.25. The course screens with <4 for equal n and <2 for unequal n.",
+      "explanation": "Experimental variance 22.22 and control variance 17.78 are shown as bars. The larger divided by the smaller gives 1.25. The course screens with <4 for equal n and <2 for unequal n.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-56-artwork.webp",
+      "preview": "lecture07-assets/slide-56-preview.webp",
+      "thumb": "lecture07-assets/slide-56-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-57",
+      "title": "Welch retains the separate variance contributions",
+      "number": 57,
+      "alt": "For unequal spreads and sample sizes, do not force a common variance estimate.",
+      "explanation": "The summary groups contribute 36/10 = 3.6 and 4/20 = .2 to the variance of their difference. Take the square root of their sum for Welch’s SE, about 1.9494. The larger variance is in the smaller group, so this example is sensitive to the variance assumption.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>SE</mi><mo>=</mo><msqrt><mn>3.6</mn><mo>+</mo><mn>.2</mn></msqrt><mo>≈</mo><mn>1.9494</mn></math>"
+      ],
+      "artwork": "lecture07-assets/slide-57-artwork.webp",
+      "thumb": "lecture07-assets/slide-57-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-58",
+      "title": "Welch changes the reference degrees of freedom",
+      "number": 58,
+      "alt": "Let a = s₁²/n₁ and b = s₂²/n₂. Then df_W = (a+b)²/[a²/(n₁−1)+b²/(n₂−1)]. With a = 3.6 and b = .2, df_W = 10.01314, t = 2.56495, p = .0281066, and 95% CI [0.6573, 9.3427].",
+      "explanation": "Welch uses the two separate variance contributions to approximate a reference degrees of freedom. Here they are a = 3.6 and b = .2. The calculated df is about 10.01314, giving t ≈ 2.56495 and two-sided p ≈ .0281066. Retain fractional df in software.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>df</mi><mo>=</mo><mfrac><msup><mrow><mo>(</mo><mn>3.6</mn><mo>+</mo><mn>.2</mn><mo>)</mo></mrow><mn>2</mn></msup><mrow><mfrac><msup><mrow><mn>3.6</mn></mrow><mn>2</mn></msup><mn>9</mn></mfrac><mo>+</mo><mfrac><msup><mrow><mn>.2</mn></mrow><mn>2</mn></msup><mn>19</mn></mfrac></mrow></mfrac></math>"
+      ],
+      "artwork": "lecture07-assets/slide-58-artwork.webp",
+      "preview": "lecture07-assets/slide-58-preview.webp",
+      "thumb": "lecture07-assets/slide-58-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-59",
+      "title": "Pooled and Welch: same difference, different uncertainty",
+      "number": 59,
+      "alt": "Both procedures estimate a difference of 5.",
+      "explanation": "Both procedures estimate a difference of 5. Pooled versus Welch estimates are SE 1.4639 versus 1.9494, df 28 versus about 10.013, t 3.416 versus 2.565, and two-sided p .0020 versus .0281. The higher variance belongs to the smaller group, so pooling has a noticeable effect on the uncertainty.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-59-artwork.webp",
+      "thumb": "lecture07-assets/slide-59-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-60",
+      "title": "Why Welch df may be smaller",
+      "number": 60,
+      "alt": "The group with the larger variance contribution can dominate the uncertainty.",
+      "explanation": "The group with the larger variance contribution can dominate the uncertainty.\n\nLet a = s₁²/n₁ and b = s₂²/n₂. Welch df uses both contributions and both group df.\n\nWith positive variances it equals pooled df only when a/(n₁ − 1) = b/(n₂ − 1).\n\nEqual sample variances with unequal n do not meet that condition.\n\nIn the synthetic example, D = 5 and the Welch 95% CI is [0.66, 9.34].",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-60-artwork.webp",
+      "thumb": "lecture07-assets/slide-60-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-61",
+      "title": "What can change when you switch from pooled t to Welch?",
+      "number": 61,
+      "alt": "What can change when you switch from pooled t to Welch? Read the complete prompt in the explanation.",
+      "explanation": "What can change when you switch from pooled t to Welch?\n\nA. Only the difference of means\n\nB. Only the sign of t\n\nC. The estimated SE and reference df",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-61-artwork.webp",
+      "thumb": "lecture07-assets/slide-61-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-62",
+      "title": "Answer C · What can change when you switch from pooled t to Welch?",
+      "number": 62,
+      "alt": "The estimated SE and reference df can change.",
+      "explanation": "The estimated SE and reference df can change.\n\nFor the same difference of 5, pooled SE is 1.4639 with df 28. Welch SE is 1.9494 with df 10.013.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-62-artwork.webp",
+      "thumb": "lecture07-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "Cohen’s d: measure the size of the difference",
+      "number": 63,
+      "alt": "The observed mean difference is scaled by the pooled SD, not the estimated SE.",
+      "explanation": "The observed mean difference is scaled by the pooled SD, not the estimated SE.\n\nd = 6/√20 = 1.342 t = 6/2 = 3.00\n\nd uses pooled SD. In this zero-null test, t = d / √(1/n₁ + 1/n₂).",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-63-artwork.webp",
+      "thumb": "lecture07-assets/slide-63-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-64",
+      "title": "Report evidence, magnitude and uncertainty together",
+      "number": 64,
+      "alt": "A significant result is not a causal conclusion or a measure of importance.",
+      "explanation": "A significant result is not a causal conclusion or a measure of importance.\n\nt(18) = 3.00\n\n95% CI [1.80, 10.20]\n\nd = 1.34\n\nTwo-sided p = .0077. Assess group comparability before making a causal claim.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-64-artwork.webp",
+      "thumb": "lecture07-assets/slide-64-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-65",
+      "title": "Write the recall result in context",
+      "number": 65,
+      "alt": "State what was observed and which model produced the interval.",
+      "explanation": "State what was observed and which model produced the interval.\n\nThe imagery group recalled more pairs (M = 25.00, SD = 4.71) than the control group (M = 19.00, SD = 4.22).\n\nThe pooled estimated difference was 6.00 pairs, 95% CI [1.80, 10.20], t(18) = 3.00, p = .0077, d = 1.34.\n\nGroup comparability limits what can be concluded about imagery as a cause.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-65-artwork.webp",
+      "thumb": "lecture07-assets/slide-65-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-66",
+      "title": "Confidence level and sample size affect interval width",
+      "number": 66,
+      "alt": "All four synthetic intervals share mean 50, SD 8 and one axis. For n = 16, 95% and 99% half-widths are 4.26 and 5.89. For n = 64 they are 2.00 and 2.66. Higher confidence widens the interval at fixed n.",
+      "explanation": "All four synthetic intervals share mean 50, SD 8 and one axis. For n = 16, 95% and 99% half-widths are 4.26 and 5.89. For n = 64 they are 2.00 and 2.66. Higher confidence widens the interval at fixed n.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-66-artwork.webp",
+      "preview": "lecture07-assets/slide-66-preview.webp",
+      "thumb": "lecture07-assets/slide-66-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-67",
+      "title": "At n = 16 and fixed s, what happens when confidence rises to 99%?",
+      "number": 67,
+      "alt": "At n = 16 and fixed s, what happens when confidence rises to 99%? Read the complete prompt in the explanation.",
+      "explanation": "At n = 16 and fixed s, what happens when confidence rises to 99%?\n\nA. The interval widens\n\nB. The interval narrows\n\nC. The center moves up",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-67-artwork.webp",
+      "thumb": "lecture07-assets/slide-67-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-68",
+      "title": "Answer A · At n = 16 and fixed s, what happens when confidence rises to 99%?",
+      "number": 68,
+      "alt": "The interval widens and retains its center.",
+      "explanation": "The interval widens and retains its center.\n\nWith mean 50 and s = 8, the half-width rises from 4.26 to 5.89 because the critical t grows.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-68-artwork.webp",
+      "thumb": "lecture07-assets/slide-68-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-69",
+      "title": "Choose a test by the design and variance model",
+      "number": 69,
+      "alt": "Start by identifying what was measured and which observations are independent.",
+      "explanation": "Start by identifying what was measured and which observations are independent.\n\nWhat is the comparison?\n\nTwo independent groups\n\nDifference in population means\n\nWelch or pooled t*\n\nSame people or matched pairs\n\n* Pooled requires a defensible common-variance assumption. Related samples follow next lecture.\n\nLecture slides 13, 21–29, 40–45 • Related samples deferred to Lecture 08.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-69-artwork.webp",
+      "thumb": "lecture07-assets/slide-69-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-70",
+      "title": "Practice and next lecture",
+      "number": 70,
+      "alt": "Choose the design before choosing the formula.",
+      "explanation": "Choose the design before choosing the formula.\n\nFind exercises by chapter and number. The lecture omits the η² and ω² sections.\n\nNext lecture previews how related observations address comparability. The course also previews comparisons of more than two groups.",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-70-artwork.webp",
+      "thumb": "lecture07-assets/slide-70-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-71",
+      "title": "References and distribution demonstration",
+      "number": 71,
+      "alt": "Course source followed by the assigned and supporting readings.",
+      "explanation": "Course source followed by the assigned and supporting readings.\n\nSigal, M. (2026, November 9). Beyond Z / Under the t [Lecture slides]. Simon Fraser University.\n\nPrivitera, G. J. (2018). Essential statistics for the behavioral sciences (2nd ed., Chs. 8–9). SAGE.\n\nPrivitera, G. J. (2024). Statistics for the behavioral sciences (Chs. 9–10). SAGE.\n\nMagnusson, K. Student’s t distribution. R Psychologist. rpsychologist.com/d3/tdist/",
+      "keywords": "",
+      "artwork": "lecture07-assets/slide-71-artwork.webp",
+      "thumb": "lecture07-assets/slide-71-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "releaseStatus": "public-v1.0",
+  "pdf": "pdf/lecture07-student.pdf"
+}

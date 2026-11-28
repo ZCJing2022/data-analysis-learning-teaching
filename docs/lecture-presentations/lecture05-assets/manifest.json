@@ -1,0 +1,933 @@
+{
+  "number": 5,
+  "title": "Probability and the Central Limit Theorem",
+  "version": "V2",
+  "studyGuide": "../study-guides/week05-probability-clt.html",
+  "practice": "../study-guides/week05-probability-clt.html#assignment-style-practice",
+  "slideCount": 79,
+  "sections": [
+    {
+      "title": "I · Probability and repeated trials",
+      "start": 1
+    },
+    {
+      "title": "II · From individual scores to samples",
+      "start": 23
+    },
+    {
+      "title": "III · Build a sampling distribution",
+      "start": 36
+    },
+    {
+      "title": "IV · Center, width and shape",
+      "start": 47
+    },
+    {
+      "title": "V · Standard error and precision",
+      "start": 55
+    },
+    {
+      "title": "VI · Standardize a mean and assess rarity",
+      "start": 67
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "How unusual is this sample?",
+      "number": 1,
+      "alt": "PSYC210 · Lecture 05 · Probability and the CLT",
+      "explanation": "PSYC210 · Lecture 05 · Probability and the CLT\n\nPrivate supplementary resource · Adapted from Dr. Matthew Sigal’s lecture",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-01-artwork.webp",
+      "thumb": "lecture05-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "Lecture 05 learning objectives",
+      "number": 2,
+      "alt": "Use probability to interpret a sample mean under a model.",
+      "explanation": "Use probability to interpret a sample mean under a model.\n\nList a sample space and choose a probability rule.\n\nDistinguish individual scores, one sample and a distribution of means.\n\nUse the Central Limit Theorem and standard error to locate a sample mean.\n\nInterpret an unusual result under a specified model.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-02-artwork.webp",
+      "thumb": "lecture05-assets/slide-02-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-03",
+      "title": "List what can happen first",
+      "number": 3,
+      "alt": "A sample space contains every elementary outcome.",
+      "explanation": "A sample space contains every elementary outcome.\n\nRoll a six\n\nRoll 1 or 6\n\nRoll an even number\n\nFair coin: 1/2 each\n\nEvery row shows the same complete six-face sample space.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-03-artwork.webp",
+      "thumb": "lecture05-assets/slide-03-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-04",
+      "title": "One roll: what is the chance of a six?",
+      "number": 4,
+      "alt": "Every face of a fair six-sided die is equally likely.",
+      "explanation": "Every face of a fair six-sided die is equally likely.\n\nP(A) = 1/6 ≈ 0.1667\n\nFavorable outcomes ÷ equally likely outcomes",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-04-artwork.webp",
+      "thumb": "lecture05-assets/slide-04-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-05",
+      "title": "One roll: what is the chance of a one or six?",
+      "number": 5,
+      "alt": "Every face of a fair six-sided die is equally likely.",
+      "explanation": "Every face of a fair six-sided die is equally likely.\n\nP(A) = 2/6 ≈ 0.3333\n\nFavorable outcomes ÷ equally likely outcomes",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-05-artwork.webp",
+      "thumb": "lecture05-assets/slide-05-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-06",
+      "title": "One roll: what is the chance of an even number?",
+      "number": 6,
+      "alt": "Every face of a fair six-sided die is equally likely.",
+      "explanation": "Every face of a fair six-sided die is equally likely.\n\nP(A) = 3/6 = 0.5000\n\nFavorable outcomes ÷ equally likely outcomes",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-06-artwork.webp",
+      "thumb": "lecture05-assets/slide-06-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-07",
+      "title": "One card: a single ace or any diamond?",
+      "number": 7,
+      "alt": "A standard 52-card deck has four suits, each with 13 ranks.",
+      "explanation": "A standard 52-card deck has four suits, each with 13 ranks.\n\nAce of Spades: 1/52 ≈ 0.0192\n\nAny diamond: 13/52 = 0.25",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-07-artwork.webp",
+      "thumb": "lecture05-assets/slide-07-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-08",
+      "title": "Translate a visual event into notation",
+      "number": 8,
+      "alt": "P(A) = #(A) ÷ #(S), when outcomes in S are equally likely.",
+      "explanation": "P(A) = #(A) ÷ #(S), when outcomes in S are equally likely.\n\nFair coin: P(heads) = 1/2.\n\nFair die: P(6) = 1/6. P(1 or 6) = 2/6. P(even) = 3/6.\n\nCards: P(Ace of Spades) = 1/52. P(diamond) = 13/52 = 1/4.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-08-artwork.webp",
+      "thumb": "lecture05-assets/slide-08-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-09",
+      "title": "Check · identify the sample space",
+      "number": 9,
+      "alt": "Check · identify the sample space Read the complete prompt in the explanation.",
+      "explanation": "Check · identify the sample space\n\nExperiment: roll one fair die. Which set is the entire sample space?\n\nA. {1, 2, 3, 4, 5, 6}\n\nB. {2, 4, 6}\n\nC. {1, 3, 5}",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-09-artwork.webp",
+      "thumb": "lecture05-assets/slide-09-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-10",
+      "title": "Answer · A · identify the sample space",
+      "number": 10,
+      "alt": "The experiment has six possible faces.",
+      "explanation": "The experiment has six possible faces.\n\nS = {1, 2, 3, 4, 5, 6}. The event is {2, 4, 6}.\n\nThree of the six equally likely outcomes are even.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-10-artwork.webp",
+      "thumb": "lecture05-assets/slide-10-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-11",
+      "title": "Replacement changes the second draw",
+      "number": 11,
+      "alt": "The probability of a second ace depends on whether the first card is returned.",
+      "explanation": "Follow the two branches of the draws. If the first item is replaced, the second draw starts from the same set. Without replacement, update the denominator and the number of favorable outcomes before calculating the conditional probability.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-11-artwork.webp",
+      "thumb": "lecture05-assets/slide-11-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-12",
+      "title": "Choose the probability rule after checking the design",
+      "number": 12,
+      "alt": "Use the conditional chance along a path and count overlap only once.",
+      "explanation": "Use the conditional chance along a path and count overlap only once.\n\nP(A ∩ B) = P(A) × P(B | A). If independent, P(B | A) = P(B).\n\nP(A ∪ B) = P(A) + P(B) − P(A ∩ B). Mutually exclusive events have zero overlap.\n\nTwo dice, first 6 then 1: 1/36. One 6 and one 1 in either order: 2/36.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-12-artwork.webp",
+      "thumb": "lecture05-assets/slide-12-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-13",
+      "title": "Two dice: distinguish ordered outcomes",
+      "number": 13,
+      "alt": "First die shows 6 and second die shows 1. There are 36 equally likely ordered pairs.",
+      "explanation": "First die shows 6 and second die shows 1. There are 36 equally likely ordered pairs.\n\nFirst die ↓\n\nSecond die →\n\nFirst die = 6\n\nSecond die = 1\n\nP = (1/6)(1/6)\n\n= 1/36 ≈ 0.0278\n\nEither order: (6,1) or (1,6).\n\n2 of 36 outcomes → 2/36 ≈ 0.0556.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-13-artwork.webp",
+      "thumb": "lecture05-assets/slide-13-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-14",
+      "title": "Why subtract the overlap?",
+      "number": 14,
+      "alt": "The Ace of Diamonds belongs to both events.",
+      "explanation": "The Ace of Diamonds belongs to both events.\n\nP(ace or diamond) = 4/52 + 13/52 − 1/52 = 16/52.\n\nThe shared card is counted once in the ace group and once in the diamond group.\n\nOn one die, 1 and 6 are mutually exclusive. Their union needs no overlap correction.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-14-artwork.webp",
+      "thumb": "lecture05-assets/slide-14-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-15",
+      "title": "“Or” includes overlapping outcomes only once",
+      "number": 15,
+      "alt": "A fair die: A = even; B = greater than 3.",
+      "explanation": "For the even event and the greater-than-three event, outcomes 4 and 6 appear in both sets. Add the two individual probabilities and subtract the overlap once: 3/6 + 3/6 − 2/6 = 4/6.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>6</mn></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mn>6</mn></mrow></mfrac><mo>−</mo><mfrac><mrow><mn>2</mn></mrow><mrow><mn>6</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn></mrow><mrow><mn>6</mn></mrow></mfrac></math>"
+      ],
+      "artwork": "lecture05-assets/slide-15-artwork.webp",
+      "thumb": "lecture05-assets/slide-15-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-16",
+      "title": "Check · when are events independent?",
+      "number": 16,
+      "alt": "Check · when are events independent? Read the complete prompt in the explanation.",
+      "explanation": "Check · when are events independent?\n\nOn one fair die, A is rolling 1 and B is rolling 6. Which statement holds?\n\nA. A and B are independent.\n\nB. A and B are mutually exclusive and dependent.\n\nC. Their intersection has probability 1/36.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-16-artwork.webp",
+      "thumb": "lecture05-assets/slide-16-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-17",
+      "title": "Answer · B · when are events independent?",
+      "number": 17,
+      "alt": "Seeing a 1 means a 6 could not also occur.",
+      "explanation": "Seeing a 1 means a 6 could not also occur.\n\nP(6 | 1) = 0 and P(6) = 1/6.\n\nMutual exclusivity describes overlap; independence describes a change in chance.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-17-artwork.webp",
+      "thumb": "lecture05-assets/slide-17-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-18",
+      "title": "Law of Large Numbers: the long-run pattern",
+      "number": 18,
+      "alt": "Coin-toss examples reported on Sigal’s lecture slide 11.",
+      "explanation": "Coin-toss examples reported on Sigal’s lecture slide 11.\n\nTosses: 4; Heads: 1; Head proportion: 0.2500\n\nTosses: 100; Heads: 64; Head proportion: 0.6400\n\nTosses: 1000; Heads: 582; Head proportion: 0.5820\n\nTosses: 10000; Heads: 4989; Head proportion: 0.4989",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-18-artwork.webp",
+      "thumb": "lecture05-assets/slide-18-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-19",
+      "title": "Long-run proportion is not a short-run promise",
+      "number": 19,
+      "alt": "Law of large numbers. Same seeded path at 10, 100, 1000 tosses; fixed proportion scale and 0.50 reference.",
+      "explanation": "The horizontal axis counts coin tosses; the vertical axis shows the cumulative proportion of heads. The model line is 0.50. The first few outcomes have large effects on the running fraction, while later outcomes each have less influence. The path does not need to approach 0.50 monotonically.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-19-artwork.webp",
+      "preview": "lecture05-assets/slide-19-preview.webp",
+      "thumb": "lecture05-assets/slide-19-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-20",
+      "title": "Gambler’s fallacy: five heads do not make tails due",
+      "number": 20,
+      "alt": "For independent fair tosses, the sixth toss still has probability 0.50 for either outcome.",
+      "explanation": "For independent fair tosses, the sixth toss still has probability 0.50 for either outcome.\n\nA streak is not a debt that the next toss must repay.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-20-artwork.webp",
+      "thumb": "lecture05-assets/slide-20-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-21",
+      "title": "Check · does the coin owe a tail?",
+      "number": 21,
+      "alt": "Check · does the coin owe a tail? Read the complete prompt in the explanation.",
+      "explanation": "Check · does the coin owe a tail?\n\nA fair coin has shown H H H H H. What is P(tails on toss 6)?\n\nA. Greater than 0.50\n\nB. Less than 0.50\n\nC. Exactly 0.50",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-21-artwork.webp",
+      "thumb": "lecture05-assets/slide-21-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-22",
+      "title": "Answer · C · does the coin owe a tail?",
+      "number": 22,
+      "alt": "One independent toss does not compensate for the previous ones.",
+      "explanation": "One independent toss does not compensate for the previous ones.\n\nP(T on toss 6 | H on first 5) = 0.50.\n\nA past streak and a long-run proportion are different questions.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-22-artwork.webp",
+      "thumb": "lecture05-assets/slide-22-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-23",
+      "title": "Draw the event before reading the table",
+      "number": 23,
+      "alt": "Review for an individual observation under a specified normal model.",
+      "explanation": "Review for an individual observation under a specified normal model.\n\nIdentify μ and σ, then use z = (X − μ) ÷ σ.\n\nShade the requested region. For an outer tail, use Beyond at |z|.\n\nRead the center-to-z column for a central slice. Match the table convention.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-23-artwork.webp",
+      "thumb": "lecture05-assets/slide-23-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-24",
+      "title": "Which side is farther from the center?",
+      "number": 24,
+      "alt": "Source cutoffs, with illustrative normal reference μ = 50 and σ = 10.",
+      "explanation": "Source cutoffs, with illustrative normal reference μ = 50 and σ = 10.\n\n53 · z = +0.30 · right 0.3821\n\n44 · z = −0.60 · left 0.2743\n\n68 · z = +1.80 · right 0.0359\n\n38 · z = −1.20 · left 0.1151",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-24-artwork.webp",
+      "thumb": "lecture05-assets/slide-24-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-25",
+      "title": "How much area is above IQ 140?",
+      "number": 25,
+      "alt": "Individual IQ-like score · normal model μ = 100, σ = 15.",
+      "explanation": "Individual IQ-like score · normal model μ = 100, σ = 15.\n\nz = (140 − 100) ÷ 15 ≈ +2.67.\n\nBeyond 2.67 gives about 0.0038.\n\nFull model area ≈ 0.00383.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-25-artwork.webp",
+      "thumb": "lecture05-assets/slide-25-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-26",
+      "title": "How much area is between 120 and 140?",
+      "number": 26,
+      "alt": "Individual IQ-like score · normal model μ = 100, σ = 15.",
+      "explanation": "Individual IQ-like score · normal model μ = 100, σ = 15.\n\nThe limits are z ≈ +1.33 and +2.67.\n\nSubtract the two Beyond entries: 0.0918 − 0.0038 ≈ 0.0880.\n\nFull model area ≈ 0.08738.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-26-artwork.webp",
+      "thumb": "lecture05-assets/slide-26-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-27",
+      "title": "How much area is between 90 and 109?",
+      "number": 27,
+      "alt": "Individual IQ-like score · normal model μ = 100, σ = 15.",
+      "explanation": "Individual IQ-like score · normal model μ = 100, σ = 15.\n\nThe limits are z ≈ −0.67 and +0.60.\n\nAdd the two center areas: 0.2486 + 0.2257 ≈ 0.4743.\n\nFull model area ≈ 0.47325.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-27-artwork.webp",
+      "thumb": "lecture05-assets/slide-27-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-28",
+      "title": "Same population, different sample means",
+      "number": 28,
+      "alt": "Both samples come from the same population with mean 100.",
+      "explanation": "Both samples come from the same population with mean 100. Sample A contains 85, 95, 105 and 95; its total of 380 divided by four gives a mean of 95, or 5 below the population mean. Sample B contains 100, 110, 105 and 105; its total of 420 divided by four gives a mean of 105, or 5 above. The two signed differences illustrate sampling error in opposite directions. Neither difference by itself establishes a mistake or bias.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-28-artwork.webp",
+      "thumb": "lecture05-assets/slide-28-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-29",
+      "title": "Three different reasons a result can differ",
+      "number": 29,
+      "alt": "Define the target population and how the sample represents it.",
+      "explanation": "Define the target population and how the sample represents it.\n\nSampling error: a statistic varies by chance across random samples.\n\nMeasurement error: a recorded value differs from what it is meant to measure.\n\nSelection bias: the sampling process systematically favors some people or outcomes.\n\nA larger sample improves precision. Representativeness still depends on the design.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-29-artwork.webp",
+      "thumb": "lecture05-assets/slide-29-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-30",
+      "title": "Three samples for each size",
+      "number": 30,
+      "alt": "Population parameters stay fixed at μ = 100 and σ = 15.",
+      "explanation": "Population parameters stay fixed at μ = 100 and σ = 15.\n\nn: 1; Means of samples 1, 2, 3: 99.74 · 88.24 · 119.90; Sample SDs s₁, s₂, s₃: — · — · —\n\nn: 2; Means of samples 1, 2, 3: 85.78 · 115.30 · 96.36; Sample SDs s₁, s₂, s₃: 15.19 · 20.73 · 4.88",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-30-artwork.webp",
+      "thumb": "lecture05-assets/slide-30-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-31",
+      "title": "Three samples for each size",
+      "number": 31,
+      "alt": "Population parameters stay fixed at μ = 100 and σ = 15.",
+      "explanation": "Population parameters stay fixed at μ = 100 and σ = 15.\n\nn: 10; Means of samples 1, 2, 3: 99.31 · 93.53 · 111.12; Sample SDs s₁, s₂, s₃: 13.89 · 16.07 · 10.37\n\nn: 25; Means of samples 1, 2, 3: 101.13 · 97.91 · 105.70; Sample SDs s₁, s₂, s₃: 15.16 · 15.18 · 12.37",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-31-artwork.webp",
+      "thumb": "lecture05-assets/slide-31-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-32",
+      "title": "Three samples for each size",
+      "number": 32,
+      "alt": "Population parameters stay fixed at μ = 100 and σ = 15.",
+      "explanation": "Population parameters stay fixed at μ = 100 and σ = 15.\n\nn: 1000; Means of samples 1, 2, 3: 100.45 · 99.90 · 100.04; Sample SDs s₁, s₂, s₃: 14.87 · 15.29 · 15.52",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-32-artwork.webp",
+      "thumb": "lecture05-assets/slide-32-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-33",
+      "title": "Average the averages as a simulation summary",
+      "number": 33,
+      "alt": "The model target is 100. Finite replicates still vary.",
+      "explanation": "The model target is 100. Finite replicates still vary.\n\nn = 25: (101.13 + 97.91 + 105.70) ÷ 3 = 101.58.\n\nn = 1,000, later slide: (100.23 + 100.01 + 100.05) ÷ 3 ≈ 100.10.\n\nThe earlier n = 1,000 table lists different draws. Keep the examples separate.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-33-artwork.webp",
+      "thumb": "lecture05-assets/slide-33-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-34",
+      "title": "Check · chance difference or systematic bias?",
+      "number": 34,
+      "alt": "Check · chance difference or systematic bias? Read the complete prompt in the explanation.",
+      "explanation": "Check · chance difference or systematic bias?\n\nAn intact random sample has mean 95 while the population mean is 100. What does that establish?\n\nA. A realized sampling difference of −5, with no evidence here of its cause beyond the design.\n\nB. The instrument underestimates every score by 5.\n\nC. The selection process necessarily excluded high scorers.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-34-artwork.webp",
+      "thumb": "lecture05-assets/slide-34-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-35",
+      "title": "Answer · A · chance difference or systematic bias?",
+      "number": 35,
+      "alt": "A sample statistic can differ from its parameter by chance.",
+      "explanation": "A sample statistic can differ from its parameter by chance.\n\n95 − 100 = −5. The sign identifies the direction of the realized difference.\n\nLook for separate evidence of measurement error or selection bias.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-35-artwork.webp",
+      "thumb": "lecture05-assets/slide-35-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-36",
+      "title": "Each sample contributes one mean",
+      "number": 36,
+      "alt": "Process 1 of 4 equally probable ordered samples, with replacement.",
+      "explanation": "Process 1 of 4 equally probable ordered samples, with replacement.\n\nMean = 0\n\nMean = ?\n\nRecord the next sample mean on the same axis.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-36-artwork.webp",
+      "thumb": "lecture05-assets/slide-36-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-37",
+      "title": "Each sample contributes one mean",
+      "number": 37,
+      "alt": "Process 2 of 4 equally probable ordered samples, with replacement.",
+      "explanation": "Process 2 of 4 equally probable ordered samples, with replacement.\n\nMean = 0\n\nMean = 1\n\nMean = ?\n\nRecord the next sample mean on the same axis.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-37-artwork.webp",
+      "thumb": "lecture05-assets/slide-37-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-38",
+      "title": "Each sample contributes one mean",
+      "number": 38,
+      "alt": "Process 3 of 4 equally probable ordered samples, with replacement.",
+      "explanation": "Process 3 of 4 equally probable ordered samples, with replacement.\n\nMean = 0\n\nMean = 1\n\nMean = ?\n\nRecord the next sample mean on the same axis.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-38-artwork.webp",
+      "thumb": "lecture05-assets/slide-38-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-39",
+      "title": "Each sample contributes one mean",
+      "number": 39,
+      "alt": "Process 4 of 4 equally probable ordered samples, with replacement.",
+      "explanation": "The four ordered paths are (0, 0), (0, 2), (2, 0), and (2, 2). For independent draws with replacement they are equally probable. Their means are 0, 1, 1, and 2; the two paths producing a mean of 1 together have probability one-half.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-39-artwork.webp",
+      "thumb": "lecture05-assets/slide-39-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-40",
+      "title": "Combine samples that give the same mean",
+      "number": 40,
+      "alt": "Every bar represents probability of an entire sample’s mean.",
+      "explanation": "Every bar represents probability of an entire sample’s mean.\n\nExact distribution · n = 2\n\nP(X̄ = 0) = 0.25 · P(X̄ = 1) = 0.50 · P(X̄ = 2) = 0.25",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-40-artwork.webp",
+      "thumb": "lecture05-assets/slide-40-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-41",
+      "title": "The mean itself has a center and spread",
+      "number": 41,
+      "alt": "Use the exact distribution of means, not the original values alone.",
+      "explanation": "Use the exact distribution of means, not the original values alone.\n\nCenter: 0 × 0.25 + 1 × 0.50 + 2 × 0.25 = 1.\n\nVariance: (0 − 1)² × 0.25 + 0 + (2 − 1)² × 0.25 = 0.5.\n\nStandard error: √0.5 ≈ 0.707107.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-41-artwork.webp",
+      "thumb": "lecture05-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "Three distributions, three meanings",
+      "number": 42,
+      "alt": "The population distribution contains individual values.",
+      "explanation": "The population distribution contains individual values. The distribution inside a particular sample contains the observations in that sample. The sampling distribution uses one statistic, such as a mean, from each possible sample or from each repeat in a simulation. Check what a point represents before interpreting the spread.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-42-artwork.webp",
+      "preview": "lecture05-assets/slide-42-preview.webp",
+      "thumb": "lecture05-assets/slide-42-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-43",
+      "title": "Define the sampling distribution",
+      "number": 43,
+      "alt": "The probability distribution of a statistic under a specified sampling design.",
+      "explanation": "The probability distribution of a statistic under a specified sampling design.\n\nSpecify the population, sample size and sampling design.\n\nDraw one sample → calculate one statistic → record it.\n\nRepeat with the same design. The resulting histogram estimates the distribution.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-43-artwork.webp",
+      "thumb": "lecture05-assets/slide-43-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-44",
+      "title": "One sample looks wider than many means",
+      "number": 44,
+      "alt": "The single-sample panel shows individual scores.",
+      "explanation": "The single-sample panel shows individual scores. The other panel shows one mean from each repeated sample. A mean varies less from sample to sample than an individual score does when the observations are independent.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-44-artwork.webp",
+      "thumb": "lecture05-assets/slide-44-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-45",
+      "title": "Check · what is one plotted mean?",
+      "number": 45,
+      "alt": "Check · what is one plotted mean? Read the complete prompt in the explanation.",
+      "explanation": "Check · what is one plotted mean?\n\nA simulation makes 160 samples of 30 scores. How many sample means are recorded?\n\nA. 30\n\nB. 160\n\nC. 4,800",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-45-artwork.webp",
+      "thumb": "lecture05-assets/slide-45-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-46",
+      "title": "Answer · B · what is one plotted mean?",
+      "number": 46,
+      "alt": "Each sample yields one average.",
+      "explanation": "Each sample yields one average.\n\n30 observations inside one sample → one plotted mean.\n\n160 repetitions → 160 plotted means, from 4,800 total observations.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-46-artwork.webp",
+      "thumb": "lecture05-assets/slide-46-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-47",
+      "title": "Central Limit Theorem: center, width and shape",
+      "number": 47,
+      "alt": "Independent identically distributed observations with finite mean and variance.",
+      "explanation": "Across independent samples from the same finite-variance population, the mean of sample means is the population mean, and the standard error shrinks as σ/√n. The central limit theorem concerns the approach of the standardized mean’s distribution toward a normal shape. More simulation repetitions reveal that distribution more clearly without changing sample size.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>SE</mi><mo>=</mo><mfrac><mi>σ</mi><msqrt><mi>n</mi></msqrt></mfrac></math>"
+      ],
+      "artwork": "lecture05-assets/slide-47-artwork.webp",
+      "thumb": "lecture05-assets/slide-47-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-48",
+      "title": "Keep the population skewed",
+      "number": 48,
+      "alt": "P(X = 0) = 0.75 and P(X = 4) = 0.25.",
+      "explanation": "P(X = 0) = 0.75 and P(X = 4) = 0.25.\n\nPopulation · one observation\n\nMean = 1 · Variance = 3 · SD = √3 ≈ 1.73205",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-48-artwork.webp",
+      "thumb": "lecture05-assets/slide-48-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-49",
+      "title": "The sampling distribution changes with n",
+      "number": 49,
+      "alt": "The two-valued population gives X = 0 with probability .75 and X = 4 with probability .25, so its mean is 1.",
+      "explanation": "The two-valued population gives X = 0 with probability .75 and X = 4 with probability .25, so its mean is 1. The stems plot exact probabilities of attainable sample means. Increasing n makes nearby possible means closer together and concentrates more mass near 1, while every finite-n distribution shown is discrete.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-49-artwork.webp",
+      "preview": "lecture05-assets/slide-49-preview.webp",
+      "thumb": "lecture05-assets/slide-49-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-50",
+      "title": "Separate narrowing from increasing normality",
+      "number": 50,
+      "alt": "CLT standardized shape. Exact PMFs for n=1,4,16,64; shared axes; distinguish mass from density; note discrete finite n.",
+      "explanation": "Compare the centers, widths and shapes on common axes. Increasing n can make the sampling distribution narrower and more nearly normal. These are two distinct changes. The population distribution itself stays fixed in the comparison.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-50-artwork.webp",
+      "preview": "lecture05-assets/slide-50-preview.webp",
+      "thumb": "lecture05-assets/slide-50-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-51",
+      "title": "More repetitions reveal the same distribution",
+      "number": 51,
+      "alt": "Each bar shows a relative frequency of a sample mean from a prefix of the same simulation.",
+      "explanation": "Each bar shows a relative frequency of a sample mean from a prefix of the same simulation. The dots show the exact target probabilities. The populations and sample size n = 16 are held fixed as repetitions rise from 50 to 500 to 10,000. More repetitions improve estimation of the same discrete target; they do not change its model standard error or its exact shape.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-51-artwork.webp",
+      "preview": "lecture05-assets/slide-51-preview.webp",
+      "thumb": "lecture05-assets/slide-51-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-52",
+      "title": "Larger samples change the distribution itself",
+      "number": 52,
+      "alt": "Hold R fixed at 10,000 and vary n.",
+      "explanation": "Hold R fixed at 10,000 and vary n.\n\nTeal = simulated proportions • Amber = exact probabilities",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-52-artwork.webp",
+      "preview": "lecture05-assets/slide-52-preview.webp",
+      "thumb": "lecture05-assets/slide-52-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-53",
+      "title": "Check · which dial changes the model?",
+      "number": 53,
+      "alt": "Check · which dial changes the model? Read the complete prompt in the explanation.",
+      "explanation": "Check · which dial changes the model?\n\nIncrease R from 20 to 800, holding the population and n fixed. What changes?\n\nA. The theoretical mean changes.\n\nB. The theoretical SE shrinks.\n\nC. The simulated estimate generally becomes more stable.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-53-artwork.webp",
+      "thumb": "lecture05-assets/slide-53-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-54",
+      "title": "Answer · C · which dial changes the model?",
+      "number": 54,
+      "alt": "The number of repetitions changes the Monte Carlo estimate.",
+      "explanation": "The number of repetitions changes the Monte Carlo estimate.\n\nThe theoretical distribution stays fixed at the same n.\n\nIncreasing n instead changes the distribution of the sample mean.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-54-artwork.webp",
+      "thumb": "lecture05-assets/slide-54-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-55",
+      "title": "Means cluster more tightly as n grows",
+      "number": 55,
+      "alt": "Read the five curves on the common horizontal score scale.",
+      "explanation": "Read the five curves on the common horizontal score scale. For population mean 100 and SD 15, sample sizes 1, 2, 10, 25 and 1,000 give standard errors 15.000, 10.607, 4.743, 3.000 and 0.474. The rows rescale density heights separately, so compare their horizontal widths.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-55-artwork.webp",
+      "thumb": "lecture05-assets/slide-55-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-56",
+      "title": "The same population; more precise means",
+      "number": 56,
+      "alt": "Normal population: mean 100, SD 16. Compare the sampling distribution for each n.",
+      "explanation": "Normal population: mean 100, SD 16. Compare the sampling distribution for each n.\n\nAt n = 1, both curves coincide.\n\nBlue: population SD = 16 Teal: sampling SD (SE) = 16/√n",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-56-artwork.webp",
+      "preview": "lecture05-assets/slide-56-preview.webp",
+      "thumb": "lecture05-assets/slide-56-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-57",
+      "title": "Name the spread of averages",
+      "number": 57,
+      "alt": "The population SD describes individual scores. SE describes means.",
+      "explanation": "The population SD describes individual scores. SE describes means.\n\nSE = σ/√n under independent observations with common finite variance.\n\nAt n = 1, a mean is one score, so SE = σ.\n\nFor σ = 10: n = 1 gives 10; n = 2 gives 7.07; n = 8 gives 3.54.\n\nUsing sample SD instead estimates SE: s/√n. Different samples give different s.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-57-artwork.webp",
+      "thumb": "lecture05-assets/slide-57-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-58",
+      "title": "Quadrupling sample size halves the SE",
+      "number": 58,
+      "alt": "Square-root relationship. Verified SE curve, labelled n=1,4,16,64; meaningful scales.",
+      "explanation": "The horizontal axis is sample size and the vertical axis is standard error of the mean. In the highlighted reference with σ = 16, sample sizes 1, 4, 16 and 64 give SEs 16, 8, 4 and 2. Quadrupling n divides SE by two because n enters under a square root.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-58-artwork.webp",
+      "preview": "lecture05-assets/slide-58-preview.webp",
+      "thumb": "lecture05-assets/slide-58-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-59",
+      "title": "Estimated SE differs within the same n",
+      "number": 59,
+      "alt": "n: 2; Sample means: 85.78 · 115.30 · 96.36; Sample SDs: 15.19 · 20.73 · 4.88; Estimated SEs: 10.74 · 14.66 · 3.45",
+      "explanation": "These source sample summaries use s/√n.\n\nn: 2; Sample means: 85.78 · 115.30 · 96.36; Sample SDs: 15.19 · 20.73 · 4.88; Estimated SEs: 10.74 · 14.66 · 3.45\n\nn: 10; Sample means: 99.31 · 93.53 · 111.12; Sample SDs: 13.89 · 16.07 · 10.37; Estimated SEs: 4.39 · 5.08 · 3.28",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-59-artwork.webp",
+      "thumb": "lecture05-assets/slide-59-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-60",
+      "title": "Estimated SE differs within the same n",
+      "number": 60,
+      "alt": "n: 25; Sample means: 101.13 · 97.91 · 105.70; Sample SDs: 15.16 · 15.18 · 12.37; Estimated SEs: 3.03 · 3.04 · 2.47",
+      "explanation": "These source sample summaries use s/√n.\n\nn: 25; Sample means: 101.13 · 97.91 · 105.70; Sample SDs: 15.16 · 15.18 · 12.37; Estimated SEs: 3.03 · 3.04 · 2.47\n\nn: 1000; Sample means: 100.23 · 100.01 · 100.05; Sample SDs: 14.94 · 15.28 · 15.59; Estimated SEs: 0.47 · 0.48 · 0.49",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-60-artwork.webp",
+      "thumb": "lecture05-assets/slide-60-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-61",
+      "title": "Larger samples concentrate means near μ",
+      "number": 61,
+      "alt": "Fixed population: μ = 128, σ = 16. Fixed interval: 124–132.",
+      "explanation": "Fixed population: μ = 128, σ = 16. Fixed interval: 124–132.\n\nThe shaded interval is unchanged; the sampling distribution changes.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-61-artwork.webp",
+      "preview": "lecture05-assets/slide-61-preview.webp",
+      "thumb": "lecture05-assets/slide-61-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-62",
+      "title": "Calculate the band using the two boundaries",
+      "number": 62,
+      "alt": "Target statistic: a sample mean in 124 to 132.",
+      "explanation": "With null center 128, the interval 124 to 132 is ±4 points. Divide both boundaries by 16/√n. At n = 9, 25 and 100 the symmetric z bounds are ±.75, ±1.25 and ±2.50. The full normal areas are approximately .546745, .788700 and .987581; rounding table entries changes their last digits.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>P</mi><mo>(</mo><mo>−</mo><mi>z</mi><mo>≤</mo><mi>Z</mi><mo>≤</mo><mi>z</mi><mo>)</mo><mo>=</mo><mn>2</mn><mi>Φ</mi><mo>(</mo><mi>z</mi><mo>)</mo><mo>−</mo><mn>1</mn></math>"
+      ],
+      "artwork": "lecture05-assets/slide-62-artwork.webp",
+      "thumb": "lecture05-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "From a sample mean to a probability",
+      "number": 63,
+      "alt": "The sampling distribution has mean 128 and SE 16/√25 = 3.2.",
+      "explanation": "The sampling distribution has mean 128 and SE 16/√25 = 3.2. Mark 124 and 132 on the raw scale. Their standardized limits are −1.25 and +1.25. Doubling the course table's center-to-1.25 area .3944 gives .7888; the unrounded normal calculation gives about .788700.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-63-artwork.webp",
+      "preview": "lecture05-assets/slide-63-preview.webp",
+      "thumb": "lecture05-assets/slide-63-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-64",
+      "title": "Less variable populations give more precise means",
+      "number": 64,
+      "alt": "Fixed sample size n = 16. Fixed interval: 96–104.",
+      "explanation": "Fixed sample size n = 16. Fixed interval: 96–104.\n\nThe shaded interval is unchanged; the sampling distribution changes.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-64-artwork.webp",
+      "preview": "lecture05-assets/slide-64-preview.webp",
+      "thumb": "lecture05-assets/slide-64-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-65",
+      "title": "Check · how can we halve SE?",
+      "number": 65,
+      "alt": "Check · how can we halve SE? Read the complete prompt in the explanation.",
+      "explanation": "Check · how can we halve SE?\n\nHold the population SD fixed. Which change halves the SE of a mean?\n\nA. Quadruple n.\n\nB. Double n.\n\nC. Double the number of simulations R.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-65-artwork.webp",
+      "thumb": "lecture05-assets/slide-65-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-66",
+      "title": "Answer · A · how can we halve SE?",
+      "number": 66,
+      "alt": "The denominator contains the square root of n.",
+      "explanation": "The denominator contains the square root of n.\n\nWith σ = 15, SE changes from 7.50 at n = 4 to 3.75 at n = 16.\n\nR changes the simulation, while n changes precision under the model.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-66-artwork.webp",
+      "thumb": "lecture05-assets/slide-66-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-67",
+      "title": "Which quantity are you standardizing?",
+      "number": 67,
+      "alt": "The numerator compares to μ. The denominator describes the quantity’s spread.",
+      "explanation": "The numerator compares to μ. The denominator describes the quantity’s spread.\n\nz =\n\nX − μ\n\nX̄ − μ\n\nσ/√n\n\nIf n = 1, then X̄ = X and SE = σ.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-67-artwork.webp",
+      "thumb": "lecture05-assets/slide-67-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-68",
+      "title": "The denominator must match the quantity",
+      "number": 68,
+      "alt": "The panels have different observational units.",
+      "explanation": "The panels have different observational units. For X, the raw departure is measured in units of the population SD σ. For the sample mean, it is measured in units of σ/√n. At n = 1 the scales match. Converting the standardized location into an area requires an appropriate normal model.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-68-artwork.webp",
+      "preview": "lecture05-assets/slide-68-preview.webp",
+      "thumb": "lecture05-assets/slide-68-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-69",
+      "title": "Same raw difference; different standardized mean",
+      "number": 69,
+      "alt": "The population mean is 80, SD 12; the observed sample mean is always 83.",
+      "explanation": "The population mean is 80, SD 12; the observed sample mean is always 83.\n\nThe difference is always 3 points, but its distance in standard-error units grows.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-69-artwork.webp",
+      "preview": "lecture05-assets/slide-69-preview.webp",
+      "thumb": "lecture05-assets/slide-69-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-70",
+      "title": "Shade the upper tail for each sample size",
+      "number": 70,
+      "alt": "Assume independent draws from a normal model with μ = 80 and σ = 12.",
+      "explanation": "All three panels mark the same sample mean, 83, relative to population mean 80 and SD 12. Using n = 4, 16 and 36 gives SEs 6, 3 and 2 and z values .50, 1.00 and 1.50. The corresponding right-tail areas get smaller as the mean becomes more unusual under the model.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>z</mi><mo>=</mo><mfrac><mrow><mn>83</mn><mo>−</mo><mn>80</mn></mrow><mrow><mn>6</mn></mrow></mfrac><mo>=</mo><mn>.50</mn></math>"
+      ],
+      "artwork": "lecture05-assets/slide-70-artwork.webp",
+      "thumb": "lecture05-assets/slide-70-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-71",
+      "title": "Use the Beyond column for the right tail",
+      "number": 71,
+      "alt": "Target: P(X̄ ≥ 83) if μ = 80 and σ = 12 under the normal model.",
+      "explanation": "Target: P(X̄ ≥ 83) if μ = 80 and σ = 12 under the normal model.\n\nn = 4: SE = 12/2 = 6. z = (83 − 80)/6 = 0.50 → 0.3085.\n\nn = 16: SE = 12/4 = 3. z = (83 − 80)/3 = 1.00 → 0.1587.\n\nn = 36: SE = 12/6 = 2. z = (83 − 80)/2 = 1.50 → 0.0668.\n\nFor one individual at 83, divide by 12 → z = 0.25 → right area ≈ 0.4013.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-71-artwork.webp",
+      "thumb": "lecture05-assets/slide-71-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-72",
+      "title": "Check · which denominator belongs here?",
+      "number": 72,
+      "alt": "Check · which denominator belongs here? Read the complete prompt in the explanation.",
+      "explanation": "Check · which denominator belongs here?\n\nIndependent sample of 16. Population SD = 12. Standardize the sample mean.\n\nA. Divide by 12.\n\nB. Divide by 3.\n\nC. Divide by 16.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-72-artwork.webp",
+      "thumb": "lecture05-assets/slide-72-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-73",
+      "title": "Answer · B · which denominator belongs here?",
+      "number": 73,
+      "alt": "Use the variability of the mean across repeated samples.",
+      "explanation": "Use the variability of the mean across repeated samples.\n\nSE = 12 ÷ √16 = 3.\n\nAn individual observation uses SD = 12.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-73-artwork.webp",
+      "thumb": "lecture05-assets/slide-73-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-74",
+      "title": "Unusual is not impossible",
+      "number": 74,
+      "alt": "Illustrative count distribution: mean 44, SD 7; observed count 62.",
+      "explanation": "Illustrative count distribution: mean 44, SD 7; observed count 62.\n\nz ≈ 2.57\n\nA low probability motivates checking the model and data; it does not prove misconduct.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-74-artwork.webp",
+      "preview": "lecture05-assets/slide-74-preview.webp",
+      "thumb": "lecture05-assets/slide-74-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-75",
+      "title": "Check · what does a rare result establish?",
+      "number": 75,
+      "alt": "Check · what does a rare result establish? Read the complete prompt in the explanation.",
+      "explanation": "Check · what does a rare result establish?\n\nA reported count has an upper-tail probability around 0.005 under the assumed model. What can we say?\n\nA. The student fabricated the count.\n\nB. The probability the model is false is 0.005.\n\nC. A count this high is unusual under that model.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-75-artwork.webp",
+      "thumb": "lecture05-assets/slide-75-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-76",
+      "title": "Answer · C · what does a rare result establish?",
+      "number": 76,
+      "alt": "A model-based tail area concerns outcomes under the model.",
+      "explanation": "A model-based tail area concerns outcomes under the model.\n\nAn unusual observation can still occur by chance.\n\nCheck model assumptions and data collection before attributing causes.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-76-artwork.webp",
+      "thumb": "lecture05-assets/slide-76-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-77",
+      "title": "A path from probability to inference",
+      "number": 77,
+      "alt": "Keep track of the quantity, its sampling design and its model.",
+      "explanation": "Keep track of the quantity, its sampling design and its model.\n\nSpecify a model.\n\nTake one statistic per sample.\n\nCollect the possible statistics.\n\nMeasure the spread of those statistics.\n\nRead a tail under the model.\n\nLecture 06 asks how to use an unusual statistic as evidence.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-77-artwork.webp",
+      "thumb": "lecture05-assets/slide-77-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-78",
+      "title": "Reading and practice",
+      "number": 78,
+      "alt": "The 2024 edition supports this material in Chapters 6 and 7.",
+      "explanation": "Next lecture · hypothesis testing.\n\nThe 2024 edition supports this material in Chapters 6 and 7.\n\nSource activities: SFU CLT simulation and Bunnies, Dragons, and the “Normal” World.\n\nThe private package includes a seeded offline simulation and the Lecture 04 table.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-78-artwork.webp",
+      "thumb": "lecture05-assets/slide-78-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-79",
+      "title": "References",
+      "number": 79,
+      "alt": "Course lecture and assigned or supporting textbook excerpts.",
+      "explanation": "Course lecture and assigned or supporting textbook excerpts.\n\nSigal, M. (2026, October 19). Probability and the CLT [Lecture slides]. Simon Fraser University.\n\nPrivitera, G. J. (2018). Essential statistics for the behavioral sciences (2nd ed.). SAGE.\n\nPrivitera, G. J. (2024). Statistics for the behavioral sciences (4th ed.). SAGE.",
+      "keywords": "",
+      "artwork": "lecture05-assets/slide-79-artwork.webp",
+      "thumb": "lecture05-assets/slide-79-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "releaseStatus": "public-v1.0",
+  "pdf": "pdf/lecture05-student.pdf"
+}

@@ -1,0 +1,781 @@
+{
+  "number": 6,
+  "title": "Hypothesis Testing",
+  "version": "Final locked",
+  "studyGuide": "../study-guides/week06-hypothesis-testing.html",
+  "practice": "../study-guides/week06-hypothesis-testing.html#assignment-style-practice",
+  "slideCount": 64,
+  "sections": [
+    {
+      "title": "I · From sample means to hypotheses",
+      "start": 1
+    },
+    {
+      "title": "II · Decision criteria and errors",
+      "start": 9
+    },
+    {
+      "title": "III · The one-sample z test",
+      "start": 15
+    },
+    {
+      "title": "IV · Direction and statistical power",
+      "start": 29
+    },
+    {
+      "title": "V · Effect magnitude and estimation",
+      "start": 44
+    },
+    {
+      "title": "VI · Integrate and practice",
+      "start": 59
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "Did TV change reaction time?",
+      "number": 1,
+      "alt": "PSYC210 · Lecture 06 · Hypothesis Testing",
+      "explanation": "PSYC210 · Lecture 06 · Hypothesis Testing\n\nHow surprising is this difference if the reference model holds?\n\nPrivate supplementary resource · Adapted from Dr. Matthew Sigal’s lecture",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-01-artwork.webp",
+      "thumb": "lecture06-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "What you’ll learn in Lecture 06",
+      "number": 2,
+      "alt": "Use a reference model to judge how surprising a sample result is.",
+      "explanation": "Use a reference model to judge how surprising a sample result is.\n\nWrite population hypotheses and set a decision rule.\n\nRun and interpret a one-sample z test.\n\nTell Type I error, Type II error and power apart.\n\nReport effect size, uncertainty and context alongside p.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-02-artwork.webp",
+      "thumb": "lecture06-assets/slide-02-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-03",
+      "title": "Same five-point difference, different evidence",
+      "number": 3,
+      "alt": "Bridge from Lecture 05. Two common axes, same observed value, distinct denominators and z values.",
+      "explanation": "Both horizontal axes show the same five-unit distance from the center. An individual score uses population SD 25. A mean of 100 independent scores instead uses SE 25/√100 = 2.5. The same raw gap therefore represents 0.2 score SDs but 2 standard errors of the mean.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-03-artwork.webp",
+      "preview": "lecture06-assets/slide-03-preview.webp",
+      "thumb": "lecture06-assets/slide-03-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-04",
+      "title": "Start with a research question",
+      "number": 4,
+      "alt": "A statistical hypothesis turns a question into a claim about a population.",
+      "explanation": "A statistical hypothesis turns a question into a claim about a population.\n\nLooking for a difference\n\nDoes a distraction change average reaction time? Do musical aptitude scores differ across political affiliations?\n\nLooking for a direction\n\nDoes a treatment speed recovery? Does a proposed ESP drug improve performance beyond a benchmark?",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-04-artwork.webp",
+      "thumb": "lecture06-assets/slide-04-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-05",
+      "title": "Hypotheses are claims about a population",
+      "number": 5,
+      "alt": "Start with a reference mean, not a prediction about one observed sample.",
+      "explanation": "Start with a reference mean, not a prediction about one observed sample.\n\nH₀: μ = 262 ms\n\nReference model: no change in the population mean\n\nH₁: μ < 262\n\nFaster reaction times\n\nH₁: μ ≠ 262\n\nH₁: μ > 262\n\nSlower reaction times\n\nChoose ONE alternative that matches the research question.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-05-artwork.webp",
+      "thumb": "lecture06-assets/slide-05-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-06",
+      "title": "Test the data against a specified null model",
+      "number": 6,
+      "alt": "Hypothesis testing is a decision procedure, not proof of a hypothesis.",
+      "explanation": "Hypothesis testing is a decision procedure, not proof of a hypothesis.\n\nSpecify H₀ and H₁\n\n2. Decision rule\n\nChoose α and tails\n\n3. Collect data\n\nCheck design and assumptions\n\n4. Test statistic\n\nLocate X̄ under H₀\n\n5. Decide and interpret\n\nReject H₀: evidence against model\n\nFail to reject: insufficient evidence",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-06-artwork.webp",
+      "thumb": "lecture06-assets/slide-06-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-07",
+      "title": "Check · which is a hypothesis?",
+      "number": 7,
+      "alt": "Check · which is a hypothesis? Read the complete prompt in the explanation.",
+      "explanation": "Check · which is a hypothesis?\n\nThe question is whether TV changes mean reaction time.\n\nA. The sample mean will equal 262 ms.\n\nB. The population mean with the TV on is 262 ms.\n\nC. The next participant takes longer than 262 ms.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-07-artwork.webp",
+      "thumb": "lecture06-assets/slide-07-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-08",
+      "title": "Answer · B · which is a hypothesis?",
+      "number": 8,
+      "alt": "The question is whether TV changes mean reaction time.",
+      "explanation": "The question is whether TV changes mean reaction time.\n\nThe population mean with the TV on is 262 ms.\n\nH₀ is about the population mean. A sample mean or one person’s time can differ from the benchmark even under H₀.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-08-artwork.webp",
+      "thumb": "lecture06-assets/slide-08-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-09",
+      "title": "Set the rule before seeing the data",
+      "number": 9,
+      "alt": "Alpha (α) gives the false-positive rate under the null model.",
+      "explanation": "Alpha (α) gives the false-positive rate under the null model.\n\nChoose an alternative, then an α level.\n\nCritical values mark the edge of the rejection region.\n\nA statistic beyond a critical value leads to rejection.\n\nα = .05 is a common choice. Consider the cost of a false alarm.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-09-artwork.webp",
+      "thumb": "lecture06-assets/slide-09-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-10",
+      "title": "Two-tailed test: split alpha between both tails",
+      "number": 10,
+      "alt": "Tail allocation and rejection regions. Same z axes, true density, exact boundary, shaded area and explicit alternative.",
+      "explanation": "The amber regions are the rejection tails chosen under the null model. For a two-sided α = .05 rule, place .025 in each tail, beyond approximately −1.96 and +1.96. The boundaries are fixed before seeing the observed statistic.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-10-artwork.webp",
+      "preview": "lecture06-assets/slide-10-preview.webp",
+      "thumb": "lecture06-assets/slide-10-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-11",
+      "title": "A decision can be right or wrong",
+      "number": 11,
+      "alt": "Truth and the decision made from the sample are two different things.",
+      "explanation": "Truth and the decision made from the sample are two different things.\n\nFAIL TO REJECT H₀\n\n1 − α\n\nType I error\n\nα · false positive\n\nType II error\n\nβ · false negative\n\n1 − β · power\n\n*Specify the actual alternative mean when calculating β or power.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-11-artwork.webp",
+      "thumb": "lecture06-assets/slide-11-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-12",
+      "title": "A false alarm and a missed signal",
+      "number": 12,
+      "alt": "The lecture uses the “boy who cried wolf” fable.",
+      "explanation": "The lecture uses the “boy who cried wolf” fable.\n\nAlarm with no wolf\n\nType I error · false positive\n\nWolf and no alarm\n\nType II error · missed signal",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-12-artwork.webp",
+      "thumb": "lecture06-assets/slide-12-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-13",
+      "title": "Check · which error occurred?",
+      "number": 13,
+      "alt": "Check · which error occurred? Read the complete prompt in the explanation.",
+      "explanation": "Check · which error occurred?\n\nAssume there really is a population effect. The test fails to reject H₀.\n\nA. Type I error\n\nB. Correct rejection\n\nC. Type II error",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-13-artwork.webp",
+      "thumb": "lecture06-assets/slide-13-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-14",
+      "title": "Answer · C · which error occurred?",
+      "number": 14,
+      "alt": "Assume there really is a population effect. The test fails to reject H₀.",
+      "explanation": "Assume there really is a population effect. The test fails to reject H₀.\n\nType II error\n\nA Type II error is a miss under a specified real effect. Its probability under that alternative is β.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-14-artwork.webp",
+      "thumb": "lecture06-assets/slide-14-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-15",
+      "title": "Before calculating z, check the model",
+      "number": 15,
+      "alt": "A numerical test is only as defensible as its assumptions.",
+      "explanation": "A numerical test is only as defensible as its assumptions.\n\n1. Independent observations\n\nSampling or design supports independence.\n\n2. Known population SD\n\nσ is known and applies to the tested setting.\n\n3. Normal sampling distribution\n\nNormal population or justified approximation.\n\nIf a condition fails, reconsider the model or choose an appropriate method.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-15-artwork.webp",
+      "thumb": "lecture06-assets/slide-15-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-16",
+      "title": "From raw times to sample means",
+      "number": 16,
+      "alt": "A set of 30 reaction times is the data. Its mean is the test statistic’s input.",
+      "explanation": "A set of 30 reaction times is the data. Its mean is the test statistic’s input.\n\nPopulation scores: spread σ = 20 ms\n\nSample means: spread SE ≈ 3.65 ms\n\nReaction time (ms) · curve heights scaled separately\n\nUse 274.5 ms for the lecture calculations.\n\nSource summary: Number of times; Value: 30\n\nSource summary: Observed mean; Value: 274.53 ms\n\nSource summary: Sample SD; Value: 9.81 ms",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-16-artwork.webp",
+      "thumb": "lecture06-assets/slide-16-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-17",
+      "title": "Find the spread of means under H₀",
+      "number": 17,
+      "alt": "The null mean is 262 ms. The assumed population SD is 20 ms.",
+      "explanation": "The null mean is 262 ms. The assumed population SD is 20 ms.\n\nSE = σ ÷ √n = 20 ÷ √30 ≈ 3.6515 ms\n\n274.5 − 262 = 12.5 ms\n\nz = (x̄ − μ₀) ÷ SE",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-17-artwork.webp",
+      "thumb": "lecture06-assets/slide-17-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-18",
+      "title": "Translate the critical boundary back into milliseconds",
+      "number": 18,
+      "alt": "Critical raw cutoffs. Aligned raw and standardized ticks; correct two tails and conversion formulas.",
+      "explanation": "The upper and lower raw cutoffs align with ±1.96 on the standardized axis. Multiply each critical z by the standard error and add the null mean of 262 ms. The full-precision cutoffs round to 254.84 and 269.16 ms.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-18-artwork.webp",
+      "preview": "lecture06-assets/slide-18-preview.webp",
+      "thumb": "lecture06-assets/slide-18-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-19",
+      "title": "Reaction time: from sample mean to test decision",
+      "number": 19,
+      "alt": "Worked one-sample z test. Complete formula path, actual null distribution, critical cutoffs and observed statistic.",
+      "explanation": "The observed mean is 274.5 ms, a departure of 12.5 ms from the null value 262 ms. Divide by the known-model standard error to get z ≈ 3.423. This exceeds the two-sided .05 critical magnitude of 1.96. The result supports a population difference under the model, while causality depends on the design.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>z</mi><mo>≈</mo><mfrac><mrow><mn>274.5</mn><mo>−</mo><mn>262</mn></mrow><mrow><mn>3.6515</mn></mrow></mfrac><mo>≈</mo><mn>3.423</mn></math>"
+      ],
+      "artwork": "lecture06-assets/slide-19-artwork.webp",
+      "preview": "lecture06-assets/slide-19-preview.webp",
+      "thumb": "lecture06-assets/slide-19-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-20",
+      "title": "A p value is an area beyond the observed statistic",
+      "number": 20,
+      "alt": "p-value definition. Two actual tail areas, markers for observed ±z, distinguish p from α.",
+      "explanation": "The blue regions begin at the observed ±3.423, farther out than the amber critical boundaries. Their combined probability under the null is about .000619. A p value answers a question about results conditioned on the null model; it does not assign a probability to the null hypothesis itself.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-20-artwork.webp",
+      "preview": "lecture06-assets/slide-20-preview.webp",
+      "thumb": "lecture06-assets/slide-20-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-21",
+      "title": "Alpha stays fixed; the p value follows the data",
+      "number": 21,
+      "alt": "Same two-sided test, different observed z statistics.",
+      "explanation": "Same two-sided test, different observed z statistics.\n\np = 0.0719 | Fail to reject\n\np = 0.0278 | Reject\n\nSet alpha before seeing data. Compare p with alpha only after calculating the statistic.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-21-artwork.webp",
+      "preview": "lecture06-assets/slide-21-preview.webp",
+      "thumb": "lecture06-assets/slide-21-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-22",
+      "title": "Check · what does p = .03 mean?",
+      "number": 22,
+      "alt": "Check · what does p = .03 mean? Read the complete prompt in the explanation.",
+      "explanation": "Check · what does p = .03 mean?\n\nUse a prespecified two-sided test.\n\nA. Under H₀ and the model, 3% of statistics are at least as extreme as the one observed.\n\nB. H₀ has a 3% probability of being true.\n\nC. There is a 3% chance the same result will replicate.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-22-artwork.webp",
+      "thumb": "lecture06-assets/slide-22-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-23",
+      "title": "Answer · A · what does p = .03 mean?",
+      "number": 23,
+      "alt": "Use a prespecified two-sided test.",
+      "explanation": "Use a prespecified two-sided test.\n\nUnder H₀ and the model, 3% of statistics are at least as extreme as the one observed.\n\nThe probability is calculated under H₀ and counts extremity in both directions. It does not give a probability for the hypothesis or for replicating the result.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-23-artwork.webp",
+      "thumb": "lecture06-assets/slide-23-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-24",
+      "title": "A new example: rats in a maze",
+      "number": 24,
+      "alt": "Does the medicine change the population mean completion time?",
+      "explanation": "Does the medicine change the population mean completion time?\n\nH₀: μ = 200 s · H₁: μ ≠ 200 s\n\nTwo-sided α = .05 · z cutoffs ±1.96\n\nMaze model: Reference mean; Value: 200 s\n\nMaze model: Population SD; Value: 10 s\n\nMaze model: Number of rats; Value: 4\n\nMaze model: Observed mean; Value: 195 s",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-24-artwork.webp",
+      "thumb": "lecture06-assets/slide-24-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-25",
+      "title": "Maze time: a difference is not always unusual",
+      "number": 25,
+      "alt": "Observed mean = 195; null mean = 200; σ = 10; n = 4.",
+      "explanation": "Observed mean = 195; null mean = 200; σ = 10; n = 4.\n\nSE = 10 / √4 = 5\n\nz = (195 − 200) / 5\n\n= −1.00\n\nTwo-sided p = 0.3173\n\nFail to reject H₀\n\nInsufficient evidence of a changed mean is not proof that there is no change.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-25-artwork.webp",
+      "preview": "lecture06-assets/slide-25-preview.webp",
+      "thumb": "lecture06-assets/slide-25-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-26",
+      "title": "Check · a faster mean, p = .3173",
+      "number": 26,
+      "alt": "Check · a faster mean, p = .3173 Read the complete prompt in the explanation.",
+      "explanation": "Check · a faster mean, p = .3173\n\nWhat is the conclusion at α = .05?\n\nA. The treatment has no effect.\n\nB. There is insufficient evidence that the medicine changes mean maze time.\n\nC. The faster result proves the medicine works.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-26-artwork.webp",
+      "thumb": "lecture06-assets/slide-26-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-27",
+      "title": "Answer · B · a faster mean, p = .3173",
+      "number": 27,
+      "alt": "What is the conclusion at α = .05?",
+      "explanation": "What is the conclusion at α = .05?\n\nThere is insufficient evidence that the medicine changes mean maze time.\n\nThe result is compatible with the null model at this rule. Four observations give limited precision, so effects remain possible.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-27-artwork.webp",
+      "thumb": "lecture06-assets/slide-27-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-28",
+      "title": "PHANTOMS: a checklist for an entire test",
+      "number": 28,
+      "alt": "Move from the research claim to a conclusion in context.",
+      "explanation": "Move from the research claim to a conclusion in context.\n\nWhat population quantity?\n\nH₀ and H₁\n\nIs the model justified?\n\nName the test\n\nOne-sample z test\n\nDifference / SE\n\nObtain p value\n\nTail area under H₀\n\nCompare p with α\n\nInterpret in context\n\nRead the top row, then the bottom row. Check assumptions before doing arithmetic.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-28-artwork.webp",
+      "thumb": "lecture06-assets/slide-28-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-29",
+      "title": "Right-tailed test: put alpha in the upper tail",
+      "number": 29,
+      "alt": "Set α = 0.05 before observing the data.",
+      "explanation": "Set α = 0.05 before observing the data.\n\nμ > μ₀\n\nTotal shaded area\n\nShading marks the rejection region, not the observed p value.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-29-artwork.webp",
+      "preview": "lecture06-assets/slide-29-preview.webp",
+      "thumb": "lecture06-assets/slide-29-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-30",
+      "title": "Left-tailed test: put alpha in the lower tail",
+      "number": 30,
+      "alt": "Set α = 0.05 before observing the data.",
+      "explanation": "Set α = 0.05 before observing the data.\n\nμ < μ₀\n\nTotal shaded area\n\nShading marks the rejection region, not the observed p value.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-30-artwork.webp",
+      "preview": "lecture06-assets/slide-30-preview.webp",
+      "thumb": "lecture06-assets/slide-30-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-31",
+      "title": "The alternative determines which tail counts",
+      "number": 31,
+      "alt": "Use the same observed z = +1.80, with two different prespecified alternatives.",
+      "explanation": "Use the same observed z = +1.80, with two different prespecified alternatives.\n\np = 0.0359 · Reject H₀\n\np = 0.0719 · Fail to reject\n\nChoose the direction before seeing the data; never halve p after looking at the sign.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-31-artwork.webp",
+      "preview": "lecture06-assets/slide-31-preview.webp",
+      "thumb": "lecture06-assets/slide-31-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-32",
+      "title": "A stricter alpha makes rejection harder",
+      "number": 32,
+      "alt": "Compare two-sided tests at α = .05 and α = .01.",
+      "explanation": "Compare two-sided tests at α = .05 and α = .01.\n\nα = .05\n\n2.5% each tail\n\nα = .01\n\n0.5% each tail\n\nFor the same test, rejection at .01 implies rejection at .05, not the reverse.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-32-artwork.webp",
+      "preview": "lecture06-assets/slide-32-preview.webp",
+      "thumb": "lecture06-assets/slide-32-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-33",
+      "title": "The opposite tail can tell a different story",
+      "number": 33,
+      "alt": "A one-sided rule cannot reject for a difference in the opposite direction.",
+      "explanation": "A one-sided rule cannot reject for a difference in the opposite direction.\n\nSuppose you planned to test for a higher mean and the data give a very negative z.\n\nA lower-tail test might reject, but changing direction now changes the procedure.\n\nPrivitera calls this a Type III error when the opposite rule would have rejected.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-33-artwork.webp",
+      "thumb": "lecture06-assets/slide-33-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-34",
+      "title": "Check whether two decisions can coexist",
+      "number": 34,
+      "alt": "Compare cutoffs along the same axis before comparing test labels.",
+      "explanation": "Compare cutoffs along the same axis before comparing test labels.\n\nIllustration: a one-sided α = .02 puts .02 in one tail.\n\nA two-sided α = .05 puts .025 in each tail.\n\nThe .02 tail lies entirely inside the .025 tail on that side.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-34-artwork.webp",
+      "thumb": "lecture06-assets/slide-34-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-35",
+      "title": "One boundary, two different probability questions",
+      "number": 35,
+      "alt": "Type I, Type II and power. Two conditional densities, same cutoff, alpha from null, beta and power from specified alternative.",
+      "explanation": "Both panels use the same decision cutoff. Read α in the null distribution, on the rejection side. Under the specified alternative, read β on the non-rejection side and power on the rejection side. Power is the complement of β for that alternative.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>power</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>β</mi></math>"
+      ],
+      "artwork": "lecture06-assets/slide-35-artwork.webp",
+      "preview": "lecture06-assets/slide-35-preview.webp",
+      "thumb": "lecture06-assets/slide-35-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-36",
+      "title": "A larger true effect increases power",
+      "number": 36,
+      "alt": "Effect size and power. Null unchanged, alternative shifts, same cutoff, numerical power.",
+      "explanation": "The null density and cutoff stay fixed. Moving the specified alternative mean farther from the null brings more of its density into the rejection region. The comparison is about a hypothetical true effect used in planning.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-36-artwork.webp",
+      "preview": "lecture06-assets/slide-36-preview.webp",
+      "thumb": "lecture06-assets/slide-36-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-37",
+      "title": "More observations can increase power",
+      "number": 37,
+      "alt": "All three panels hold the alternative mean 3 and the population SD 10 fixed.",
+      "explanation": "All three panels hold the alternative mean 3 and the population SD 10 fixed. With n = 25, 100 and 400, the sampling distributions become narrower, and the two-sided raw cutoffs move toward zero. Power, the combined alternative-model area beyond the cutoffs, rises from .323 to .851 to .99997.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-37-artwork.webp",
+      "preview": "lecture06-assets/slide-37-preview.webp",
+      "thumb": "lecture06-assets/slide-37-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-38",
+      "title": "Less population variability can increase power",
+      "number": 38,
+      "alt": "The alternative mean, significance level and n = 25 are fixed.",
+      "explanation": "The alternative mean, significance level and n = 25 are fixed. As population SD decreases from 15 to 10 to 5, the sampling curves narrow on the shared raw mean scale. The corresponding power increases from .170 to .323 to .851. The true mean difference remains 3.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-38-artwork.webp",
+      "preview": "lecture06-assets/slide-38-preview.webp",
+      "thumb": "lecture06-assets/slide-38-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-39",
+      "title": "Alpha trades false alarms against missed effects",
+      "number": 39,
+      "alt": "Alpha-power tradeoff. Same null and alternative, changed cutoffs and power; label alpha.",
+      "explanation": "The null and alternative curves stay in place. Moving the cutoff to increase α gives more false rejections under the null and more power at the specified alternative. A smaller α reverses both effects when the design and alternative are fixed.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-39-artwork.webp",
+      "preview": "lecture06-assets/slide-39-preview.webp",
+      "thumb": "lecture06-assets/slide-39-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-40",
+      "title": "Direction matters when choosing a test",
+      "number": 40,
+      "alt": "Both panels use the same positive alternative and total alpha.",
+      "explanation": "Both panels use the same positive alternative and total alpha. The upper-tailed test puts its entire rejection area on the right and has power .442 here. The two-tailed test reserves rejection area on both sides and has power .323 against this positive alternative. Set direction before looking at the data.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-40-artwork.webp",
+      "preview": "lecture06-assets/slide-40-preview.webp",
+      "thumb": "lecture06-assets/slide-40-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-41",
+      "title": "Check · power for which effect?",
+      "number": 41,
+      "alt": "Check · power for which effect? Read the complete prompt in the explanation.",
+      "explanation": "Check · power for which effect?\n\nA study plan reports 80% power for a true difference of 3 points.\n\nA. It will find any nonzero effect 80% of the time.\n\nB. A significant result has an 80% chance of being true.\n\nC. The planned rule rejects in about 80% of repeats at that specified 3-point effect.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-41-artwork.webp",
+      "thumb": "lecture06-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "Answer · C · power for which effect?",
+      "number": 42,
+      "alt": "A study plan reports 80% power for a true difference of 3 points.",
+      "explanation": "A study plan reports 80% power for a true difference of 3 points.\n\nThe planned rule rejects in about 80% of repeats at that specified 3-point effect.\n\nPower is conditional on a particular true effect and the design. A different effect, sample size or noise level can give different power.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-42-artwork.webp",
+      "thumb": "lecture06-assets/slide-42-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-43",
+      "title": "Plan power around an effect that matters",
+      "number": 43,
+      "alt": "Power answers a question about the design before data are collected.",
+      "explanation": "Power answers a question about the design before data are collected.\n\nChoose a true effect worth detecting, then specify the model and test.\n\nA target such as 80% is a planning guide. Consequences may justify another target.\n\nAfter the test, report the estimate and interval. Observed power adds no independent evidence.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-43-artwork.webp",
+      "thumb": "lecture06-assets/slide-43-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-44",
+      "title": "Same effect, different significance",
+      "number": 44,
+      "alt": "Observed effect and sample size. Common raw axes; observed difference fixed; n changes SE and decision; d constant.",
+      "explanation": "Both raw horizontal scales hold the observed departure at three points. The larger sample narrows the sampling distribution, making the same distance larger in standard error units. The standardized effect based on the population score SD does not grow just because n grows.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-44-artwork.webp",
+      "preview": "lecture06-assets/slide-44-preview.webp",
+      "thumb": "lecture06-assets/slide-44-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-45",
+      "title": "Effect size and test statistic use different rulers",
+      "number": 45,
+      "alt": "Both rulers measure the same 12.5 ms departure.",
+      "explanation": "Both rulers measure the same 12.5 ms departure. For Cohen’s d divide by the population SD 20 ms to get .625; for z divide by the SE of about 3.6515 ms to get about 3.423. The first uses the spread of individual scores; the second uses the sampling spread of means.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>d</mi><mo>=</mo><mfrac><mn>12.5</mn><mn>20</mn></mfrac><mo>=</mo><mn>0.625</mn><mo>,</mo><mi>z</mi><mo>≈</mo><mfrac><mn>12.5</mn><mn>3.6515</mn></mfrac><mo>≈</mo><mn>3.423</mn></math>"
+      ],
+      "artwork": "lecture06-assets/slide-45-artwork.webp",
+      "preview": "lecture06-assets/slide-45-preview.webp",
+      "thumb": "lecture06-assets/slide-45-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-46",
+      "title": "How large is the difference in practice?",
+      "number": 46,
+      "alt": "Cohen’s d standardizes the difference in population SD units.",
+      "explanation": "Cohen’s d standardizes the difference in population SD units.\n\nThe reaction-time estimate is +12.5 ms, or d = +0.625.\n\nThe course uses about 0.2–0.3, 0.5 and 0.8+ as rough size guides.\n\nAsk whether 12.5 ms matters in the task and setting.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-46-artwork.webp",
+      "thumb": "lecture06-assets/slide-46-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-47",
+      "title": "Significant does not necessarily mean important",
+      "number": 47,
+      "alt": "The horizontal axis is the estimated difference from zero, in points.",
+      "explanation": "The horizontal axis is the estimated difference from zero, in points. Both studies use known population SD 10 and a two-sided .05 test. Study A has n = 10,000 and estimates +0.5 points (d = .05); its narrower interval excludes zero and p ≈ 5.733 × 10⁻⁷. Study B has n = 9 and estimates +5 points (d = .50); its wider interval includes zero and p ≈ .1336. The larger estimated difference therefore has weaker test evidence in this example. Practical importance depends on the setting and original units.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-47-artwork.webp",
+      "preview": "lecture06-assets/slide-47-preview.webp",
+      "thumb": "lecture06-assets/slide-47-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-48",
+      "title": "Check · only the sample size grows",
+      "number": 48,
+      "alt": "Check · only the sample size grows Read the complete prompt in the explanation.",
+      "explanation": "Check · only the sample size grows\n\nThe observed mean, null mean and population SD are fixed.\n\nA. Cohen’s d stays fixed and |z| can increase.\n\nB. Cohen’s d increases and |z| stays fixed.\n\nC. Both stay fixed because the numerator is fixed.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-48-artwork.webp",
+      "thumb": "lecture06-assets/slide-48-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-49",
+      "title": "Answer · A · only the sample size grows",
+      "number": 49,
+      "alt": "The observed mean, null mean and population SD are fixed.",
+      "explanation": "The observed mean, null mean and population SD are fixed.\n\nCohen’s d stays fixed and |z| can increase.\n\nd uses the population SD. z uses SE, which falls as n rises. The fixed difference can be more statistically precise in the larger sample.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-49-artwork.webp",
+      "thumb": "lecture06-assets/slide-49-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-50",
+      "title": "A confidence interval expresses estimation uncertainty",
+      "number": 50,
+      "alt": "Confidence interval construction. Horizontal estimate and interval, margin in both directions, null value separate.",
+      "explanation": "Start the interval at the observed 274.5 ms and move the same margin in both directions. Full precision gives 267.34 to 281.66 ms. The course’s intermediate rounding gives 267.35 to 281.65 ms. The null benchmark 262 ms is a separate marker and lies outside either interval.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>274.5</mn><mo>±</mo><mn>1.96</mn><mo>×</mo><mn>3.6515</mn></math>"
+      ],
+      "artwork": "lecture06-assets/slide-50-artwork.webp",
+      "preview": "lecture06-assets/slide-50-preview.webp",
+      "thumb": "lecture06-assets/slide-50-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-51",
+      "title": "95% confidence describes a repeated procedure",
+      "number": 51,
+      "alt": "Each horizontal interval comes from a different simulated sample mean.",
+      "explanation": "Each horizontal interval comes from a different simulated sample mean. The vertical line gives the fixed population mean, 100. The figure shows the first 30 intervals; in the full run 942 of 1,000 covered the mean. A 95% confidence level describes the expected long-run performance of the procedure under its assumptions, not a guarantee for any one run.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-51-artwork.webp",
+      "preview": "lecture06-assets/slide-51-preview.webp",
+      "thumb": "lecture06-assets/slide-51-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-52",
+      "title": "Larger samples give narrower intervals",
+      "number": 52,
+      "alt": "The three intervals center on the same estimate, 100, with known SD 20 and 95% confidence.",
+      "explanation": "The three intervals center on the same estimate, 100, with known SD 20 and 95% confidence. At n = 25, 100 and 400, their widths are 15.68, 7.84 and 3.92. Quadrupling n halves the SE and the interval width.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-52-artwork.webp",
+      "preview": "lecture06-assets/slide-52-preview.webp",
+      "thumb": "lecture06-assets/slide-52-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-53",
+      "title": "Less population variability gives narrower intervals",
+      "number": 53,
+      "alt": "Keep the estimate at 100, n at 25 and confidence at 95%.",
+      "explanation": "Keep the estimate at 100, n at 25 and confidence at 95%. Population SDs of 10, 20 and 30 give widths of 7.84, 15.68 and 23.52. The center stays fixed and interval width is proportional to population SD.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-53-artwork.webp",
+      "preview": "lecture06-assets/slide-53-preview.webp",
+      "thumb": "lecture06-assets/slide-53-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-54",
+      "title": "Higher confidence requires wider intervals",
+      "number": 54,
+      "alt": "With estimate 100, known SD 20 and n = 25, the SE remains 4.",
+      "explanation": "With estimate 100, known SD 20 and n = 25, the SE remains 4. Going from 90% to 95% to 99% raises the critical multiplier and the interval width, from 13.16 to 15.68 to 20.61.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-54-artwork.webp",
+      "preview": "lecture06-assets/slide-54-preview.webp",
+      "thumb": "lecture06-assets/slide-54-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-55",
+      "title": "Confidence intervals and two-sided tests agree",
+      "number": 55,
+      "alt": "Compare both intervals to zero on a common difference axis.",
+      "explanation": "Compare both intervals to zero on a common difference axis. The interval [1.04, 4.96] excludes zero and its matching two-sided p value is .0027. The interval [−0.46, 3.46] includes zero and its p value is .1336. The agreement requires matching test and interval procedures.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-55-artwork.webp",
+      "preview": "lecture06-assets/slide-55-preview.webp",
+      "thumb": "lecture06-assets/slide-55-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-56",
+      "title": "Two intervals, two different questions",
+      "number": 56,
+      "alt": "The top interval [112.16, 127.84] centers on the null mean 120 and describes the middle 95% of repeated sample means under that model.",
+      "explanation": "The top interval [112.16, 127.84] centers on the null mean 120 and describes the middle 95% of repeated sample means under that model. The lower interval [118.16, 133.84] centers on the observed mean 126 and estimates the fixed unknown population mean. Both have SE 4 and the same margin, but their targets differ.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-56-artwork.webp",
+      "preview": "lecture06-assets/slide-56-preview.webp",
+      "thumb": "lecture06-assets/slide-56-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-57",
+      "title": "Check · what does 95% confidence mean?",
+      "number": 57,
+      "alt": "Check · what does 95% confidence mean? Read the complete prompt in the explanation.",
+      "explanation": "Check · what does 95% confidence mean?\n\nOne interval has already been calculated.\n\nA. The fixed mean moves into this interval 95% of the time.\n\nB. The procedure covers the fixed population mean in about 95% of repeated samples under the model.\n\nC. 95% of the population’s individual scores lie in this interval.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-57-artwork.webp",
+      "thumb": "lecture06-assets/slide-57-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-58",
+      "title": "Answer · B · what does 95% confidence mean?",
+      "number": 58,
+      "alt": "One interval has already been calculated.",
+      "explanation": "The population mean is fixed while intervals would vary from sample to sample. Under the model, about 95% of intervals produced by the procedure cover the true population mean. This is a repeated-sampling interpretation, not a statement about the share of individual scores.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-58-artwork.webp",
+      "thumb": "lecture06-assets/slide-58-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-59",
+      "title": "Plan for a target standard error",
+      "number": 59,
+      "alt": "An original practice example uses a population SD of 24 points.",
+      "explanation": "An original practice example uses a population SD of 24 points.\n\nSE ≤ 6 points\n\n24 ÷ √n ≤ 6 → √n ≥ 4\n\nn ≥ 16; round a fractional minimum up",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-59-artwork.webp",
+      "thumb": "lecture06-assets/slide-59-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-60",
+      "title": "Find the middle 95% of sample means",
+      "number": 60,
+      "alt": "An original practice example assumes μ₀ = 80 points, σ = 12 and n = 16.",
+      "explanation": "An original practice example assumes μ₀ = 80 points, σ = 12 and n = 16.\n\nSpread of means\n\nSE = 12 ÷ √16 = 3 points\n\n80 ± 1.96 × 3 ≈ [74.12, 85.88] points\n\nObserved mean 86\n\nz = (86 − 80) ÷ 3 = 2.00; in the upper rejection tail",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-60-artwork.webp",
+      "thumb": "lecture06-assets/slide-60-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-61",
+      "title": "Interpret an ensemble of evidence",
+      "number": 61,
+      "alt": "A test decision is one part of a scientific conclusion.",
+      "explanation": "A test decision is one part of a scientific conclusion.\n\nDifference and Cohen’s d\n\np value and decision\n\nDesign and context\n\nAssumptions, power, meaning\n\nAsk what the result means, not only whether p crosses .05.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-61-artwork.webp",
+      "thumb": "lecture06-assets/slide-61-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-62",
+      "title": "Report the reaction-time result in context",
+      "number": 62,
+      "alt": "A summary for the known-SD model, with TV-on times compared with 262 ms.",
+      "explanation": "A summary for the known-SD model, with TV-on times compared with 262 ms.\n\nEstimate: 12.5 ms slower, about 0.625 population SDs.\n\n95% CI for the mean: 267.34 to 281.66 ms.\n\nTwo-sided z = 3.423, p ≈ .000619. Reject at α = .05.\n\nCheck design, benchmark comparability and practical importance.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-62-artwork.webp",
+      "thumb": "lecture06-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "Reading, practice and the midterm",
+      "number": 63,
+      "alt": "Course guidance from the October 26 lecture.",
+      "explanation": "Course guidance from the October 26 lecture.\n\nWatch “Introduction to Hypothesis Testing” and explore the R Psychologist NHST visualization.\n\nBuild a formula sheet and check the version posted on Canvas.\n\nUse marks to budget time, attempt short answers first and return to uncertain items.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-63-artwork.webp",
+      "thumb": "lecture06-assets/slide-63-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-64",
+      "title": "References",
+      "number": 64,
+      "alt": "Course and supporting material used in this private supplementary deck.",
+      "explanation": "Course and supporting material used in this private supplementary deck.\n\nSigal, M. (2026, October 26). Lecture 6: Hypothesis testing [Lecture slides]. Simon Fraser University.\n\nSigal, M. (2026). PSYC210 Lecture 6 worksheet [Course handout].\n\nPrivitera, G. J. (2018). Essential statistics for the behavioral sciences (2nd ed.). SAGE.\n\nPrivitera, G. J. (2024). Statistics for the behavioral sciences (4th ed.). SAGE.",
+      "keywords": "",
+      "artwork": "lecture06-assets/slide-64-artwork.webp",
+      "thumb": "lecture06-assets/slide-64-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "releaseStatus": "public-v1.0",
+  "pdf": "pdf/lecture06-student.pdf"
+}

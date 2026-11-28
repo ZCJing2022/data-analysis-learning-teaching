@@ -5,3 +5,11 @@ _site/
 /.quarto/
 downloads/
 *.baiduyun.uploading.cfg
+
+# Local private course materials
+/private/
+
+# Pre-existing local course originals and review archives
+/PSYC210/
+/PSYC210-baseline-remediation-review.zip
+/PSYC210-closeout-review.zip
