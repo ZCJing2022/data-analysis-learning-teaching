@@ -1,0 +1,26 @@
+---
+title: "Lecture 01 — Introduction to Statistics"
+toc: false
+page-layout: full
+css: viewer.css
+---
+
+```{=html}
+<div class="lecture-viewer" id="lecture-viewer"><p role="status">Loading presentation…</p></div>
+<script type="module">
+import {mount} from "./viewer.js";
+const viewer = document.getElementById("lecture-viewer");
+try {
+  const response = await fetch("./lecture01-assets/manifest.json");
+  if (!response.ok) throw new Error(response.statusText);
+  mount(viewer, await response.json());
+} catch (error) {
+  viewer.textContent = "The presentation could not load. Reload the page or contact the course team.";
+  console.error(error);
+}
+</script>
+```
+
+::: {.lv-resources}
+[Study Guide](../study-guides/week01-basic-concepts.qmd) · [Practice Questions](../study-guides/week01-basic-concepts.qmd#assignment-style-practice)
+:::

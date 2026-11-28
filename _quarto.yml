@@ -2,29 +2,43 @@ project:
   type: website
   output-dir: docs
   render:
-    - "*.qmd"
-    - "assignments/"
-    - "resources/"
-    - "study-guides/"
-    - "!downloads/"
-
+  - '*.qmd'
+  - assignments/
+  - resources/
+  - study-guides/
+  - lecture-presentations/
+  - '!downloads/'
+  - '!private/'
+  resources:
+  - lecture-presentations/viewer.js
+  - lecture-presentations/pdf/*.pdf
+  - lecture-presentations/lecture01-assets/**
+  - lecture-presentations/lecture02-assets/**
+  - lecture-presentations/lecture03-assets/**
+  - lecture-presentations/lecture04-assets/**
+  - lecture-presentations/lecture05-assets/**
+  - lecture-presentations/lecture06-assets/**
+  - lecture-presentations/lecture07-assets/**
+  - lecture-presentations/lecture08-assets/**
+  - lecture-presentations/lecture09-assets/**
 website:
-  title: "Data Analysis: Learning & Teaching"
+  title: 'Data Analysis: Learning & Teaching'
   navbar:
     left:
-      - href: index.qmd
-        text: Home
-      - href: syllabus.qmd
-        text: Syllabus
-      - href: study-guides/index.qmd
-        text: Study Guides
-      - href: assignments/index.qmd
-        text: Assignments
-      - href: resources/index.qmd
-        text: Resources
+    - href: index.qmd
+      text: Home
+    - href: syllabus.qmd
+      text: Syllabus
+    - href: study-guides/index.qmd
+      text: Study Guides
+    - href: lecture-presentations/index.qmd
+      text: Lecture Presentations
+    - href: assignments/index.qmd
+      text: Assignments
+    - href: resources/index.qmd
+      text: Resources
   page-footer:
-    center: "Data Analysis: Learning & Teaching"
-
+    center: 'Data Analysis: Learning & Teaching'
 format:
   html:
     theme: cosmo
@@ -32,6 +46,5 @@ format:
     smooth-scroll: true
     css: styles.css
     include-after-body: toc-collapse.html
-
 execute:
   freeze: auto

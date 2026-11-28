@@ -1,0 +1,872 @@
+{
+  "number": 8,
+  "title": "Repeated t and Beyond",
+  "version": "Final locked",
+  "studyGuide": "../study-guides/week08-t-tests-dependent-anova.html",
+  "practice": "../study-guides/week08-t-tests-dependent-anova.html#assignment-style-practice",
+  "slideCount": 73,
+  "sections": [
+    {
+      "title": "Related observations",
+      "start": 1
+    },
+    {
+      "title": "The paired t test",
+      "start": 14
+    },
+    {
+      "title": "Design and multiple comparisons",
+      "start": 30
+    },
+    {
+      "title": "One-way independent ANOVA",
+      "start": 43
+    },
+    {
+      "title": "Follow-up and other designs",
+      "start": 61
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "Repeated t and Beyond!",
+      "number": 1,
+      "alt": "Related-samples t tests and analysis of variance",
+      "explanation": "Related-samples t tests and analysis of variance\n\nEach change belongs to a pair. How large is the average change?",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-01-artwork.webp",
+      "thumb": "lecture08-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "What you will be able to do",
+      "number": 2,
+      "alt": "First identify what was measured and which observations belong together.",
+      "explanation": "First identify what was measured and which observations belong together.\n\nDistinguish independent observations from repeated or genuinely matched pairs.\n\nCalculate and interpret a paired t test, confidence interval and standardized change.\n\nExplain how comparison families can increase the chance of false positives.\n\nSeparate between and within variation, calculate F, and interpret the omnibus result.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-02-artwork.webp",
+      "thumb": "lecture08-assets/slide-02-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-03",
+      "title": "Which comparisons have we already used?",
+      "number": 3,
+      "alt": "The denominator follows the design and the information available.",
+      "explanation": "The denominator follows the design and the information available.\n\nKnown population SD and fixed reference mean → one-sample z.\n\nUnknown population SD and fixed reference mean → one-sample t.\n\nWith two independent groups, compare their sample means to a hypothesized difference.\n\nFor pooled t, sₚ² = (SS₁ + SS₂)/(df₁ + df₂) and SE = √(sₚ²/n₁ + sₚ²/n₂).",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-03-artwork.webp",
+      "thumb": "lecture08-assets/slide-03-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-04",
+      "title": "From independent groups to linked observations",
+      "number": 4,
+      "alt": "Choose the test from the design, not from the significance you hope to obtain.",
+      "explanation": "Choose the test from the design, not from the significance you hope to obtain.\n\nOne link = one pair\n\nLecture 3–7, 27 • Schematic design comparison",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-04-artwork.webp",
+      "thumb": "lecture08-assets/slide-04-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-05",
+      "title": "One participant supplies one difference",
+      "number": 5,
+      "alt": "Subtract in a fixed direction for every participant.",
+      "explanation": "The rows link scores from the same observational unit. Subtract before from after within each row and keep the sign. After subtraction each row contributes one difference, so the paired analysis is a one-sample analysis of those differences.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-05-artwork.webp",
+      "thumb": "lecture08-assets/slide-05-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-06",
+      "title": "Which comparison uses related observations?",
+      "number": 6,
+      "alt": "Which comparison uses related observations? Read the complete prompt in the explanation.",
+      "explanation": "Which comparison uses related observations?\n\nA. Eight different employees in each group\n\nB. The same eight employees measured twice\n\nC. Two unrelated groups of equal size",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-06-artwork.webp",
+      "thumb": "lecture08-assets/slide-06-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-07",
+      "title": "Answer B · Which comparison uses related observations?",
+      "number": 7,
+      "alt": "Repeated measurements on the same employees are paired.",
+      "explanation": "Repeated measurements on the same employees are paired.\n\nEach employee has a before score and an after score. A difference belongs to that employee, so the analysis has eight units.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-07-artwork.webp",
+      "thumb": "lecture08-assets/slide-07-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-08",
+      "title": "Sixteen measurements, eight pairs",
+      "number": 8,
+      "alt": "The horizontal axis distinguishes before from after and the vertical axis gives satisfaction scores.",
+      "explanation": "The horizontal axis distinguishes before from after and the vertical axis gives satisfaction scores. Each line connects two scores from one of eight employees. The pair 74 to 102 rises while 110 to 99 falls. The thicker mean line rises from 87.875 to 93.75, but the independent units remain the eight employees.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-08-artwork.webp",
+      "preview": "lecture08-assets/slide-08-preview.webp",
+      "thumb": "lecture08-assets/slide-08-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-09",
+      "title": "From pairs to one distribution of changes",
+      "number": 9,
+      "alt": "The table shows eight before/after pairs.",
+      "explanation": "The table shows eight before/after pairs. In this first stage only the first four changes are plotted: −11, −5, +8 and 0. Compute after minus before inside each row; the remaining rows are not yet plotted.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-09-artwork.webp",
+      "thumb": "lecture08-assets/slide-09-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-10",
+      "title": "From pairs to one distribution of changes",
+      "number": 10,
+      "alt": "Complete the remaining four changes, +2, +19, +28 and +6.",
+      "explanation": "Complete the remaining four changes, +2, +19, +28 and +6. They join −11, −5, +8 and 0 on the same change axis. The eight differences total 47 and average 5.875 points. The paired test analyzes these eight differences, including zero.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-10-artwork.webp",
+      "thumb": "lecture08-assets/slide-10-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-11",
+      "title": "An employee scores 110 before and 99 after. What is D?",
+      "number": 11,
+      "alt": "An employee scores 110 before and 99 after. What is D? Read the complete prompt in the explanation.",
+      "explanation": "An employee scores 110 before and 99 after. What is D?\n\nA. +11\n\nB. 0\n\nC. −11",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-11-artwork.webp",
+      "thumb": "lecture08-assets/slide-11-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-12",
+      "title": "Answer C · An employee scores 110 before and 99 after. What is D?",
+      "number": 12,
+      "alt": "D = 99 − 110 = −11 points.",
+      "explanation": "D = 99 − 110 = −11 points.\n\nThe negative sign indicates a decline. Keeping the same subtraction order makes all difference scores comparable.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-12-artwork.webp",
+      "thumb": "lecture08-assets/slide-12-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-13",
+      "title": "The paired test is a one-sample test of differences",
+      "number": 13,
+      "alt": "Compare the population mean change with zero, not two unrelated means.",
+      "explanation": "Compare the population mean change with zero, not two unrelated means.\n\nBefore and after\n\nD = after − before\n\nEstimate μ_D from n pairs\n\nH₀: μ_D = 0 H₁: μ_D ≠ 0\n\nt = (D̄ − 0)/(s_D/√n) df = number of pairs − 1\n\nLecture 7–8, 12–15 • Population parameter μD",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-13-artwork.webp",
+      "thumb": "lecture08-assets/slide-13-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-14",
+      "title": "Steps 1 and 2 set the comparison and cutoff",
+      "number": 14,
+      "alt": "Choose the hypotheses and the rule before inspecting the test statistic.",
+      "explanation": "Choose the hypotheses and the rule before inspecting the test statistic.\n\nPopulation parameter μ_D is the mean post-minus-pre change.\n\nH₀: μ_D = 0. H₁: μ_D ≠ 0. A zero mean allows positive and negative individual changes.\n\nFor n = 8 independent pairs, df = n − 1 = 7.\n\nAt two-sided α = .05, use t cutoffs ±2.365.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-14-artwork.webp",
+      "thumb": "lecture08-assets/slide-14-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-15",
+      "title": "Step 3 estimates the spread of average change",
+      "number": 15,
+      "alt": "Use the eight differences as one sample.",
+      "explanation": "Use the eight differences as one sample.\n\nCalculate D̄ = ΣDᵢ/n, summing over the n pairs.\n\nSS_D = Σ(Dᵢ − D̄)² over i = 1 through n. Then s_D = √[SS_D/(n − 1)].\n\nEstimated SE(D̄) = s_D/√n. It estimates how much D̄ varies across repeated samples.\n\nt = (D̄ − μ_D,0)/SE(D̄). In this example μ_D,0 = 0.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-15-artwork.webp",
+      "thumb": "lecture08-assets/slide-15-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-16",
+      "title": "Compute deviations around the mean change",
+      "number": 16,
+      "alt": "Keep full precision until the final displayed result.",
+      "explanation": "The mean change is 5.875 points. The first difference, −11, lies 16.875 points below that mean. Square the deviations before summing; their full-precision sum is 1118.875. The sign of the first change and the size of its squared deviation answer different questions.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>D</mi><mo>−</mo><mi>mean</mi><mi>D</mi><mo>=</mo><mo>−</mo><mn>11</mn><mo>−</mo><mn>5.875</mn><mo>=</mo><mo>−</mo><mn>16.875</mn></math>"
+      ],
+      "artwork": "lecture08-assets/slide-16-artwork.webp",
+      "thumb": "lecture08-assets/slide-16-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-17",
+      "title": "Estimate the uncertainty of average change",
+      "number": 17,
+      "alt": "One distribution of eight differences supplies the variance estimate.",
+      "explanation": "One distribution of eight differences supplies the variance estimate.\n\nSum of squares\n\nDivide by df = 7\n\nTake square root\n\nDivide by √8\n\nt = 5.875 / 4.4699 ≈ 1.314\n\nAverage change divided by its estimated SE.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-17-artwork.webp",
+      "thumb": "lecture08-assets/slide-17-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-18",
+      "title": "Which denominator standardizes the mean change for t?",
+      "number": 18,
+      "alt": "Which denominator standardizes the mean change for t? Read the complete prompt in the explanation.",
+      "explanation": "Which denominator standardizes the mean change for t?\n\nA. SD of the differences divided by √8\n\nB. SD of the differences alone\n\nC. Pooled before and after SD divided by √16",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-18-artwork.webp",
+      "thumb": "lecture08-assets/slide-18-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-19",
+      "title": "Answer A · Which denominator standardizes the mean change for t?",
+      "number": 19,
+      "alt": "Use the estimated standard error of D̄.",
+      "explanation": "Use the estimated standard error of D̄.\n\ns_D/√8 = 12.642756/√8 = 4.469889. The paired analysis uses one difference per employee and has 7 df.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-19-artwork.webp",
+      "thumb": "lecture08-assets/slide-19-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-20",
+      "title": "Does the mean change reach the rejection region?",
+      "number": 20,
+      "alt": "The t₇ density has amber rejection regions outside ±2.364624 for two-sided α = .05. The obtained line t = +1.314350 lies inside the two cutoffs. Two-sided p = .2301555 and the test fails to reject.",
+      "explanation": "The t distribution for the eight paired differences has seven degrees of freedom. The observed statistic +1.314350 is inside the two-sided .05 bounds ±2.364624. The two-sided p value is about .2301555, so the analysis fails to reject a zero population mean change.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-20-artwork.webp",
+      "preview": "lecture08-assets/slide-20-preview.webp",
+      "thumb": "lecture08-assets/slide-20-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-21",
+      "title": "The p value is a tail probability under the null",
+      "number": 21,
+      "alt": "The shaded regions start at −1.314350 and +1.314350 on a t distribution with seven degrees of freedom.",
+      "explanation": "The shaded regions start at −1.314350 and +1.314350 on a t distribution with seven degrees of freedom. Their total area is .2301555 under the null. The prespecified alpha of .05 is a separate quantity; the p value is computed from the observed statistic.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-21-artwork.webp",
+      "preview": "lecture08-assets/slide-21-preview.webp",
+      "thumb": "lecture08-assets/slide-21-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-22",
+      "title": "A confidence interval estimates mean change",
+      "number": 22,
+      "alt": "Start at the mean change +5.875 and add or subtract 2.364624 times an estimated SE of 4.469889.",
+      "explanation": "Start at the mean change +5.875 and add or subtract 2.364624 times an estimated SE of 4.469889. The unrounded 95% endpoints are about −4.6946 and +16.4446 points. The course's rounded upper endpoint is 16.45. Both intervals include zero.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-22-artwork.webp",
+      "preview": "lecture08-assets/slide-22-preview.webp",
+      "thumb": "lecture08-assets/slide-22-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-23",
+      "title": "Effect magnitude and test evidence are different",
+      "number": 23,
+      "alt": "The first panel divides 5.875 by the SD of changes, 12.643, to estimate d_z ≈ .465.",
+      "explanation": "The first panel divides 5.875 by the SD of changes, 12.643, to estimate d_z ≈ .465. The second divides the same change by SE 4.470 to obtain t ≈ 1.314. The lecture’s course convention computes d after rejection; research reports may show effect estimates and uncertainty regardless of significance.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-23-artwork.webp",
+      "thumb": "lecture08-assets/slide-23-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-24",
+      "title": "The paired p value is .230 and the 95% CI includes zero. What follows?",
+      "number": 24,
+      "alt": "The paired p value is .230 and the 95% CI includes zero. What follows? Read the complete prompt in the explanation.",
+      "explanation": "The paired p value is .230 and the 95% CI includes zero. What follows?\n\nA. Every employee stayed at the same score\n\nB. Fail to reject the zero population mean change at .05\n\nC. Prove that the population mean change is zero",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-24-artwork.webp",
+      "thumb": "lecture08-assets/slide-24-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-25",
+      "title": "Answer B · The paired p value is .230 and the 95% CI includes zero. What follows?",
+      "number": 25,
+      "alt": "Fail to reject H₀ at .05.",
+      "explanation": "Fail to reject H₀ at .05.\n\nThe interval [−4.69, 16.44] includes zero and a range of possible changes. Several employees changed, and the population mean change remains uncertain.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-25-artwork.webp",
+      "thumb": "lecture08-assets/slide-25-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-26",
+      "title": "Inspect the distribution of changes",
+      "number": 26,
+      "alt": "The eight difference dots share the boxplot axis. Type 7 Q₁ = −1.25, median = 4 and Q₃ = 10.75. Whiskers reach −11 and 28 and the diamond marks the mean 5.875.",
+      "explanation": "The eight difference dots share the boxplot axis. Type 7 Q₁ = −1.25, median = 4 and Q₃ = 10.75. Whiskers reach −11 and 28 and the diamond marks the mean 5.875.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-26-artwork.webp",
+      "preview": "lecture08-assets/slide-26-preview.webp",
+      "thumb": "lecture08-assets/slide-26-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-27",
+      "title": "Report the paired test in context",
+      "number": 27,
+      "alt": "Distinguish the observed increase from evidence about the population.",
+      "explanation": "Distinguish the observed increase from evidence about the population.\n\nMean satisfaction was 87.875 before and 93.750 afterward.\n\nMean change was +5.875 points, 95% CI [−4.69, 16.44], t(7) = 1.314, p = .230.\n\nThe standardized change was d_z = .465. Follow the course convention for coursework.\n\nWith comparable measurements and the stated model, the evidence at α = .05 was insufficient to establish a population mean change.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-27-artwork.webp",
+      "thumb": "lecture08-assets/slide-27-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-28",
+      "title": "Removing two pairs changes the estimate",
+      "number": 28,
+      "alt": "Both intervals use the same zero line.",
+      "explanation": "Both intervals use the same zero line. All eight pairs give mean change 5.875, 95% CI [−4.69, 16.44] and p ≈ .2302. Six retained pairs give mean 10.5, 95% CI [−0.88, 21.88] and p ≈ .0637. Both intervals include zero. Removing pairs changes the analyzed group and tests sensitivity to that choice.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-28-artwork.webp",
+      "preview": "lecture08-assets/slide-28-preview.webp",
+      "thumb": "lecture08-assets/slide-28-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-29",
+      "title": "Recalculate after removing the first two pairs",
+      "number": 29,
+      "alt": "Treat this as a sensitivity comparison with a different target group.",
+      "explanation": "The six retained differences have mean +10.5 and SS 587.5. Divide by df 5 and use the resulting SD to estimate SE ≈ 4.4253. The test statistic is about 2.3727 with p ≈ .06374. This describes a different retained group. The lecture’s 2.38 uses intermediate rounding.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-29-artwork.webp",
+      "thumb": "lecture08-assets/slide-29-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-30",
+      "title": "Pairing can remove stable individual differences",
+      "number": 30,
+      "alt": "Four annotated pairs link 10→14, 20→25, 24→26 and 36→40. Raw levels span a broad range while changes 4, 5, 2 and 4 cluster tightly. Two dots stack at change 4.",
+      "explanation": "Four annotated pairs link 10→14, 20→25, 24→26 and 36→40. Raw levels span a broad range while changes 4, 5, 2 and 4 cluster tightly. Two dots stack at change 4.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-30-artwork.webp",
+      "preview": "lecture08-assets/slide-30-preview.webp",
+      "thumb": "lecture08-assets/slide-30-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-31",
+      "title": "Same marginal spread, different pairing",
+      "number": 31,
+      "alt": "The before and after values are identical across panels; only the matching changes.",
+      "explanation": "The before and after values are identical across panels; only the matching changes. The mean change remains 1.2. The positive matching gives changes [1, 1, 2, 1, 1] and SD .447; the reversed matching gives [9, 5, 2, −3, −7] and SD 6.340. A change score’s variance depends on which values belong in a pair.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-31-artwork.webp",
+      "preview": "lecture08-assets/slide-31-preview.webp",
+      "thumb": "lecture08-assets/slide-31-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-32",
+      "title": "Covariance tells us what subtraction removes",
+      "number": 32,
+      "alt": "Pairing helps when the paired scores tend to move together.",
+      "explanation": "The variance of a difference equals the two marginal variances minus twice their covariance. When pre and post outcomes covary positively, subtraction can cancel some stable between-person variation. The covariance depends on how observations are paired.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>Var</mi><mo>(</mo><mi>X</mi><mo>−</mo><mi>Y</mi><mo>)</mo><mo>=</mo><mi>Var</mi><mo>(</mo><mi>X</mi><mo>)</mo><mo>+</mo><mi>Var</mi><mo>(</mo><mi>Y</mi><mo>)</mo><mo>−</mo><mn>2</mn><mi>Cov</mi><mo>(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo>)</mo></math>"
+      ],
+      "artwork": "lecture08-assets/slide-32-artwork.webp",
+      "thumb": "lecture08-assets/slide-32-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-33",
+      "title": "Holding both marginal variances fixed, what does positive covariance do?",
+      "number": 33,
+      "alt": "Holding both marginal variances fixed, what does positive covariance do? Read the complete prompt in the explanation.",
+      "explanation": "Holding both marginal variances fixed, what does positive covariance do?\n\nA. It increases the difference variance\n\nB. It has no effect on difference variance\n\nC. It reduces the difference variance",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-33-artwork.webp",
+      "thumb": "lecture08-assets/slide-33-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-34",
+      "title": "Answer C · Holding both marginal variances fixed, what does positive covariance do?",
+      "number": 34,
+      "alt": "Positive covariance reduces the variance of change.",
+      "explanation": "Positive covariance reduces the variance of change.\n\nThe covariance term is subtracted twice in Var(after − before). The constructed positive matching keeps the change SD near .447.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-34-artwork.webp",
+      "thumb": "lecture08-assets/slide-34-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-35",
+      "title": "Pairing does not solve every design problem",
+      "number": 35,
+      "alt": "Order, carryover, fatigue and practice can influence observed change.",
+      "explanation": "Order, carryover, fatigue and practice can influence observed change.\n\nCounterbalance when order can vary. Fixed pre/post requires other design controls.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-35-artwork.webp",
+      "thumb": "lecture08-assets/slide-35-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-36",
+      "title": "Teacher presence: another paired comparison",
+      "number": 36,
+      "alt": "Optional 2018 textbook example. Eight present-minus-absent times are 10,25,20,−5,25,−10,30,25 seconds. The three 25s stack. Mean 15 seconds, t(7)=2.806, p=.0263, 95% CI [2.36,27.64].",
+      "explanation": "Optional 2018 textbook example. Eight present-minus-absent times are 10,25,20,−5,25,−10,30,25 seconds. The three 25s stack. Mean 15 seconds, t(7)=2.806, p=.0263, 95% CI [2.36,27.64].\n\nOPTIONAL ENRICHMENT",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-36-artwork.webp",
+      "preview": "lecture08-assets/slide-36-preview.webp",
+      "thumb": "lecture08-assets/slide-36-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-37",
+      "title": "Choose the test by the sampling design",
+      "number": 37,
+      "alt": "The decision tree branches to one fixed benchmark, two conditions or three or more. Known σ points to z, unknown σ to one-sample t. For two conditions use independent or paired t according to links. For several use independent or repeated ANOVA according to design.",
+      "explanation": "The decision tree branches to one fixed benchmark, two conditions or three or more. Known σ points to z, unknown σ to one-sample t. For two conditions use independent or paired t according to links. For several use independent or repeated ANOVA according to design.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-37-artwork.webp",
+      "preview": "lecture08-assets/slide-37-preview.webp",
+      "thumb": "lecture08-assets/slide-37-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-38",
+      "title": "Three groups imply three pairwise comparisons",
+      "number": 38,
+      "alt": "One omnibus test addresses the global equality-of-means question.",
+      "explanation": "One omnibus test addresses the global equality-of-means question.\n\nA vs C\n\nB vs C\n\nA vs B\n\n3 × 2 / 2 = 3 pairwise tests",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-38-artwork.webp",
+      "thumb": "lecture08-assets/slide-38-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-39",
+      "title": "Familywise error grows with repeated testing",
+      "number": 39,
+      "alt": "Bars show chance of at least one false rejection for 2–8 groups if all m pairwise-style tests were independent true-null tests. For 3 groups and m=3, 1−.95³=.142625. For 4–8 groups the values are .2649, .4013, .5367, .6594, .7622.",
+      "explanation": "If three true-null tests were independent at α = .05, the chance of no false rejections would be .95³. The complement is about .142625. Actual pairwise contrasts can share groups and be dependent, so the example illustrates the mechanism rather than the exact error rate in all designs.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>1</mn><mo>−</mo><msup><mn>.95</mn><mn>3</mn></msup><mo>=</mo><mn>.142625</mn></math>"
+      ],
+      "artwork": "lecture08-assets/slide-39-artwork.webp",
+      "preview": "lecture08-assets/slide-39-preview.webp",
+      "thumb": "lecture08-assets/slide-39-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-40",
+      "title": "For three independent true-null tests at .05, what is the chance of any false rejection?",
+      "number": 40,
+      "alt": "For three independent true-null tests at .05, what is the chance of any false rejection? Read the complete prompt in the explanation.",
+      "explanation": "For three independent true-null tests at .05, what is the chance of any false rejection?\n\nA. 14.2625%\n\nB. 5%\n\nC. Exactly 15%",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-40-artwork.webp",
+      "thumb": "lecture08-assets/slide-40-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-41",
+      "title": "Answer A · For three independent true-null tests at .05, what is the chance of any false rejection?",
+      "number": 41,
+      "alt": "The probability is 14.2625%.",
+      "explanation": "The probability is 14.2625%.\n\nNo false rejections has probability .95³ = .857375. Take its complement. Shared-group pairwise tests generally are dependent.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-41-artwork.webp",
+      "thumb": "lecture08-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "One omnibus question, then targeted comparisons",
+      "number": 42,
+      "alt": "A significant F tells us not all population means are equal.",
+      "explanation": "A significant F tells us not all population means are equal.\n\nAre all population means equal?\n\nWhich pairs differ after adjustment?\n\nThe omnibus result alone cannot identify which groups differ.\n\nLecture 31, 38–39 • Follow-up multiplicity control",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-42-artwork.webp",
+      "thumb": "lecture08-assets/slide-42-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-43",
+      "title": "One factor can have several levels",
+      "number": 43,
+      "alt": "Constructed recall data for strategies A [3,4,5,4], B [5,6,7,6], C [7,8,9,8]. Group means are 4,6,8 and the grand mean line is 6. H₀: μ_A=μ_B=μ_C. H₁: at least one population mean differs from another.",
+      "explanation": "Constructed recall data for strategies A [3,4,5,4], B [5,6,7,6], C [7,8,9,8]. Group means are 4,6,8 and the grand mean line is 6. H₀: μ_A=μ_B=μ_C. H₁: at least one population mean differs from another.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-43-artwork.webp",
+      "preview": "lecture08-assets/slide-43-preview.webp",
+      "thumb": "lecture08-assets/slide-43-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-44",
+      "title": "Same means, different within-group scatter",
+      "number": 44,
+      "alt": "The group centers stay at 4, 6 and 8 on the same score axis, so the between-group sum of squares stays 32.",
+      "explanation": "The group centers stay at 4, 6 and 8 on the same score axis, so the between-group sum of squares stays 32. Increasing spread within each group raises within-group SS from 6 to 54 and lowers F from 24 to about 2.667. The denominator reflects how tightly observations cluster around their own group centers.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-44-artwork.webp",
+      "preview": "lecture08-assets/slide-44-preview.webp",
+      "thumb": "lecture08-assets/slide-44-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-45",
+      "title": "The grand mean is weighted by group size",
+      "number": 45,
+      "alt": "Weight by group size. Equal sizes make the unweighted mean equivalent.",
+      "explanation": "Weight by group size. Equal sizes make the unweighted mean equivalent.\n\n2 × 2 = 4\n\n3 × 5 = 15\n\n5 × 8 = 40\n\nGrand mean = (4 + 15 + 40)/(2 + 3 + 5) = 5.9\n\nLecture 34 annotation • Constructed unequal-n example",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-45-artwork.webp",
+      "thumb": "lecture08-assets/slide-45-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-46",
+      "title": "Groups of 2, 3 and 5 have means 2, 5 and 8. What is the grand mean?",
+      "number": 46,
+      "alt": "Groups of 2, 3 and 5 have means 2, 5 and 8. What is the grand mean? Read the complete prompt in the explanation.",
+      "explanation": "Groups of 2, 3 and 5 have means 2, 5 and 8. What is the grand mean?\n\nA. 5\n\nB. 5.9\n\nC. 8",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-46-artwork.webp",
+      "thumb": "lecture08-assets/slide-46-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-47",
+      "title": "Answer B · Groups of 2, 3 and 5 have means 2, 5 and 8. What is the grand mean?",
+      "number": 47,
+      "alt": "The grand mean is 5.9.",
+      "explanation": "The grand mean is 5.9.\n\nThe groups contribute 2×2 = 4, 3×5 = 15 and 5×8 = 40. Add 59 and divide by the ten observations.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-47-artwork.webp",
+      "thumb": "lecture08-assets/slide-47-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-48",
+      "title": "Between-group variation: compare centers",
+      "number": 48,
+      "alt": "On the common recall scale, group mean markers 4,6,8 depart from grand mean 6 by −2,0,+2. With four observations each, contributions are 16,0,16, giving SS_B = 32.",
+      "explanation": "On the common recall scale, group mean markers 4,6,8 depart from grand mean 6 by −2,0,+2. With four observations each, contributions are 16,0,16, giving SS_B = 32.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-48-artwork.webp",
+      "preview": "lecture08-assets/slide-48-preview.webp",
+      "thumb": "lecture08-assets/slide-48-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-49",
+      "title": "Within-group variation: compare scores to their mean",
+      "number": 49,
+      "alt": "Compare each score with its own group mean.",
+      "explanation": "Compare each score with its own group mean. The residuals for each group are −1, 0, +1 and 0, so each group contributes 2 to its residual sum of squares. The combined within-group SS is 6.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-49-artwork.webp",
+      "preview": "lecture08-assets/slide-49-preview.webp",
+      "thumb": "lecture08-assets/slide-49-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-50",
+      "title": "A total deviation splits into two pieces",
+      "number": 50,
+      "alt": "The displayed score 9 is 1 point above its group mean 8, and that group mean is 2 above the grand mean 6.",
+      "explanation": "The displayed score 9 is 1 point above its group mean 8, and that group mean is 2 above the grand mean 6. The signed departures add to 3. Squared departures need not add for a single observation; the decomposition holds after summing across groups because their within-group residuals sum to zero.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-50-artwork.webp",
+      "thumb": "lecture08-assets/slide-50-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-51",
+      "title": "Partition total variability into between and within",
+      "number": 51,
+      "alt": "The bar partitions total SS 38 into between SS 32 and within SS 6.",
+      "explanation": "The bar partitions total SS 38 into between SS 32 and within SS 6. The between component measures variation associated with the observed grouping. The within component measures departures from group means. Neither component alone establishes causation.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mi>SS</mi><mi>T</mi></msub><mo>=</mo><msub><mi>SS</mi><mi>B</mi></msub><mo>+</mo><msub><mi>SS</mi><mi>W</mi></msub><mo>=</mo><mn>32</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>38</mn></math>"
+      ],
+      "artwork": "lecture08-assets/slide-51-artwork.webp",
+      "thumb": "lecture08-assets/slide-51-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-52",
+      "title": "Degrees of freedom partition too",
+      "number": 52,
+      "alt": "Estimating each group mean consumes one within-group degree of freedom.",
+      "explanation": "Estimating each group mean consumes one within-group degree of freedom.\n\nset by sum\n\ndf = 3\n\ndf within = 9 + df between = 2 = df total = 11",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-52-artwork.webp",
+      "thumb": "lecture08-assets/slide-52-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-53",
+      "title": "Turn the geometry into sums and degrees of freedom",
+      "number": 53,
+      "alt": "Use j for groups and i for observations within a group.",
+      "explanation": "Use j for groups and i for observations within a group.\n\nGrand mean = [Σⱼ nⱼx̄ⱼ]/N. Sum over j = 1 to k, with N = Σⱼ nⱼ.\n\nSS_B = Σⱼ nⱼ(x̄ⱼ − x̄grand)². SS_W = ΣⱼΣᵢ(xᵢⱼ − x̄ⱼ)², i = 1 to nⱼ within group j.\n\nSS_T = ΣⱼΣᵢ(xᵢⱼ − x̄grand)² = SS_B + SS_W.\n\ndf_B = k − 1, df_W = N − k and df_T = N − 1.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-53-artwork.webp",
+      "thumb": "lecture08-assets/slide-53-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-54",
+      "title": "Mean squares are variance estimates",
+      "number": 54,
+      "alt": "Under the classical null model both mean squares estimate the same error variance.",
+      "explanation": "Under the classical null model both mean squares estimate the same error variance.\n\n32 / 2 = 16\n\n6 / 9 = 0.6667\n\nF = MS_B / MS_W = 16 / (6/9) = 24\n\nA large ratio gives evidence against equal population means.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-54-artwork.webp",
+      "thumb": "lecture08-assets/slide-54-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-55",
+      "title": "Complete the one-way ANOVA table",
+      "number": 55,
+      "alt": "Each row represents a different source of variability.",
+      "explanation": "The table partitions SS = 38 into 32 between groups and 6 within groups. Divide by their df, 2 and 9, to get mean squares 16 and 2/3. Their ratio is F(2,9) = 24. Carry the unrounded mean square through the division.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>F</mi><mo>(</mo><mn>2</mn><mo>,</mo><mn>9</mn><mo>)</mo><mo>=</mo><mfrac><mrow><mn>16</mn></mrow><mrow><mn>2</mn><mo>/</mo><mn>3</mn></mrow></mfrac><mo>=</mo><mn>24</mn></math>"
+      ],
+      "artwork": "lecture08-assets/slide-55-artwork.webp",
+      "thumb": "lecture08-assets/slide-55-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-56",
+      "title": "The F distribution has nonnegative support",
+      "number": 56,
+      "alt": "Three nonnegative F density curves use the same axes and distinguish df (2,6), (2,9), (5,30). Two curves start near density 1 and fall, while the third rises and then falls. Right tails extend beyond the plot.",
+      "explanation": "Three nonnegative F density curves use the same axes and distinguish df (2,6), (2,9), (5,30). Two curves start near density 1 and fall, while the third rises and then falls. Right tails extend beyond the plot.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-56-artwork.webp",
+      "preview": "lecture08-assets/slide-56-preview.webp",
+      "thumb": "lecture08-assets/slide-56-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-57",
+      "title": "Read the F table in two directions",
+      "number": 57,
+      "alt": "Use numerator df across columns and denominator df down rows.",
+      "explanation": "Use numerator df across columns and denominator df down rows.\n\nUpper-tail α = .05 · df_B = 2, df_W = 9 → F critical = 4.256\n\nDenominator df: 6; Numerator 1: 5.987; Numerator 2: 5.143; Numerator 3: 4.757; Numerator 4: 4.534\n\nDenominator df: 9; Numerator 1: 5.117; Numerator 2: 4.256; Numerator 3: 3.863; Numerator 4: 3.633\n\nDenominator df: 12; Numerator 1: 4.747; Numerator 2: 3.885; Numerator 3: 3.490; Numerator 4: 3.259\n\nDenominator df: 16; Numerator 1: 4.494; Numerator 2: 3.634; Numerator 3: 3.239; Numerator 4: 3.007\n\nDenominator df: 27; Numerator 1: 4.210; Numerator 2: 3.354; Numerator 3: 2.960; Numerator 4: 2.728",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-57-artwork.webp",
+      "thumb": "lecture08-assets/slide-57-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-58",
+      "title": "A large F lies in the upper rejection tail",
+      "number": 58,
+      "alt": "The F(2,9) density spans 0 to 26. The amber rejection tail starts at 4.256495 and extends right. The blue observed marker is 24. Its upper tail is p=.000246976.",
+      "explanation": "The horizontal axis reports nonnegative F values. The upper rejection tail starts at about 4.256495 for F(2,9), while the obtained statistic is 24. The probability above 24 is about .000246976. The omnibus conclusion is that at least one mean differs under the model.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-58-artwork.webp",
+      "preview": "lecture08-assets/slide-58-preview.webp",
+      "thumb": "lecture08-assets/slide-58-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-59",
+      "title": "Three groups give SS_B = 32 and SS_W = 6 with N = 12. Which F is correct?",
+      "number": 59,
+      "alt": "Three groups give SS_B = 32 and SS_W = 6 with N = 12. Which F is correct? Read the complete prompt in the explanation.",
+      "explanation": "Three groups give SS_B = 32 and SS_W = 6 with N = 12. Which F is correct?\n\nA. F(9,2) = 24\n\nB. F(2,9) = 32/6\n\nC. F(2,9) = 24",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-59-artwork.webp",
+      "thumb": "lecture08-assets/slide-59-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-60",
+      "title": "Answer C · Three groups give SS_B = 32 and SS_W = 6 with N = 12. Which F is correct?",
+      "number": 60,
+      "alt": "F(2,9) = 24.",
+      "explanation": "F(2,9) = 24.\n\nConvert each sum of squares to a mean square first. 32/2 = 16 and 6/9 = 2/3. So F = 16/(2/3) = 24.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-60-artwork.webp",
+      "thumb": "lecture08-assets/slide-60-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-61",
+      "title": "Match the follow-up method to the comparison family",
+      "number": 61,
+      "alt": "Different procedures control different error targets.",
+      "explanation": "Different procedures control different error targets.\n\nAgainst one control\n\nBenjamini–Hochberg targets the false discovery rate.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-61-artwork.webp",
+      "thumb": "lecture08-assets/slide-61-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-62",
+      "title": "Follow-up tests have different error targets",
+      "number": 62,
+      "alt": "Decide which comparisons answer the scientific question.",
+      "explanation": "Decide which comparisons form a family before choosing a method. Procedures differ in whether they protect a preplanned set, all pairs, or a wider family of contrasts. An omnibus rejection identifies variation among means and does not identify specific pairs by itself.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-62-artwork.webp",
+      "thumb": "lecture08-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "Which groups differ? Adjust for multiple tests",
+      "number": 63,
+      "alt": "This optional Tukey example compares three pairs with simultaneous 95% intervals: B minus A is 2 with [0.388, 3.612]; C minus A is 4 with [2.388, 5.612]; C minus B is 2 with [0.388, 3.612].",
+      "explanation": "This optional Tukey example compares three pairs with simultaneous 95% intervals: B minus A is 2 with [0.388, 3.612]; C minus A is 4 with [2.388, 5.612]; C minus B is 2 with [0.388, 3.612]. All intervals exclude zero in this example. The adjustment is needed because the omnibus F test does not name the differing pairs.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-63-artwork.webp",
+      "preview": "lecture08-assets/slide-63-preview.webp",
+      "thumb": "lecture08-assets/slide-63-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-64",
+      "title": "What does rejecting the omnibus equality-of-means null establish?",
+      "number": 64,
+      "alt": "What does rejecting the omnibus equality-of-means null establish? Read the complete prompt in the explanation.",
+      "explanation": "What does rejecting the omnibus equality-of-means null establish?\n\nA. Evidence that at least one population mean differs\n\nB. Evidence that every pair differs\n\nC. Evidence that the largest observed pair must differ",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-64-artwork.webp",
+      "thumb": "lecture08-assets/slide-64-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-65",
+      "title": "Answer A · What does rejecting the omnibus equality-of-means null establish?",
+      "number": 65,
+      "alt": "It supports at least one population difference.",
+      "explanation": "It supports at least one population difference.\n\nThe F test evaluates the global null. An adjusted comparison or interval is needed to support a claim about a particular pair.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-65-artwork.webp",
+      "thumb": "lecture08-assets/slide-65-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-66",
+      "title": "Report the result without overstating it",
+      "number": 66,
+      "alt": "Mean differences, uncertainty, assumptions and design all matter.",
+      "explanation": "Mean differences, uncertainty, assumptions and design all matter.\n\nA = 4 · B = 6 · C = 8\n\nF(2,9) = 24; p = .000247\n\nη² = 32/38 = .842\n\nAt least one population mean differs\n\nThe observed SS fraction describes the sample grouping.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-66-artwork.webp",
+      "thumb": "lecture08-assets/slide-66-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-67",
+      "title": "Check the assumptions appropriate to the design",
+      "number": 67,
+      "alt": "Independence is a design property; normality and variance are model properties.",
+      "explanation": "Independence is a design property; normality and variance are model properties.\n\nMatched quantitative scores\n\nNormal population differences*\n\nNormal within-group errors*\n\nCommon error variance\n\n* Especially important for exact small-sample inference.\n\nLecture 20, 25–26, 33–38 • Textbook-supported qualifications",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-67-artwork.webp",
+      "thumb": "lecture08-assets/slide-67-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-68",
+      "title": "Repeated-measures ANOVA changes the error term",
+      "number": 68,
+      "alt": "Four linked profiles across A, B and C are (2,4,5), (4,5,7), (7,8,10), (3,4,6). The figure distinguishes condition, person and residual variation.",
+      "explanation": "Four linked profiles across A, B and C are (2,4,5), (4,5,7), (7,8,10), (3,4,6). The figure distinguishes condition, person and residual variation.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-68-artwork.webp",
+      "preview": "lecture08-assets/slide-68-preview.webp",
+      "thumb": "lecture08-assets/slide-68-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-69",
+      "title": "Two-way ANOVA crosses two factors",
+      "number": 69,
+      "alt": "A 3 × 2 design has six cells; the number of factors determines “two-way.”",
+      "explanation": "A 3 × 2 design has six cells; the number of factors determines “two-way.”\n\n3 exposure levels × 2 buffet conditions = 6 cells",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-69-artwork.webp",
+      "thumb": "lecture08-assets/slide-69-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-70",
+      "title": "An interaction can be hidden by marginal means",
+      "number": 70,
+      "alt": "Absent means are 9,10,11 seconds. Present means are 6,10,14. Both buffet marginal means are 10 in this balanced illustration. Present-minus-absent differences are −3,0,+3 as exposure increases.",
+      "explanation": "Compare differences across the levels of the other factor. Nonparallel lines suggest an interaction in the displayed means. Averaging over a factor can hide that changing contrast, so attend to the design and the inferential evidence before claiming an interaction.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-70-artwork.webp",
+      "preview": "lecture08-assets/slide-70-preview.webp",
+      "thumb": "lecture08-assets/slide-70-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-71",
+      "title": "One framework, different error terms",
+      "number": 71,
+      "alt": "Choose the variance ratio to fit the factor structure and dependence.",
+      "explanation": "Choose the variance ratio to fit the factor structure and dependence.\n\nDifferent units in each level\n\nSame units across levels\n\nTwo crossed factors\n\nBetween- and within-person factors\n\nThe correct denominator depends on the research design.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-71-artwork.webp",
+      "thumb": "lecture08-assets/slide-71-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-72",
+      "title": "Assigned practice and next steps",
+      "number": 72,
+      "alt": "The original assignments define the required scope.",
+      "explanation": "The original assignments define the required scope.\n\nTukey intervals, η² and the worked factorial illustration are optional enrichment.\n\nThe worksheet reinforces paired design, mean-change testing, the F ratio and variability partitioning.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-72-artwork.webp",
+      "thumb": "lecture08-assets/slide-72-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-73",
+      "title": "References",
+      "number": 73,
+      "alt": "Primary lecture, assigned readings and supporting excerpts.",
+      "explanation": "Primary lecture, assigned readings and supporting excerpts.\n\nSigal, M. (2026, November 16). Repeated t and beyond! [Lecture slides]. Simon Fraser University.\n\nPrivitera, G. J. (2018). Essential statistics for the behavioral sciences (2nd ed.). SAGE. Assigned Chs. 10 and 11, with Ch. 12 enrichment.\n\nPrivitera, G. J. (2024). Statistics for the behavioral sciences. SAGE. Supplementary Chs. 11–14.",
+      "keywords": "",
+      "artwork": "lecture08-assets/slide-73-artwork.webp",
+      "thumb": "lecture08-assets/slide-73-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "releaseStatus": "public-v1.0",
+  "pdf": "pdf/lecture08-student.pdf"
+}

@@ -1,0 +1,954 @@
+{
+  "number": 3,
+  "title": "Central Tendency and Variability",
+  "version": "V2",
+  "studyGuide": "../study-guides/week03-central-tendency-variability.html",
+  "practice": "../study-guides/week03-central-tendency-variability.html#assignment-style-practice",
+  "slideCount": 82,
+  "sections": [
+    {
+      "title": "I · Finding the center",
+      "start": 1
+    },
+    {
+      "title": "II · Interpolating percentiles",
+      "start": 11
+    },
+    {
+      "title": "III · Means and extreme scores",
+      "start": 26
+    },
+    {
+      "title": "IV · Shape and spread",
+      "start": 41
+    },
+    {
+      "title": "V · From deviations to standard deviation",
+      "start": 50
+    },
+    {
+      "title": "VI · Apply and choose",
+      "start": 72
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "What does a typical score tell us?",
+      "number": 1,
+      "alt": "PSYC210 · Lecture 03 · Central Tendency and Variability",
+      "explanation": "PSYC210 · Lecture 03 · Central Tendency and Variability\n\nPrivate supplementary resource · Adapted from Dr. Matthew Sigal’s lecture",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-01-artwork.webp",
+      "thumb": "lecture03-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "From a graph to a summary",
+      "number": 2,
+      "alt": "Last week we used frequencies and graphs to see patterns.",
+      "explanation": "Last week we used frequencies and graphs to see patterns.\n\nCenter · What score could represent the group?\n\nShape · Where are the scores concentrated and which way does the tail extend?\n\nSpread · How far apart are observations?",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-02-artwork.webp",
+      "thumb": "lecture03-assets/slide-02-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-03",
+      "title": "What you will be able to do",
+      "number": 3,
+      "alt": "Use center, shape and spread to describe a distribution.",
+      "explanation": "Use center, shape and spread to describe a distribution.\n\nChoose and calculate a center that fits the data.\n\nDistinguish a raw median from an interpolated percentile.\n\nExplain what range, IQR, variance and SD measure.\n\nPredict what happens when scores shift or stretch.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-03-artwork.webp",
+      "thumb": "lecture03-assets/slide-03-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-04",
+      "title": "The mode is the most frequent value",
+      "number": 4,
+      "alt": "Stack one dot per observation.",
+      "explanation": "Stack one dot per observation.\n\nOne mode · 2\n\nTwo modes · 1 and 3\n\nAll tied · no unique mode",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-04-artwork.webp",
+      "thumb": "lecture03-assets/slide-04-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-05",
+      "title": "Modal categories can tie",
+      "number": 5,
+      "alt": "Grouped ages describe the busiest bands.",
+      "explanation": "The 20–29 and 30–39 age bands each contain 30 people. Both are modal classes. A grouped table identifies the most frequent bands and does not identify the most frequent exact age.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-05-artwork.webp",
+      "thumb": "lecture03-assets/slide-05-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-06",
+      "title": "See the tie in the age frequencies",
+      "number": 6,
+      "alt": "Four age bands in order have counts 10, 30, 30 and 10. The middle two bands tie.",
+      "explanation": "The two highest bars have the same count.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-06-artwork.webp",
+      "thumb": "lecture03-assets/slide-06-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-07",
+      "title": "Sort the scores before finding the middle",
+      "number": 7,
+      "alt": "Look for the middle position after sorting.",
+      "explanation": "Look for the middle position after sorting.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-07-artwork.webp",
+      "thumb": "lecture03-assets/slide-07-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-08",
+      "title": "Odd count · one observation in the middle",
+      "number": 8,
+      "alt": "Position (n + 1) ÷ 2 = (5 + 1) ÷ 2 = 3.",
+      "explanation": "Position (n + 1) ÷ 2 = (5 + 1) ÷ 2 = 3.\n\nRead the ordered positions\n\nThird value = 8. Two positions lie on each side.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-08-artwork.webp",
+      "thumb": "lecture03-assets/slide-08-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-09",
+      "title": "Even count · two central observations",
+      "number": 9,
+      "alt": "Position (6 + 1) ÷ 2 = 3.5, between the third and fourth.",
+      "explanation": "Position (6 + 1) ÷ 2 = 3.5, between the third and fourth.\n\nRead the ordered positions\n\nRaw median = (4 + 5) ÷ 2 = 4.5.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-09-artwork.webp",
+      "thumb": "lecture03-assets/slide-09-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-10",
+      "title": "Find the ordinary median of exact scores",
+      "number": 10,
+      "alt": "Fifth = 4 and sixth = 4, so the raw median is (4 + 4) ÷ 2 = 4.",
+      "explanation": "Order the ungrouped observations. With an even number, average the two central scores. This ordinary raw-data median uses the observed positions and makes no within-class assumption.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-10-artwork.webp",
+      "thumb": "lecture03-assets/slide-10-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-11",
+      "title": "Interpolate within the class for score 4",
+      "number": 11,
+      "alt": "The horizontal band runs from 3.5 to 4.5.",
+      "explanation": "The horizontal band runs from 3.5 to 4.5. Four of ten cases lie below it and the band contains five recorded scores of 4. The 50% target adds one of the five in-band cases, so uniform interpolation places it one fifth of the width above 3.5, at 3.7.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-11-artwork.webp",
+      "thumb": "lecture03-assets/slide-11-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-12",
+      "title": "Find the row containing the target",
+      "number": 12,
+      "alt": "Start accumulating from the bottom of the descending table.",
+      "explanation": "Read the cumulative column from low to high. The targeted 50% lies between 40% just below the score-4 band and 90% at its upper boundary. Take the frequency from the selected band and the cumulative count from below it.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-12-artwork.webp",
+      "thumb": "lecture03-assets/slide-12-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-13",
+      "title": "Read each symbol in the course formula",
+      "number": 13,
+      "alt": "Percentile estimate = LL + W × [(p × n − CF below) ÷ f].",
+      "explanation": "Percentile estimate = LL + W × [(p × n − CF below) ÷ f].\n\nSymbol: LL; Meaning: Lower real boundary of the selected class\n\nSymbol: W; Meaning: Upper real boundary minus lower real boundary\n\nSymbol: p; Meaning: Target proportion. For 50%, enter 0.50.\n\nSymbol: n; Meaning: Total number of observations\n\nSymbol: CF below; Meaning: Cumulative count below the selected class\n\nSymbol: f; Meaning: Count within the selected class",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-13-artwork.webp",
+      "thumb": "lecture03-assets/slide-13-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-14",
+      "title": "Move from the lower real boundary",
+      "number": 14,
+      "alt": "Pₚ = LL + W × [(p × n − CF below) ÷ f]",
+      "explanation": "The 50% target is the fifth observation out of ten. Four cases precede the class beginning at 3.5, so the target is one of the five cases in a band of width one. Assuming uniform accumulation within the band gives 3.5 + 1 × (5 − 4)/5 = 3.7. The ordinary median of the exact scores is 4.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>3.5</mn><mo>+</mo><mn>1</mn><mo>×</mo><mfrac><mrow><mn>5</mn><mo>−</mo><mn>4</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>=</mo><mn>3.7</mn></math>"
+      ],
+      "artwork": "lecture03-assets/slide-14-artwork.webp",
+      "thumb": "lecture03-assets/slide-14-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-15",
+      "title": "Check · two methods, two answers",
+      "number": 15,
+      "alt": "Check · two methods, two answers Read the complete prompt in the explanation.",
+      "explanation": "Check · two methods, two answers\n\nThe fifth and sixth exact scores both equal 4. Which statement is correct?\n\nA. The ordinary raw median is 3.7.\n\nB. Both methods must give an observed value.\n\nC. The raw median is 4 and the course estimate is 3.7.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-15-artwork.webp",
+      "thumb": "lecture03-assets/slide-15-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-16",
+      "title": "Answer · C · two methods, two answers",
+      "number": 16,
+      "alt": "The values answer different operational questions.",
+      "explanation": "The values answer different operational questions.\n\nRaw median: (4 + 4) ÷ 2 = 4.\n\nInterpolation: 3.5 + 1 × [(5 − 4) ÷ 5] = 3.7.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-16-artwork.webp",
+      "thumb": "lecture03-assets/slide-16-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-17",
+      "title": "The same method finds other percentiles",
+      "number": 17,
+      "alt": "Changing the target changes the row or the location within it.",
+      "explanation": "Changing the target changes the row or the location within it.\n\nScore: 5; f: 4; CF: 10; CF%: 100%\n\nScore: 4; f: 2; CF: 6; CF%: 60%\n\nScore: 3; f: 1; CF: 4; CF%: 40%\n\nScore: 2; f: 2; CF: 3; CF%: 30%\n\nScore: 1; f: 1; CF: 1; CF%: 10%",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-17-artwork.webp",
+      "thumb": "lecture03-assets/slide-17-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-18",
+      "title": "Compare the 50% and 25% targets",
+      "number": 18,
+      "alt": "Count from the lower boundary of each selected band.",
+      "explanation": "Count from the lower boundary of each selected band.\n\nMedian: 3.5 + 1 × [(5 − 4) ÷ 2] = 4.\n\n25th percentile: 1.5 + 1 × [(2.5 − 1) ÷ 2] = 2.25.\n\nThe percentile value is a score. The target 25% corresponds to p = 0.25.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-18-artwork.webp",
+      "thumb": "lecture03-assets/slide-18-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-19",
+      "title": "Use the precision of the recorded scale",
+      "number": 19,
+      "alt": "Shift each apparent limit by half the measurement step.",
+      "explanation": "For an apparent score interval, subtract half the recording step at the lower limit and add half at the upper limit. For whole-number scores that is half a unit. For scores recorded to hundredths, shift each limit by 0.005 instead.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-19-artwork.webp",
+      "thumb": "lecture03-assets/slide-19-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-20",
+      "title": "Grouped median · the target lands on an edge",
+      "number": 20,
+      "alt": "The target is the fourth of eight observations.",
+      "explanation": "The target is the fourth of eight observations. Moving upward, the 4–7 class is the first to reach a cumulative count of four. The target reaches the upper boundary of that class, 7.5, which is also the lower boundary of the next class.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-20-artwork.webp",
+      "thumb": "lecture03-assets/slide-20-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-21",
+      "title": "Use the whole class when the target is its upper edge",
+      "number": 21,
+      "alt": "3.5 + 4 × [(4 − 1) ÷ 3] = 7.5.",
+      "explanation": "3.5 + 4 × [(4 − 1) ÷ 3] = 7.5.\n\n4 through the class\n\nThe target uses all 3 cases in this class.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-21-artwork.webp",
+      "thumb": "lecture03-assets/slide-21-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-22",
+      "title": "Survey ages arrive in bands",
+      "number": 22,
+      "alt": "Follow the worked table’s nonoverlapping age bands.",
+      "explanation": "Use nonoverlapping bands when accumulating counts. The worked table uses 30–32 before 33–35, while the handout’s raw label says 30–34. Follow the worked table for the interpolation and avoid inferring exact ages.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-22-artwork.webp",
+      "thumb": "lecture03-assets/slide-22-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-23",
+      "title": "Estimate a median age within the band",
+      "number": 23,
+      "alt": "The 15th target falls after CF 14 and before CF 19.",
+      "explanation": "In the grouped age table, the target count of 15 falls in the 24–26 band. Use the real lower boundary 23.5 and width 3. Fourteen cases precede the band and five are in it, so the grouped estimate is 23.5 + 3 × (15 − 14)/5 = 24.1 years. Grouped frequencies cannot recover the exact observed median.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>23.5</mn><mo>+</mo><mn>3</mn><mo>×</mo><mfrac><mrow><mn>15</mn><mo>−</mo><mn>14</mn></mrow><mrow><mn>5</mn></mrow></mfrac><mo>=</mo><mn>24.1</mn></math>"
+      ],
+      "artwork": "lecture03-assets/slide-23-artwork.webp",
+      "thumb": "lecture03-assets/slide-23-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-24",
+      "title": "Check · what does CF below count?",
+      "number": 24,
+      "alt": "Check · what does CF below count? Read the complete prompt in the explanation.",
+      "explanation": "Check · what does CF below count?\n\nFor the first tied-score table, why use 4 instead of 9?\n\nA. Four cases lie below the selected band.\n\nB. Four is the frequency inside the band.\n\nC. Four is the cumulative count at the upper boundary.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-24-artwork.webp",
+      "thumb": "lecture03-assets/slide-24-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-25",
+      "title": "Answer · A · what does CF below count?",
+      "number": 25,
+      "alt": "Subtract the count you have already passed.",
+      "explanation": "Subtract the count you have already passed.\n\nThe five cases inside the band give f = 5.\n\nThe count through the band is 9.\n\nThe target of 5 requires moving one fifth of the way across.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-25-artwork.webp",
+      "thumb": "lecture03-assets/slide-25-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-26",
+      "title": "The mean balances the scores",
+      "number": 26,
+      "alt": "Imagine each score is a weight on a level beam.",
+      "explanation": "Imagine each score is a weight on a level beam.\n\nFive equal weights\n\n−4 balances +4 · −2 balances +2",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-26-artwork.webp",
+      "thumb": "lecture03-assets/slide-26-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-27",
+      "title": "Add the values, then share the total equally",
+      "number": 27,
+      "alt": "A mean changes if either the total or the count changes.",
+      "explanation": "A mean changes if either the total or the count changes.\n\nBalance example: (2 + 4 + 6 + 8 + 10) ÷ 5 = 6.\n\nLecture example: (3 + 7 + 4 + 6) ÷ 4 = 20 ÷ 4 = 5.\n\nSample: x̄ = Σxᵢ ÷ n = (1/n)Σxᵢ. Population: μ = Σxᵢ ÷ N.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-27-artwork.webp",
+      "thumb": "lecture03-assets/slide-27-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-28",
+      "title": "A combined mean counts people once each",
+      "number": 28,
+      "alt": "The larger group contributes more observations.",
+      "explanation": "The groups contain 20 and three observations and contribute totals 120 and 45. Add and divide by all 23 observations, giving 165/23 ≈ 7.17. Averaging the two group means would weight the small group too heavily here.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-28-artwork.webp",
+      "thumb": "lecture03-assets/slide-28-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-29",
+      "title": "Let each group contribute its full weight",
+      "number": 29,
+      "alt": "Combined mean = Σ(nⱼ × x̄ⱼ) ÷ Σnⱼ across the groups.",
+      "explanation": "A group mean represents all observations in that group. Multiply each group mean by its count to recover its total. Add the totals and divide by all observations so a small group does not receive the same weight as a large group.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-29-artwork.webp",
+      "thumb": "lecture03-assets/slide-29-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-30",
+      "title": "Rebuild a group total from its mean",
+      "number": 30,
+      "alt": "Multiply each mean by its group size before pooling.",
+      "explanation": "Multiply each mean by its group size before pooling.\n\nDrivers: 1 × 7 = 7. Bus: 6 × 20 = 120. Walk/bike: 3 × 45 = 135.\n\nCombined: (7 + 120 + 135) ÷ (7 + 20 + 45) = 262 ÷ 72 ≈ 3.64.\n\nAnother pair: (14 × 8 + 6 × 50) ÷ 58 = 412 ÷ 58 ≈ 7.10.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-30-artwork.webp",
+      "thumb": "lecture03-assets/slide-30-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-31",
+      "title": "Check · which group pulls more?",
+      "number": 31,
+      "alt": "Check · which group pulls more? Read the complete prompt in the explanation.",
+      "explanation": "Check · which group pulls more?\n\nGroup means are 14 (n = 8) and 6 (n = 50). Which combined mean is plausible?\n\nA. 10, halfway between\n\nB. About 7, closer to 6\n\nC. About 13, closer to 14",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-31-artwork.webp",
+      "thumb": "lecture03-assets/slide-31-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-32",
+      "title": "Answer · B · which group pulls more?",
+      "number": 32,
+      "alt": "The 50-person group contributes more of the pooled total.",
+      "explanation": "The 50-person group contributes more of the pooled total.\n\n8 × 14 + 50 × 6 = 412.\n\nThere are 58 observations.\n\n412 ÷ 58 ≈ 7.10.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-32-artwork.webp",
+      "thumb": "lecture03-assets/slide-32-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-33",
+      "title": "Predict how the mean will move",
+      "number": 33,
+      "alt": "Think about the total and the number of values.",
+      "explanation": "Think about the total and the number of values.\n\nChange one score by d → the mean changes by d/n.\n\nShift every score by c → the mean shifts by c.\n\nMultiply every score by k → the mean is multiplied by k.\n\nAppend a score below the mean → mean falls. Above → it rises. At the mean → it stays.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-33-artwork.webp",
+      "thumb": "lecture03-assets/slide-33-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-34",
+      "title": "Move one score to 6",
+      "number": 34,
+      "alt": "Original practice · all three number lines use the same scale.",
+      "explanation": "Original practice · all three number lines use the same scale.\n\n2, 4, 4, 6, 6\n\nMean 4.4 · Median 4 · Mode 4 and 6 · Range 4",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-34-artwork.webp",
+      "thumb": "lecture03-assets/slide-34-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-35",
+      "title": "Move one score to 12",
+      "number": 35,
+      "alt": "Original practice · all three number lines use the same scale.",
+      "explanation": "Original practice · all three number lines use the same scale.\n\n2, 4, 4, 6, 12\n\nMean 5.6 · Median 4 · Mode 4 · Range 10",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-35-artwork.webp",
+      "thumb": "lecture03-assets/slide-35-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-36",
+      "title": "Move one score to 20",
+      "number": 36,
+      "alt": "Original practice · all three number lines use the same scale.",
+      "explanation": "Original practice · all three number lines use the same scale.\n\n2, 4, 4, 6, 20\n\nMean 7.2 · Median 4 · Mode 4 · Range 18",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-36-artwork.webp",
+      "thumb": "lecture03-assets/slide-36-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-37",
+      "title": "One rat changes the story told by the mean",
+      "number": 37,
+      "alt": "Errors for 10 rats · most finish with very few errors.",
+      "explanation": "Errors for 10 rats · most finish with very few errors.\n\nErrors: 0, 1, 1, 1, 1, 2, 2, 2, 3, 100.\n\nMean: 113 ÷ 10 = 11.3 errors.\n\nRaw median: (1 + 2) ÷ 2 = 1.5 errors.\n\nCourse interpolation: 0.5 + 1 × [(5 − 1) ÷ 4] = 1.5.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-37-artwork.webp",
+      "thumb": "lecture03-assets/slide-37-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-38",
+      "title": "Most rats made at most three errors",
+      "number": 38,
+      "alt": "The same ten observations are shown on a full scale and in a close-up.",
+      "explanation": "The same ten observations are shown on a full scale and in a close-up.\n\nFull scale · errors\n\nClose-up · 0 to 3 errors\n\n9 of 10 rats",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-38-artwork.webp",
+      "thumb": "lecture03-assets/slide-38-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-39",
+      "title": "Check · choose a center for a skewed outcome",
+      "number": 39,
+      "alt": "Check · choose a center for a skewed outcome Read the complete prompt in the explanation.",
+      "explanation": "Check · choose a center for a skewed outcome\n\nNine rats made at most 3 errors and one made 100. What summarizes the middle rank?\n\nA. Mean of 11.3\n\nB. Mode of 1\n\nC. Median of 1.5",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-39-artwork.webp",
+      "thumb": "lecture03-assets/slide-39-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-40",
+      "title": "Answer · C · choose a center for a skewed outcome",
+      "number": 40,
+      "alt": "The median gives the center by ordered position.",
+      "explanation": "The median gives the center by ordered position.\n\nThe fifth and sixth observations are 1 and 2.\n\nTheir midpoint is 1.5.\n\nThe mean still helps describe total errors per rat, but the 100-error observation pulls it up.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-40-artwork.webp",
+      "thumb": "lecture03-assets/slide-40-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-41",
+      "title": "The long tail names the skew",
+      "number": 41,
+      "alt": "Frequency by score · examples of typical unimodal patterns.",
+      "explanation": "Name the skew by the long tail. A right tail contains the unusually high values that can pull the mean upward. The median is determined by position and usually moves less when one extreme score changes.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-41-artwork.webp",
+      "thumb": "lecture03-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "Distributions can have other shapes",
+      "number": 42,
+      "alt": "Look at the full pattern before naming the center.",
+      "explanation": "Look at the full pattern before naming the center.\n\nLow score → High score",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-42-artwork.webp",
+      "thumb": "lecture03-assets/slide-42-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-43",
+      "title": "Same mean, different variability",
+      "number": 43,
+      "alt": "Both groups balance at 10 points on the same scale.",
+      "explanation": "Both groups balance at 10 points on the same scale.\n\nA · sample SD ≈ 1.58\n\nB · sample SD ≈ 6.32",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-43-artwork.webp",
+      "thumb": "lecture03-assets/slide-43-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-44",
+      "title": "Quartiles locate the middle half",
+      "number": 44,
+      "alt": "Original data: 1 through 9. Use inclusive linear interpolation.",
+      "explanation": "The first and third quartiles locate the boundaries of the middle half under the chosen quartile convention. Subtract Q1 from Q3 for the interquartile range. Moving an extreme value can change the range without shifting these central boundaries.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-44-artwork.webp",
+      "thumb": "lecture03-assets/slide-44-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-45",
+      "title": "Move an extreme score",
+      "number": 45,
+      "alt": "The upper endpoint moves while the inner landmarks stay in place.",
+      "explanation": "The upper endpoint moves while the inner landmarks stay in place.\n\nOrdered scores: 1, 2, …, 8, 9; Min: 1; Q₁: 3; Q₃: 7; Max: 9; Range: 8; IQR: 4\n\nOrdered scores: 1, 2, …, 8, 19; Min: 1; Q₁: 3; Q₃: 7; Max: 19; Range: 18; IQR: 4",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-45-artwork.webp",
+      "thumb": "lecture03-assets/slide-45-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-46",
+      "title": "Check · range or IQR?",
+      "number": 46,
+      "alt": "Check · range or IQR? Read the complete prompt in the explanation.",
+      "explanation": "Check · range or IQR?\n\nReplace 9 by 19 in the original ordered list. What happens?\n\nA. Both increase by 10.\n\nB. Range increases by 10 and IQR stays at 4.\n\nC. IQR increases by 10 and range stays at 8.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-46-artwork.webp",
+      "thumb": "lecture03-assets/slide-46-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-47",
+      "title": "Answer · B · range or IQR?",
+      "number": 47,
+      "alt": "Only the maximum moved in this example.",
+      "explanation": "Only the maximum moved in this example.\n\nRange: 19 − 1 = 18, up from 8.\n\nIQR: 7 − 3 = 4, using the same quartile positions.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-47-artwork.webp",
+      "thumb": "lecture03-assets/slide-47-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-48",
+      "title": "Check · can two groups share a mean?",
+      "number": 48,
+      "alt": "Check · can two groups share a mean? Read the complete prompt in the explanation.",
+      "explanation": "Check · can two groups share a mean?\n\nBoth groups average 10. A has SD 1.58 and B has SD 6.32. What follows?\n\nA. B’s values are more spread around 10.\n\nB. B necessarily has more observations.\n\nC. A and B must have identical score patterns.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-48-artwork.webp",
+      "thumb": "lecture03-assets/slide-48-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-49",
+      "title": "Answer · A · can two groups share a mean?",
+      "number": 49,
+      "alt": "A mean locates the center. SD describes spread.",
+      "explanation": "A mean locates the center. SD describes spread.\n\nBoth samples contain five values.\n\nB’s dots lie farther out on the same scale.\n\nA shared center leaves room for different spreads and shapes.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-49-artwork.webp",
+      "thumb": "lecture03-assets/slide-49-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-50",
+      "title": "A deviation is a signed distance from the mean",
+      "number": 50,
+      "alt": "Original practice · scores are measured in points.",
+      "explanation": "Original practice · scores are measured in points.\n\nMean 10 · deviation 0",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-50-artwork.webp",
+      "thumb": "lecture03-assets/slide-50-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-51",
+      "title": "Signed deviations cancel",
+      "number": 51,
+      "alt": "Try adding the signed distances before measuring spread.",
+      "explanation": "The scores are 6, 8, 10, 12 and 14, centered at 10. Deviations −4 and +4 cancel, as do −2 and +2. A mean signed deviation of zero does not tell you how far the points lie from the mean.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-51-artwork.webp",
+      "thumb": "lecture03-assets/slide-51-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-52",
+      "title": "Turn distance into square area",
+      "number": 52,
+      "alt": "Side length is the magnitude of the deviation.",
+      "explanation": "Each square’s side is the magnitude of a deviation from the mean. Its area is the squared deviation. Squaring makes the contributions nonnegative, so positive and negative deviations no longer cancel.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-52-artwork.webp",
+      "thumb": "lecture03-assets/slide-52-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-53",
+      "title": "Square the deviations before adding",
+      "number": 53,
+      "alt": "A four-point deviation contributes 16 points².",
+      "explanation": "Both +4 and −4 contribute 16 squared units. Squaring gives a nonnegative contribution so deviations cannot cancel. The sum of squares is zero only when every observation equals the mean.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-53-artwork.webp",
+      "thumb": "lecture03-assets/slide-53-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-54",
+      "title": "Check · read a deviation and its square",
+      "number": 54,
+      "alt": "Check · read a deviation and its square Read the complete prompt in the explanation.",
+      "explanation": "Check · read a deviation and its square\n\nScore 6 and mean 10. What enters the sum of squares?\n\nA. −4 points²\n\nB. 16 points²\n\nC. 4 points²",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-54-artwork.webp",
+      "thumb": "lecture03-assets/slide-54-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-55",
+      "title": "Answer · B · read a deviation and its square",
+      "number": 55,
+      "alt": "Subtract the mean, then square the signed result.",
+      "explanation": "Subtract the mean, then square the signed result.\n\n6 − 10 = −4 points, meaning four points below the mean.\n\n(−4)² = 16 points².\n\nSquaring prevents negative and positive deviations from cancelling.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-55-artwork.webp",
+      "thumb": "lecture03-assets/slide-55-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-56",
+      "title": "From observations to a measure of spread",
+      "number": 56,
+      "alt": "If these five scores make up the entire population:",
+      "explanation": "If these five scores make up the entire population:\n\nScores → signed deviations → squared deviations → SS = 40 points².\n\nDivide by N = 5 → variance σ² = 40 ÷ 5 = 8 points².\n\nTake a square root → σ = √8 ≈ 2.83 points.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-56-artwork.webp",
+      "thumb": "lecture03-assets/slide-56-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-57",
+      "title": "Population variance and SD formulas",
+      "number": 57,
+      "alt": "For all N observations, use the population mean μ.",
+      "explanation": "For all N observations, use the population mean μ.\n\nσ² = Σᵢ₌₁ᴺ(xᵢ − μ)² ÷ N. σ = √σ².\n\nxᵢ is one observation. Subtract μ, square, and sum across all N scores.\n\nHere μ = 10, SS = 40 points², N = 5, and σ² = 8 points².\n\nσ = √8 ≈ 2.83 points. It uses squared deviations before the root.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-57-artwork.webp",
+      "thumb": "lecture03-assets/slide-57-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-58",
+      "title": "Build the calculation with the lecture data",
+      "number": 58,
+      "alt": "Scores 3, 4, 5, 6 and 12 have mean 30 ÷ 5 = 6.",
+      "explanation": "Scores 3, 4, 5, 6 and 12 have mean 30 ÷ 5 = 6.\n\nScore: 3; Deviation: −3; Squared deviation: 9\n\nScore: 4; Deviation: −2; Squared deviation: 4\n\nScore: 5; Deviation: −1; Squared deviation: 1\n\nScore: 6; Deviation: 0; Squared deviation: 0\n\nScore: 12; Deviation: +6; Squared deviation: 36\n\nScore: Total; Deviation: 0; Squared deviation: 50",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-58-artwork.webp",
+      "thumb": "lecture03-assets/slide-58-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-59",
+      "title": "Population example · four scores",
+      "number": 59,
+      "alt": "Scores 1, 0, 6 and 1 sum to 8. Population mean μ = 2.",
+      "explanation": "The four values 1, 0, 6 and 1 have mean 2. The deviations −1, −2, +4 and −1 sum to zero; their squares sum to 22. Because these four values are the full population in this example, divide by 4 to get variance 5.5, then take the square root for SD about 2.35.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mn>22</mn></mrow><mrow><mn>4</mn></mrow></mfrac><mo>=</mo><mn>5.5</mn></math>",
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>σ</mi><mo>=</mo><msqrt><mn>5.5</mn></msqrt><mo>≈</mo><mn>2.35</mn></math>"
+      ],
+      "artwork": "lecture03-assets/slide-59-artwork.webp",
+      "thumb": "lecture03-assets/slide-59-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-60",
+      "title": "Variance and SD use different units",
+      "number": 60,
+      "alt": "Population example · use all four observations.",
+      "explanation": "Population example · use all four observations.\n\nVariance: σ² = 22 ÷ 4 = 5.5 units².\n\nStandard deviation: σ = √5.5 ≈ 2.35 units.\n\nFor height, an SD of 6 inches corresponds to variance of 36 inches².",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-60-artwork.webp",
+      "thumb": "lecture03-assets/slide-60-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-61",
+      "title": "Are these everyone, or a sample?",
+      "number": 61,
+      "alt": "The role of the five observations determines the denominator.",
+      "explanation": "The role of the five observations determines the denominator.\n\nσ² = 40 ÷ 5 = 8 points²\n\nσ = √8 ≈ 2.83 points\n\nSample from a larger population\n\ns² = 40 ÷ (5 − 1) = 10 points²\n\ns = √10 ≈ 3.16 points",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-61-artwork.webp",
+      "thumb": "lecture03-assets/slide-61-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-62",
+      "title": "Four deviations can be chosen freely",
+      "number": 62,
+      "alt": "Once we estimate the sample mean, deviations must sum to zero.",
+      "explanation": "Once we estimate the sample mean, deviations must sum to zero.\n\nThe first four deviations sum to −4.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-62-artwork.webp",
+      "thumb": "lecture03-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "The fifth deviation restores balance",
+      "number": 63,
+      "alt": "Degrees of freedom = number of independent choices here: 5 − 1 = 4.",
+      "explanation": "Degrees of freedom = number of independent choices here: 5 − 1 = 4.\n\n−4 − 2 + 0 + 2 + 4 = 0",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-63-artwork.webp",
+      "thumb": "lecture03-assets/slide-63-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-64",
+      "title": "Repeat sampling from a two-score population",
+      "number": 64,
+      "alt": "Repeatedly draw two values from the equally weighted two-score population.",
+      "explanation": "Repeatedly draw two values from the equally weighted two-score population. Ordered pairs (0,0), (0,2), (2,0) and (2,2) are equally likely. The two mixed pairs and the two tied pairs have different within-sample spread even though they come from the same population.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-64-artwork.webp",
+      "thumb": "lecture03-assets/slide-64-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-65",
+      "title": "Calculate both sample-based estimates",
+      "number": 65,
+      "alt": "Using both repeated-pair orders, the two mixed samples each have sum of squares 2 and the two tied samples have sum of squares zero.",
+      "explanation": "Using both repeated-pair orders, the two mixed samples each have sum of squares 2 and the two tied samples have sum of squares zero. Dividing by n gives variances 1, 1, 0 and 0, averaging 0.5. Dividing by n − 1 gives 2, 2, 0 and 0, averaging 1, the population variance.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-65-artwork.webp",
+      "thumb": "lecture03-assets/slide-65-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-66",
+      "title": "Bessel’s correction works on average",
+      "number": 66,
+      "alt": "Compare both averages with the true population variance.",
+      "explanation": "Fitting the sample mean forces the deviations to sum to zero. Across repeated samples, dividing their squared sum by n − 1 corrects the downward bias of the variance estimate. This is a statement about the estimator’s average, not the exact accuracy of one sample.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-66-artwork.webp",
+      "thumb": "lecture03-assets/slide-66-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-67",
+      "title": "Check · what does unbiased mean?",
+      "number": 67,
+      "alt": "Check · what does unbiased mean? Read the complete prompt in the explanation.",
+      "explanation": "Check · what does unbiased mean?\n\nThe corrected estimate is 0 for (0,0) and 2 for (0,2). How can it be unbiased?\n\nA. Its average across repeated samples equals the population variance.\n\nB. Every sample should give 1.\n\nC. The corrected SD is always unbiased as well.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-67-artwork.webp",
+      "thumb": "lecture03-assets/slide-67-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-68",
+      "title": "Answer · A · what does unbiased mean?",
+      "number": 68,
+      "alt": "The correction targets the average of the variance estimator.",
+      "explanation": "The correction targets the average of the variance estimator.\n\n(0 + 2 + 2 + 0) ÷ 4 = 1, the true population variance.\n\nAn individual estimate can be above or below 1.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-68-artwork.webp",
+      "thumb": "lecture03-assets/slide-68-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-69",
+      "title": "Sample example · keep SS at 22",
+      "number": 69,
+      "alt": "Now treat 1, 0, 6 and 1 as a sample from a larger population.",
+      "explanation": "The scores and sum of squares are unchanged from the population example. Treating them as a sample changes the divisor to n − 1 = 3. Sample variance is 22/3 ≈ 7.33 and the sample SD is about 2.71. Use the unrounded variance inside the square root.",
+      "keywords": "",
+      "math": [
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mi>s</mi></mrow><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mn>22</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math>",
+        "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>s</mi><mo>=</mo><msqrt><mfrac><mrow><mn>22</mn></mrow><mrow><mn>3</mn></mrow></mfrac></msqrt></math>"
+      ],
+      "artwork": "lecture03-assets/slide-69-artwork.webp",
+      "thumb": "lecture03-assets/slide-69-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-70",
+      "title": "Check · which denominator applies?",
+      "number": 70,
+      "alt": "Check · which denominator applies? Read the complete prompt in the explanation.",
+      "explanation": "Check · which denominator applies?\n\nFive sampled scores have SS = 40. What are s² and s?\n\nA. 8 points² and 2.83 points\n\nB. 10 points and 3.16 points²\n\nC. 10 points² and 3.16 points",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-70-artwork.webp",
+      "thumb": "lecture03-assets/slide-70-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-71",
+      "title": "Answer · C · which denominator applies?",
+      "number": 71,
+      "alt": "Use four degrees of freedom and take the square root.",
+      "explanation": "Use four degrees of freedom and take the square root.\n\ns² = 40 ÷ (5 − 1) = 10 points².\n\ns = √10 ≈ 3.16 points.\n\nDividing by 5 describes the five scores as the entire population.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-71-artwork.webp",
+      "thumb": "lecture03-assets/slide-71-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-72",
+      "title": "Shifting and stretching do different things",
+      "number": 72,
+      "alt": "Sample variance and sample SD are reported for the worksheet data.",
+      "explanation": "Sample variance and sample SD are reported for the worksheet data.\n\nOperation: Original; Mean: 10; Variance: 44.75; SD: 6.69\n\nOperation: Subtract 3; Mean: 7; Variance: 44.75; SD: 6.69\n\nOperation: Multiply by 4; Mean: 40; Variance: 716; SD: 26.76\n\nOperation: General: x + c; Mean: x̄ + c; Variance: s²; SD: s\n\nOperation: General: kx; Mean: kx̄; Variance: k²s²; SD: |k|s",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-72-artwork.webp",
+      "thumb": "lecture03-assets/slide-72-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-73",
+      "title": "Explain the stretch without memorizing a rule",
+      "number": 73,
+      "alt": "A new scale can move the center and change the spread.",
+      "explanation": "Adding a constant moves every observation and its mean together, leaving deviations and SD unchanged. Multiplying by a constant scales each deviation and affects the variance by the factor squared. The SD scales by the absolute value of the factor.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-73-artwork.webp",
+      "thumb": "lecture03-assets/slide-73-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-74",
+      "title": "Check · shift every score by 5",
+      "number": 74,
+      "alt": "Check · shift every score by 5 Read the complete prompt in the explanation.",
+      "explanation": "Check · shift every score by 5\n\nAll five scores increase by 5 points. What happens to variance and SD?\n\nA. Both stay the same.\n\nB. Both increase by 5.\n\nC. Variance rises, but SD stays the same.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-74-artwork.webp",
+      "thumb": "lecture03-assets/slide-74-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-75",
+      "title": "Answer · A · shift every score by 5",
+      "number": 75,
+      "alt": "Subtracting the new mean cancels the shift.",
+      "explanation": "Subtracting the new mean cancels the shift.\n\nThe mean rises by 5 as well.\n\nFor the first score, 11 − 15 = 6 − 10 = −4.\n\nEach squared deviation and the denominator stay the same.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-75-artwork.webp",
+      "thumb": "lecture03-assets/slide-75-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-76",
+      "title": "Choose summaries for Lucy’s variables",
+      "number": 76,
+      "alt": "Start with the research question and what the scale supports.",
+      "explanation": "Start with the research question and what the scale supports.\n\nVariable: Browser; Useful starting summary: Mode and category counts\n\nVariable: Grade; Useful starting summary: Median category, mode and ordered counts\n\nVariable: Age and height; Useful starting summary: Mean and SD if informative, or median and IQR\n\nVariable: IQ and CARS total; Useful starting summary: Mean and SD when score distances are treated as meaningful",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-76-artwork.webp",
+      "thumb": "lecture03-assets/slide-76-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-77",
+      "title": "A practical decision guide",
+      "number": 77,
+      "alt": "Look at the scale and the distribution before choosing.",
+      "explanation": "Look at the scale and the distribution before choosing.\n\nMode + counts\n\nAnxiety item responses\n\nMedian category + counts\n\nReaction time in seconds\n\nCompare mean + SD with median + IQR",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-77-artwork.webp",
+      "thumb": "lecture03-assets/slide-77-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-78",
+      "title": "Choose a spread measure for the question",
+      "number": 78,
+      "alt": "Use a graph to check whether extremes dominate the summary.",
+      "explanation": "Use a graph to check whether extremes dominate the summary.\n\nRange · report the full span, such as the fastest to slowest response.\n\nIQR · describe the middle half when extreme times stretch the range.\n\nSD · summarize dispersion around the mean in original units.\n\nVariance · quantify squared dispersion for calculations and models.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-78-artwork.webp",
+      "thumb": "lecture03-assets/slide-78-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-79",
+      "title": "Practice with a fresh table and a new scale",
+      "number": 79,
+      "alt": "Original practice · use comparable measurement units.",
+      "explanation": "Original practice · use comparable measurement units.\n\nReaction times: 2, 3, 3, 4, 8 seconds. Which center and spread show the typical responses?\n\nPredict what happens to the mean and SD when every time is recorded in milliseconds.\n\nTo make standard scores, subtract the mean and divide by the SD.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-79-artwork.webp",
+      "thumb": "lecture03-assets/slide-79-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-80",
+      "title": "Describe a distribution in three moves",
+      "number": 80,
+      "alt": "Center, shape and spread answer different questions.",
+      "explanation": "Center, shape and spread answer different questions.\n\nLocate the center using a measure that fits the data.\n\nDraw or inspect the distribution. Describe the longest tail if one stands out.\n\nReport a spread measure in interpretable units and explain what it captures.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-80-artwork.webp",
+      "thumb": "lecture03-assets/slide-80-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-81",
+      "title": "Reading and practice",
+      "number": 81,
+      "alt": "Next lecture · the normal curve and standard scores.",
+      "explanation": "Next lecture · the normal curve and standard scores.\n\nChapter 3: pp. 97–100, questions 11, 17, 21, 22, 32.\n\nChapter 4: pp. 128–130, questions 11, 12, 21, 29.\n\nSkip the computational-formula section (for example, §4.6).\n\nUse the Lecture 03 worksheet and the supplemental median example.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-81-artwork.webp",
+      "thumb": "lecture03-assets/slide-81-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-82",
+      "title": "References",
+      "number": 82,
+      "alt": "Sigal, M. (2026, September 28). Measures of central tendency and variability [Lecture slides]. Simon Fraser University.",
+      "explanation": "Course source and supplied textbook editions.\n\nSigal, M. (2026, September 28). Measures of central tendency and variability [Lecture slides]. Simon Fraser University.\n\nPrivitera, G. J. (2018). Essential statistics for the behavioral sciences (2nd ed.). SAGE.\n\nPrivitera, G. J. (2024). Statistics for the behavioral sciences (4th ed.). SAGE.",
+      "keywords": "",
+      "artwork": "lecture03-assets/slide-82-artwork.webp",
+      "thumb": "lecture03-assets/slide-82-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "releaseStatus": "public-v1.0",
+  "pdf": "pdf/lecture03-student.pdf"
+}
