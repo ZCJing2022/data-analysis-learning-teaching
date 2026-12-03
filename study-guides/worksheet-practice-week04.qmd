@@ -1,0 +1,102 @@
+---
+title: "Week 04 Worksheet Practice"
+subtitle: "Standard Scores"
+toc-depth: 3
+format:
+  html:
+    html-math-method: mathml
+---
+
+[Study Guide](week04-standard-scores.qmd) · [All worksheet practice](index.qmd#practice-worksheet-questions)
+
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 04 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Integrated Problem 1 {#worksheet-week04-q01}
+
+Consider a dataset with the values:
+
+X = {22, 22, 27, 30, 25, 28, 24, 29, 21, 25, 32, 38, 32, 33, 35, 48, 44}.
+
+a. How would you describe the shape of this distribution? Where are the scores with the highest frequency?
+
+b. What is the mean and standard deviation of this distribution?
+
+c. What would be the mean and standard deviation for this distribution if you were to standardize the scores?
+
+::: {.callout-tip collapse="true" title="Answer"}
+Right-skewed, with modes 22, 25 and 32. Mean 30.29 and sample SD 7.64. Standardized mean 0 and sample SD 1.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The scores extend farther above the median of 29 than below it. The modes each occur twice. Divide 515 by 17 for the mean and use $\sqrt{933.5294/16}$ for the SD. The transformation $z=(x-\bar x)/s$ centers the scores and expresses deviations in SD units.
+:::
+
+### Question 2 {#worksheet-week04-q02}
+
+You have a formula for Z that looks like: $2.42=\frac{\bar{x}-100}{15/\sqrt{25}}$ – how would you solve for $\bar{x}$?
+
+::: {.callout-tip collapse="true" title="Answer"}
+$\bar x=107.26$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The standard error is 3, so $\bar x-100=2.42(3)=7.26$.
+:::
+
+### Question 3 {#worksheet-week04-q03}
+
+Why does the standard normal table only have positive values?
+
+::: {.callout-tip collapse="true" title="Answer"}
+The standard normal curve is symmetric about zero.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+For example, the area below $-1$ equals the area above $+1$. Some tables list both signs, and the needed lookup depends on which area the table reports.
+:::
+
+### Question 4 {#worksheet-week04-q04}
+
+Is it possible to have a negative proportion?
+
+::: {.callout-tip collapse="true" title="Answer"}
+No. A proportion ranges from 0 to 1 inclusive.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The numerator counts the cases in a subset and the positive denominator counts the eligible cases. A negative $z$ score is a location, while the corresponding area is a nonnegative proportion.
+:::
+
+### Question 5 {#worksheet-week04-q05}
+
+Is there a difference between standardized scores and Z-scores?
+
+::: {.callout-tip collapse="true" title="Answer"}
+A $z$ score is one kind of standardized score. Other standardized scales may use a different mean and SD.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A $z$ score gives signed distance from the mean in SD units. A scale with mean 100 and SD 15 can report the same relative standing as $100+15z$.
+:::
+
+### Integrated Problem 6 {#worksheet-week04-q06}
+
+Suppose we want to study the errors found in the performance of a simple task. We ask
+
+a large number of judges to report the number of people seen entering a major department store in one morning. Some judges will miss some people, and some will count others twice, so we don't expect everyone to agree. Suppose we find that the mean number of shoppers reported is 975 with a standard deviation of 15. Assume that the distribution of counts is normal.
+
+a. What percentage of the counts will lie between 960 and 990?
+
+b. What percentage of the counts will lie below 975?
+
+c. What percentage of the counts will lie below 990?
+
+::: {.callout-tip collapse="true" title="Answer"}
+68.27%, 50.00%, and 84.13%, respectively.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The endpoints convert to $z=-1,0,1$. Subtract the two endpoint cumulative areas for the middle interval. Symmetry gives the area below zero and $\Phi(1)\approx .8413$ gives the last result.
+:::

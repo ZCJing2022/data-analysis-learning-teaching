@@ -31,6 +31,19 @@ The Study Guides are organized by major course subject. Each guide will be devel
 - [Week 10 Practice Exam A](week10-practice-exam-a.qmd)
 - [Week 10 Practice Exam B](week10-practice-exam-b.qmd)
 
+## Practice Worksheet Questions {#practice-worksheet-questions}
+
+- [Week 01 — Course Introduction and Basic Concepts](worksheet-practice-week01.qmd)
+- [Week 02 — Data Types and Visualization](worksheet-practice-week02.qmd)
+- [Week 03 — Measures of Central Tendency and Variability](worksheet-practice-week03.qmd)
+- [Week 04 — Standard Scores](worksheet-practice-week04.qmd)
+- [Week 05 — Probability and the Central Limit Theorem](worksheet-practice-week05.qmd)
+- [Week 06 — Hypothesis Testing](worksheet-practice-week06.qmd)
+- [Week 07 — t-tests: One-Sample and Independent Measures](worksheet-practice-week07.qmd)
+- [Week 08 — t-tests: Dependent Measures and ANOVA](worksheet-practice-week08.qmd)
+- [Week 09 — Introduction to Correlation](worksheet-practice-week09.qmd)
+- [Week 10 — Introduction to Regression](worksheet-practice-week10.qmd)
+
 ## Practice Final Exams
 
 - [Practice Final Exam 1 — Weeks 1–10](practice-final-01.qmd)

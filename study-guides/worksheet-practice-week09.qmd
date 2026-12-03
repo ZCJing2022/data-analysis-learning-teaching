@@ -1,0 +1,110 @@
+---
+title: "Week 09 Worksheet Practice"
+subtitle: "Introduction to Correlation"
+toc-depth: 3
+format:
+  html:
+    html-math-method: mathml
+---
+
+[Study Guide](week09-correlation.qmd) · [All worksheet practice](index.qmd#practice-worksheet-questions)
+
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 09 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Question 1 {#worksheet-week09-q01}
+
+True or False: The data points would be clustered more closely (resembling more of a straight line) for a correlation of −0.8 than for a correlation of +.05.
+
+- True
+- False
+
+::: {.callout-tip collapse="true" title="Answer"}
+**True.** $r=-.80$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Compare absolute magnitudes, $.80$ versus $.05$. The minus sign describes the downward direction.
+:::
+
+### Question 2 {#worksheet-week09-q02}
+
+If the data points are tightly clustered around a line that slopes down from the top left corner of a scatterplot to the lower right, than a good estimate of the correlation would be +.90. True or false?
+
+- True
+- False
+
+::: {.callout-tip collapse="true" title="Answer"}
+**False.** $r\approx-.90$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A declining pattern gives a negative correlation and tight clustering around a line implies a large magnitude.
+:::
+
+### Integrated Problem 3 {#worksheet-week09-q03}
+
+Sketch a scatterplot and compute the correlation coefficient for the following data. Do you reject the null hypothesis?
+
+| X | Y |
+|---|---|
+| 1 | 0 |
+| 3 | 1 |
+| 7 | 6 |
+| 5 | 2 |
+| 4 | 1 |
+
+::: {.callout-tip collapse="true" title="Answer"}
+$r=.9058$, $t(3)=3.70$, $p=.0342$. Reject $H_0$.
+
+![Scatterplot of the five worksheet pairs. The points rise overall from (1, 0) to (7, 6).](figures/worksheet-practice/week09-scatter.svg)
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The centered cross-product sum is 19 and the squared-deviation sums are 20 and 22. Then $r=19/\sqrt{20(22)}$. The test statistic is $r\sqrt{(5-2)/(1-r^2)}$, with 3 degrees of freedom. The plot supports a positive linear pattern. With five observations, check assumptions carefully.
+:::
+
+### Integrated Problem 4 {#worksheet-week09-q04}
+
+A researcher obtains a correlation of r = −.41 for a sample of n = 25 individuals. Does this sample provide sufficient evidence to conclude that there is a significant, nonzero correlation in the population? Assume a non-directional test with α = .05.
+
+::: {.callout-tip collapse="true" title="Answer"}
+Reject $H_0$, $t(23)=-2.16$, $p=.0418$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Use $t=-.41\sqrt{23/(1-.41^2)}$. The negative sign gives direction and both tails contribute to the $p$ value.
+:::
+
+### Question 5 {#worksheet-week09-q05}
+
+As sample size gets smaller, what happens to the magnitude of the correlation necessary for significance? Explain why this occurs.
+
+::: {.callout-tip collapse="true" title="Answer"}
+A smaller sample requires a larger absolute correlation.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+At fixed $|r|$, the statistic $|r|\sqrt{(n-2)/(1-r^2)}$ gets smaller when $n$ falls. The critical $t$ also increases as degrees of freedom fall.
+:::
+
+### Integrated Problem 6 {#worksheet-week09-q06}
+
+Calculate a Spearman correlation for the following data:
+
+| X | Y |
+|---|---|
+| 5 | 12 |
+| 7 | 18 |
+| 2 | 9 |
+| 15 | 14 |
+| 10 | 13 |
+
+::: {.callout-tip collapse="true" title="Answer"}
+$r_s=.70$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The $X$ ranks are $(2,3,1,5,4)$ and $Y$ ranks are $(2,5,1,4,3)$. Squared differences sum to 6, so with no ties $r_s=1-6(6)/[5(5^2-1)]=.70$.
+:::

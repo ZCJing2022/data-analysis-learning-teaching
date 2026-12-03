@@ -1,0 +1,122 @@
+---
+title: "Week 08 Worksheet Practice"
+subtitle: "t-tests: Dependent Measures and ANOVA"
+toc-depth: 3
+format:
+  html:
+    html-math-method: mathml
+---
+
+[Study Guide](week08-t-tests-dependent-anova.qmd) · [All worksheet practice](index.qmd#practice-worksheet-questions)
+
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 08 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Question 1 {#worksheet-week08-q01}
+
+What characteristics differentiate a repeated-measures study from an independent- samples study?
+
+::: {.callout-tip collapse="true" title="Answer"}
+Repeated measures compare observations from the same participants under multiple conditions. Independent samples compare separate groups without paired observations.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+With repeated measures, each person contributes a within-person difference. Treating the separate scores as independent would discard the pairing.
+:::
+
+### Question 2 {#worksheet-week08-q02}
+
+Stated in words and stated in symbols, what is the null hypothesis for a repeated- measures hypothesis test?
+
+::: {.callout-tip collapse="true" title="Answer"}
+$H_0:\mu_D=0$. The population mean within-pair difference is zero.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The null allows individual participants to change in either direction. It concerns the average signed change.
+:::
+
+### Integrated Problem 3 {#worksheet-week08-q03}
+
+A researcher would like to examine the effect of hypnosis on the number of times someone can yell “I AM THE FLUFFIEST BUNNY” before bursting out laughing. A sample of four individuals is selected and the number of times they can manage out to belt out the statement without cracking is recorded. The participants are then hypnotized and the instructions are repeated. The data are as follows:
+
+| Participant | Before Treatment | After Treatment |
+|---|---|---|
+| Eevee | 19 | 12 |
+| Finntosh | 35 | 36 |
+| Ozymandias | 20 | 13 |
+| Leeloo Dallas | 31 | 24 |
+
+a) Find the difference scores for each participant in this sample.
+
+b) Conduct a two-tailed repeated measures t-test for this data with α = .05. Do you reject the null hypothesis?
+
+::: {.callout-tip collapse="true" title="Answer"}
+Differences $-7,1,-7,-7$. The test gives $t(3)=-2.50$, $p=.0877$. Fail to reject.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+$\bar D=-5$, and $s_D=\sqrt{48/3}=4$, so $SE_D=4/\sqrt4=2$. Compare $-5/2$ with the two-tailed reference at 3 degrees of freedom.
+:::
+
+### Integrated Problem 4 {#worksheet-week08-q04}
+
+Dr. Tano would like to study the effect of having the high ground. A sample of 5 foundlings were asked to stand on level ground and throw a stick at a target 10-meters away. They were then asked to try again, but standing on an elevated pedestal. After each trial, Dr. Tano recorded the distance between the stick and the target and wants to know does having the high ground give the foundlings an advantage?
+
+| Foundling | Level Ground | Elevated Pedestal |
+|---|---|---|
+| Ori | 6 | 1 |
+| Floyd | 10 | 2 |
+| Chip | 3 | 0 |
+| Watson | 5 | 5 |
+| Jacobus | 7 | 2 |
+
+Conduct the appropriate analysis and remark on you would conclude if you used α = .01? Would your conclusion change if you set α = .05?
+
+::: {.callout-tip collapse="true" title="Answer"}
+The one-tailed paired test gives $t(4)=3.184$, $p=.0167$. Fail to reject at .01 and reject at .05. The two-tailed test yields $p=.0334$ and the same decisions.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+For level minus elevated, $D=(5,8,3,0,5)$. The mean improvement is 4.2, $s_D=2.9496$, and $SE_D=1.3191$. Divide the mean by the SE. The fixed order leaves room for a practice effect.
+:::
+
+### Question 5 {#worksheet-week08-q05}
+
+ANOVA is a statistical procedure that compares two or more treatment conditions for differences in variance. True or false?
+
+- True
+- False
+
+::: {.callout-tip collapse="true" title="Answer"}
+**False.** The null concerns equality of group means.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+ANOVA estimates variability from between- and within-group sources to reason about mean differences. A significant omnibus test establishes evidence that at least one group mean differs.
+:::
+
+### Question 6 {#worksheet-week08-q06}
+
+What happens to the value of the F-ratio if differences between treatments are increased? What happens to the F-ratio if variability inside the treatments is increased?
+
+::: {.callout-tip collapse="true" title="Answer"}
+Greater between-treatment differences raise $F$. Greater within-treatment variability lowers $F$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Between-group variation is in the numerator and within-group variation is in the denominator, after dividing each sum of squares by its degrees of freedom.
+:::
+
+### Question 7 {#worksheet-week08-q07}
+
+In ANOVA, the total variability is partitioned into two parts. What are these two components called and how are they used in the F-ratio?
+
+::: {.callout-tip collapse="true" title="Answer"}
+$SS_T=SS_{between}+SS_{within}$, and $F=(SS_{between}/df_{between})/(SS_{within}/df_{within})$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The between term measures how far group means are from the grand mean, weighted by group sizes. The within term measures how far observations are from their own group mean.
+:::

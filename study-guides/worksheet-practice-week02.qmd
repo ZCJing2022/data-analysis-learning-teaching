@@ -1,0 +1,106 @@
+---
+title: "Week 02 Worksheet Practice"
+subtitle: "Data Types and Visualization"
+toc-depth: 3
+format:
+  html:
+    html-math-method: mathml
+---
+
+[Study Guide](week02-data-types-visualization.qmd) · [All worksheet practice](index.qmd#practice-worksheet-questions)
+
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 02 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Question 1 {#worksheet-week02-q01}
+
+What are the four scales of measurement? What do they do?
+
+::: {.callout-tip collapse="true" title="Answer"}
+Nominal classifies, ordinal orders, interval adds meaningful equal differences, and ratio adds a meaningful zero.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Program of study is nominal, a satisfaction rank is ordinal, Celsius temperature is interval, and elapsed time is ratio. Ratios of elapsed times can be interpreted because zero denotes no elapsed time.
+:::
+
+### Integrated Problem 2 {#worksheet-week02-q02}
+
+Have you ever wondered how you would do on the SATs if you didn’t bother to read the passage you were asked about? Katz, Lautenschlager, Blackburn, and Harris (1990) asked students to answer SAT-type questions without seeing the passage on which the questions were based. Data closely resembling what they obtained follow, where the dependent variable was the individual’s score on the test:
+
+54 52 51 50 36 55 44 46 57 44 43 52 38 46
+
+55 34 44 39 43 36 55 57 36 46 49 46 49 47
+
+a) Make a frequency distribution table for this data (with CF and CRF columns)
+
+b) Convert this into a grouped frequency distribution table.
+
+c) Make a histogram for this data. What is the general shape of the distribution?
+
+The experimenters then obtained the same kind of data from a smaller group who had read the passage before answering the questions. Their data was:
+
+66 75 72 71 55 56 72 93 73 72 72 73 91 66 71 56 59
+
+a) What can you tell from just looking at these numbers? Did they do better?
+
+b) Convert this into an ungrouped frequency distribution table and ungrouped histogram and compare it against your previous one.
+
+::: {.callout-tip collapse="true" title="Answer"}
+The group that read the passage scored higher on average (70.18 versus 46.57), and its scores were generally higher.
+
+**Without reading the passage, ungrouped.** Only observed scores are listed.
+
+| Score | Frequency | CF | CRF |
+|---:|---:|---:|---:|
+| 34 | 1 | 1 | 0.0357 |
+| 36 | 3 | 4 | 0.1429 |
+| 38 | 1 | 5 | 0.1786 |
+| 39 | 1 | 6 | 0.2143 |
+| 43 | 2 | 8 | 0.2857 |
+| 44 | 3 | 11 | 0.3929 |
+| 46 | 4 | 15 | 0.5357 |
+| 47 | 1 | 16 | 0.5714 |
+| 49 | 2 | 18 | 0.6429 |
+| 50 | 1 | 19 | 0.6786 |
+| 51 | 1 | 20 | 0.7143 |
+| 52 | 2 | 22 | 0.7857 |
+| 54 | 1 | 23 | 0.8214 |
+| 55 | 3 | 26 | 0.9286 |
+| 57 | 2 | 28 | 1.0000 |
+
+**Without reading the passage, grouped.**
+
+| Score interval | Frequency |
+|---:|---:|
+| 30–34 | 1 |
+| 35–39 | 5 |
+| 40–44 | 5 |
+| 45–49 | 7 |
+| 50–54 | 5 |
+| 55–59 | 5 |
+
+![Histogram without reading, on a common score axis. The tallest bar occurs at 46.](figures/worksheet-practice/week02-without.svg)
+
+**After reading the passage, ungrouped.**
+
+| Score | Frequency |
+|---:|---:|
+| 55 | 1 |
+| 56 | 2 |
+| 59 | 1 |
+| 66 | 2 |
+| 71 | 2 |
+| 72 | 4 |
+| 73 | 2 |
+| 75 | 1 |
+| 91 | 1 |
+| 93 | 1 |
+
+![Histogram after reading, on the same score axis. The tallest bar occurs at 72.](figures/worksheet-practice/week02-with.svg)
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Count occurrences of each score, adding frequencies from the lowest score upward to obtain CF. Divide CF by 28 for CRF in the first group. Grouping into five-score intervals gives the largest count in 45–49. The first histogram is irregular with a main concentration around the mid-40s and a longer lower-score side. The second group sits farther right, with overlap at the lower end of its range. On equal score axes, compare location directly and remember that the two sample sizes are 28 and 17.
+:::
