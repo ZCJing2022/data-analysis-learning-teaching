@@ -3,7 +3,7 @@ title: "Lecture Presentations"
 toc: false
 ---
 
-PSYC210 Web Lecture Presentations · Public Release v1.0
+PSYC210 Web Lecture Presentations · Public Release v1.1
 
 | Lecture | Presentation | Slides |
 |:--|:--|--:|
@@ -16,5 +16,5 @@ PSYC210 Web Lecture Presentations · Public Release v1.0
 | 07 | [Independent-Samples t Tests](lecture07.qmd) | 71 |
 | 08 | [Repeated t and Beyond](lecture08.qmd) | 73 |
 | 09 | [Correlation](lecture09.qmd) | 79 |
-| 10 | Regression · Pending | |
+| 10 | [Correlation and Ordinary Least Squares Regression](lecture10.qmd) | 72 |
 | 11 | Categorical Data · Pending | |

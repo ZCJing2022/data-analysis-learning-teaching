@@ -1,0 +1,979 @@
+{
+  "number": 10,
+  "title": "Correlation and Ordinary Least Squares Regression",
+  "version": "Final locked Lecture 10",
+  "releaseStatus": "public-v1.1",
+  "slideCount": 72,
+  "sourceChecksums": {
+    "presentation": "3709dd9f898ba8ce87efd1da617ae381e2bc0bd177dbc18ba728a0958df3db6a",
+    "pdf": "fc1f6e55ca7fee6bec6592dacf6e8668bbb96823fac2ae19932f5790832e7c15"
+  },
+  "studyGuide": "../study-guides/week10-regression.html",
+  "practice": "../study-guides/week10-practice-bank.html",
+  "sections": [
+    {
+      "title": "Association and evidence",
+      "start": 1
+    },
+    {
+      "title": "A line for prediction",
+      "start": 13
+    },
+    {
+      "title": "Fit the five observations",
+      "start": 25
+    },
+    {
+      "title": "Partition and test",
+      "start": 37
+    },
+    {
+      "title": "Uncertainty and diagnostics",
+      "start": 48
+    },
+    {
+      "title": "Prediction and next steps",
+      "start": 63
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-01",
+      "title": "Correlation and ordinary least squares",
+      "number": 1,
+      "alt": "Opening slide introduces correlation and ordinary least squares.",
+      "explanation": "A fitted line translates an association into a prediction about a chosen response. Several people can share a predictor value and still have different outcomes, so the fit estimates a typical response. The lecture separates choosing a line, measuring its errors and asking what the sample supports about the population.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-01-artwork.webp",
+      "thumb": "lecture10-assets/slide-01-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-02",
+      "title": "Association does not determine cause",
+      "number": 2,
+      "alt": "Four causal arrangements; no causal claim from r.",
+      "explanation": "The four arrow diagrams show X influencing Y, Y influencing X, reciprocal effects, and a common cause Z affecting both. A scatterplot and its correlation cannot distinguish these explanations. Random assignment can strengthen a causal argument when the treatment, outcome and comparison are well defined.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-02-artwork.webp",
+      "preview": "lecture10-assets/slide-02-preview.webp",
+      "thumb": "lecture10-assets/slide-02-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-03",
+      "title": "Two time trends can travel together",
+      "number": 3,
+      "alt": "Two indexed series on shared time axis; no reconstructed cheese/death data.",
+      "explanation": "The left plot uses two constructed index series on the same time axis. Both rise, so their movements can correlate even if neither causes the other. The original lecture reports r = .947 for the cheese and bedsheet example. Its original observations are unavailable here, so the constructed curves do not reproduce them.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-03-artwork.webp",
+      "preview": "lecture10-assets/slide-03-preview.webp",
+      "thumb": "lecture10-assets/slide-03-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-04",
+      "title": "Restricting the range can change r",
+      "number": 4,
+      "alt": "Common axes, actual subset, computed r; not universal decrease.",
+      "explanation": "The right panel keeps only a middle subset of points from the left, without stretching either axis. The full constructed sample gives r = .979 and the restricted subset gives .661. Restriction can make noise large relative to the remaining predictor spread. The effect depends on the selected cases and can differ from this example.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-04-artwork.webp",
+      "preview": "lecture10-assets/slide-04-preview.webp",
+      "thumb": "lecture10-assets/slide-04-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-05",
+      "title": "One new observation can change r",
+      "number": 5,
+      "alt": "Common axes, exact computed correlations, highlight added point.",
+      "explanation": "The same ten constructed points are retained on both sides. Adding the amber point at (16, 0), far to the right and below the prior trend, moves r from .892 to .089. A point in a different position can strengthen, weaken or reverse a correlation.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-05-artwork.webp",
+      "preview": "lecture10-assets/slide-05-preview.webp",
+      "thumb": "lecture10-assets/slide-05-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-06",
+      "title": "Inspect form before summarizing r",
+      "number": 6,
+      "alt": "Inverted-U points, horizontal OLS, exact zero slope.",
+      "explanation": "The constructed data follow Y = 16 − X² for integer X between −4 and 4. As X rises the trend first goes up and then down. Symmetry cancels the centered products, giving Pearson r = 0 even though the relationship is perfectly structured. The source's .10, .30 and .50 guidelines describe approximate linear effect sizes and depend on context.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-06-artwork.webp",
+      "preview": "lecture10-assets/slide-06-preview.webp",
+      "thumb": "lecture10-assets/slide-06-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-07",
+      "title": "Rank the pairs, not the observations separately",
+      "number": 7,
+      "alt": "Two plots show the same five cases before and after ranking both variables.",
+      "explanation": "The raw pairs are (3,12), (4,6), (5,5), (10,4) and (13,3). Replace each score with its rank within its own variable while keeping each pair linked to its case. The unequal raw gaps give Pearson r ≈ −.756. Every rank moves in the opposite direction, giving Spearman rₛ = −1.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-07-artwork.webp",
+      "preview": "lecture10-assets/slide-07-preview.webp",
+      "thumb": "lecture10-assets/slide-07-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-08",
+      "title": "Spearman calculation on the original ranks",
+      "number": 8,
+      "alt": "Full rank calculation with SP = −10, SSX = SSY = 10 and rs = −1.",
+      "explanation": "Each rank column has mean 3. The cross-products of centered ranks are −4, −1, 0, −1 and −4, summing to −10. Each column has squared deviation sum 10, so the rank correlation is −10 divided by √(10 × 10), or −1. Two of 120 untied permutations are as extreme in a two-sided exact test, giving p = .0167.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>r</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><mi>−</mi><mn>10</mn></mrow><msqrt><mrow><mn>10</mn><mo>⋅</mo><mn>10</mn></mrow></msqrt></mfrac><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">r_s=\\frac{-10}{\\sqrt{10\\cdot10}}=-1</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-08-artwork.webp",
+      "thumb": "lecture10-assets/slide-08-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-09",
+      "title": "Ranks and binary codes change the question",
+      "number": 9,
+      "alt": "Rank ties, point-biserial and phi; signed interpretation and pooled t / uncorrected chi-square.",
+      "explanation": "Average the positions occupied by tied values. Two tied scores in positions 1 and 2 each get rank 1.5, and three tied scores in positions 4–6 each get rank 5. The course rank table takes n. Point-biserial uses Pearson with one binary variable and a quantitative variable and relates to the pooled t test. Phi uses two binary variables. The square root of uncorrected χ²/N gives its magnitude, while category coding determines the sign.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msubsup><mi>r</mi><mrow><mi>p</mi><mi>b</mi></mrow><mn>2</mn></msubsup><mo>=</mo><mfrac><msup><mi>t</mi><mn>2</mn></msup><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mi>d</mi><mi>f</mi></mrow></mfrac><mo>,</mo><mspace width=\"1.0em\"></mspace><mo stretchy=\"false\" form=\"prefix\">|</mo><mi>ϕ</mi><mo stretchy=\"false\" form=\"prefix\">|</mo><mo>=</mo><msqrt><mfrac><msup><mi>χ</mi><mn>2</mn></msup><mi>N</mi></mfrac></msqrt></mrow><annotation encoding=\"application/x-tex\">r_{pb}^2=\\frac{t^2}{t^2+df},\\quad |\\phi|=\\sqrt{\\frac{\\chi^2}{N}}</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-09-artwork.webp",
+      "preview": "lecture10-assets/slide-09-preview.webp",
+      "thumb": "lecture10-assets/slide-09-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-10",
+      "title": "Correlation matrices organize pairwise associations",
+      "number": 10,
+      "alt": "Symmetric three-variable correlation matrix, unit diagonal for nonconstant variables; no fabricated empirical coefficients.",
+      "explanation": "The grid repeats each pairwise association across its diagonal because r(X,Y) = r(Y,X). A variable that varies has a self-correlation of 1. A matrix summarizes patterns useful for test evaluation and prediction. Two instruments can have a high correlation while systematically disagreeing about levels.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-10-artwork.webp",
+      "preview": "lecture10-assets/slide-10-preview.webp",
+      "thumb": "lecture10-assets/slide-10-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-11",
+      "title": "A high correlation",
+      "number": 11,
+      "alt": "Concept-check slide. Full question and three choices are available in the accompanying text.",
+      "explanation": "A high correlation In a cohort, commute length and stress are positively correlated. Commutes were observed and were not assigned. What is warranted?\n\nA. A longer commute necessarily causes stress.\n\nB. The fitted relation can describe association; other causes remain possible.\n\nC. A third variable cannot explain a high correlation.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-11-artwork.webp",
+      "thumb": "lecture10-assets/slide-11-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-12",
+      "title": "Answer — A high correlation",
+      "number": 12,
+      "alt": "Answer slide with an explanation in the accompanying text.",
+      "explanation": "B. The fitted relation describes an association in the cohort. Housing costs or work schedules could affect both commute length and stress. Since commutes were observed rather than assigned, the study design alone cannot resolve those alternative explanations.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-12-artwork.webp",
+      "thumb": "lecture10-assets/slide-12-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-13",
+      "title": "Correlation describes; regression predicts",
+      "number": 13,
+      "alt": "Two panels share five observed points. The right panel adds the fitted line.",
+      "explanation": "Both panels show the lecture’s five verified regression pairs. The left side summarizes linear association as r = .80. The right side predicts Y from X by drawing the line that minimizes squared vertical Y errors. The source’s earlier r = .891 belongs to a different cloud whose exact pairs were unavailable.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-13-artwork.webp",
+      "preview": "lecture10-assets/slide-13-preview.webp",
+      "thumb": "lecture10-assets/slide-13-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-14",
+      "title": "Reversing prediction changes the regression",
+      "number": 14,
+      "alt": "Actual five-pair data with reversed variable roles; r unchanged.",
+      "explanation": "Swapping the two axes keeps Pearson r at .80. Predicting Y from X gives ŷ = −2 + 1.6x, whereas predicting X from Y gives x̂ = 2.6 + .4y. The lines are not algebraic inverses because the outcome and the direction in which errors are measured change.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mi>−</mi><mn>2</mn><mo>+</mo><mn>1.6</mn><mi>x</mi><mo>,</mo><mspace width=\"1.0em\"></mspace><mover><mi>x</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mn>2.6</mn><mo>+</mo><mn>0.4</mn><mi>y</mi></mrow><annotation encoding=\"application/x-tex\">\\hat y=-2+1.6x,\\quad\\hat x=2.6+0.4y</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-14-artwork.webp",
+      "preview": "lecture10-assets/slide-14-preview.webp",
+      "thumb": "lecture10-assets/slide-14-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-15",
+      "title": "Regression connects to earlier group comparisons",
+      "number": 15,
+      "alt": "Group data, 0/1 indicator means, slope 2; pooled t equivalence, not Welch.",
+      "explanation": "The blue line joins the constructed group averages of 4 at X = 0 and 6 at X = 1. Thus ŷ = 4 + 2X returns each group mean and gives a slope equal to the mean difference. Under the pooled classical assumptions, testing that slope links regression to the independent-groups t test.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mn>4</mn><mo>+</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\hat y=4+2x</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-15-artwork.webp",
+      "preview": "lecture10-assets/slide-15-preview.webp",
+      "thumb": "lecture10-assets/slide-15-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-16",
+      "title": "Shift upward: systematic overprediction",
+      "number": 16,
+      "alt": "Actual candidate line, signed vertical gaps, correct SSE; same axes.",
+      "explanation": "The candidate ŷ = 1.6x shifts the fitted line up by two units. Its vertical residuals are each two units smaller than those of the OLS line, giving squared error 34.4. The shift is systematic even though it does not place the line above every observation.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mn>1.6</mn><mi>x</mi><mo>,</mo><mspace width=\"1.0em\"></mspace><mi>S</mi><mi>S</mi><mi>E</mi><mo>=</mo><mn>34.4</mn></mrow><annotation encoding=\"application/x-tex\">\\hat y=1.6x,\\quad SSE=34.4</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-16-artwork.webp",
+      "preview": "lecture10-assets/slide-16-preview.webp",
+      "thumb": "lecture10-assets/slide-16-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-17",
+      "title": "Shift downward: predictions too low on average",
+      "number": 17,
+      "alt": "Actual candidate line, signed vertical gaps, correct SSE; same axes.",
+      "explanation": "The down-shifted candidate ŷ = −4 + 1.6x is two units below the OLS line at every X and yields squared error 34.4. The average prediction is too low, but the observation at X = 6 is still below this candidate. Mean bias and an individual residual describe different things.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mi>−</mi><mn>4</mn><mo>+</mo><mn>1.6</mn><mi>x</mi><mo>,</mo><mspace width=\"1.0em\"></mspace><mi>S</mi><mi>S</mi><mi>E</mi><mo>=</mo><mn>34.4</mn></mrow><annotation encoding=\"application/x-tex\">\\hat y=-4+1.6x,\\quad SSE=34.4</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-17-artwork.webp",
+      "preview": "lecture10-assets/slide-17-preview.webp",
+      "thumb": "lecture10-assets/slide-17-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-18",
+      "title": "Mean-only model: ignore X",
+      "number": 18,
+      "alt": "Actual candidate line, signed vertical gaps, correct SSE; same axes.",
+      "explanation": "The horizontal fit ŷ = 6 uses the response mean and ignores X. Its five squared errors sum to 40. This best constant prediction provides the baseline against which a line with a slope earns its improvement.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mn>6</mn><mo>,</mo><mspace width=\"1.0em\"></mspace><mi>S</mi><mi>S</mi><mi>E</mi><mo>=</mo><mn>40</mn></mrow><annotation encoding=\"application/x-tex\">\\hat y=6,\\quad SSE=40</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-18-artwork.webp",
+      "preview": "lecture10-assets/slide-18-preview.webp",
+      "thumb": "lecture10-assets/slide-18-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-19",
+      "title": "OLS: minimize the sum of squared gaps",
+      "number": 19,
+      "alt": "Actual candidate line, signed vertical gaps, correct SSE; same axes.",
+      "explanation": "The fitted line ŷ = −2 + 1.6x has SSE 14.4, lower than the shifted and horizontal candidates. The amber gaps are vertical because the model predicts Y at a given X. The criterion squares each gap before adding, so opposite signs cannot cancel.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mi>−</mi><mn>2</mn><mo>+</mo><mn>1.6</mn><mi>x</mi><mo>,</mo><mspace width=\"1.0em\"></mspace><mi>S</mi><mi>S</mi><mi>E</mi><mo>=</mo><mn>14.4</mn></mrow><annotation encoding=\"application/x-tex\">\\hat y=-2+1.6x,\\quad SSE=14.4</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-19-artwork.webp",
+      "preview": "lecture10-assets/slide-19-preview.webp",
+      "thumb": "lecture10-assets/slide-19-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-20",
+      "title": "Slope is rise per unit run",
+      "number": 20,
+      "alt": "Negative slope and rise/run markers; y=7−3x; positive slope shown in the worked lecture example.",
+      "explanation": "The model ŷ = 7 − 3x gives fitted Y = 1 at X = 2 and −2 at X = 3. The marked one-unit run gives a fitted change of −3. The intercept 7 is the prediction at X = 0. An intercept can be a useful algebraic anchor even where zero is outside the observed range.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mn>7</mn><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">\\hat y=7-3x</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-20-artwork.webp",
+      "preview": "lecture10-assets/slide-20-preview.webp",
+      "thumb": "lecture10-assets/slide-20-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-21",
+      "title": "Zero slope returns the response mean",
+      "number": 21,
+      "alt": "Exact horizontal OLS, mean line and scatter; not proof of independence.",
+      "explanation": "This constructed cloud has changing Y but a fitted slope of zero. The straight-line model returns the response mean of about 4.571 for every X. This establishes no improvement over the mean with this line. It does not rule out a nonlinear relationship.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-21-artwork.webp",
+      "preview": "lecture10-assets/slide-21-preview.webp",
+      "thumb": "lecture10-assets/slide-21-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-22",
+      "title": "Population error is not a fitted residual",
+      "number": 22,
+      "alt": "Population model vs fitted model and residual; zero conditional mean assumption.",
+      "explanation": "The left panel has an unknown population intercept β₀, slope β₁ and error ε. The assumed conditional error mean is zero. The right panel uses sample estimates a and b, so ŷᵢ = a + bxᵢ can be calculated. The observable residual yᵢ − ŷᵢ is relative to this estimated line, not the unknown population line.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>Y</mi><mi>i</mi></msub><mo>=</mo><msub><mi>β</mi><mn>0</mn></msub><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><msub><mi>X</mi><mi>i</mi></msub><mo>+</mo><msub><mi>ϵ</mi><mi>i</mi></msub><mo>,</mo><mspace width=\"1.0em\"></mspace><msub><mi>e</mi><mi>i</mi></msub><mo>=</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mi>i</mi></msub></mrow><annotation encoding=\"application/x-tex\">Y_i=\\beta_0+\\beta_1 X_i+\\epsilon_i,\\quad e_i=y_i-\\hat y_i</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-22-artwork.webp",
+      "preview": "lecture10-assets/slide-22-preview.webp",
+      "thumb": "lecture10-assets/slide-22-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-23",
+      "title": "Read the line",
+      "number": 23,
+      "alt": "Concept-check slide. Full question and three choices are available in the accompanying text.",
+      "explanation": "Read the line A machine calibration has fitted response ŷ = 18 − 2x. How does the fitted response change when X rises from 4 to 5?\n\nA. It falls by 2 response units.\n\nB. It rises by 2 response units.\n\nC. It becomes 18 response units.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-23-artwork.webp",
+      "thumb": "lecture10-assets/slide-23-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-24",
+      "title": "Answer — Read the line",
+      "number": 24,
+      "alt": "Answer slide with an explanation in the accompanying text.",
+      "explanation": "A. The prediction falls by 2 response units. Substituting X = 4 gives 10 and X = 5 gives 8. Their difference is −2. The intercept 18 is the model value at zero, not the one-unit change.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-24-artwork.webp",
+      "thumb": "lecture10-assets/slide-24-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-25",
+      "title": "Five observations, one fitted line",
+      "number": 25,
+      "alt": "All named pairs; means and exact original observations.",
+      "explanation": "The lecture pairs in case order are Lulu (7,11), Mya (4,3), Hogarth (6,5), Tiki (3,4) and Mouchie (5,7). Their predictor sum is 25 and response sum is 30, giving the mean pair (5,6), marked by intersecting guides. It is a summary location, not an additional observation.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-25-artwork.webp",
+      "preview": "lecture10-assets/slide-25-preview.webp",
+      "thumb": "lecture10-assets/slide-25-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-26",
+      "title": "Center each variable before multiplying",
+      "number": 26,
+      "alt": "Table of five paired observations and their centered cross-products.",
+      "explanation": "Center both columns at their own means. Lulu contributes (7−5)(11−6) = 10 to the cross-product sum and (7−5)² = 4 to the predictor sum of squares. Hogarth contributes a negative product because the deviations have opposite signs. Across all five rows, SP = 16 and SSₓ = 10.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi><mi>P</mi><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mo stretchy=\"false\" form=\"prefix\">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"false\" form=\"postfix\">)</mo><mo stretchy=\"false\" form=\"prefix\">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"false\" form=\"postfix\">)</mo><mo>=</mo><mn>16</mn><mo>,</mo><mspace width=\"1.0em\"></mspace><mi>S</mi><msub><mi>S</mi><mi>X</mi></msub><mo>=</mo><mn>10</mn></mrow><annotation encoding=\"application/x-tex\">SP=\\sum_i(x_i-\\bar x)(y_i-\\bar y)=16,\\quad SS_X=10</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-26-artwork.webp",
+      "thumb": "lecture10-assets/slide-26-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-27",
+      "title": "Two routes to the same slope",
+      "number": 27,
+      "alt": "SP/SSX and r sy/sx both 1.6; unit distinction.",
+      "explanation": "The cross-product route divides SP by SSₓ, giving 16/10 = 1.6. The correlation route multiplies r = .80 by sᵧ/sₓ = √10/√2.5 and gives the same slope. In covariance divided by variance, the common sample divisor cancels. The slope has response units per predictor unit, unlike r.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>b</mi><mo>=</mo><mfrac><mrow><mi>S</mi><mi>P</mi></mrow><mrow><mi>S</mi><msub><mi>S</mi><mi>X</mi></msub></mrow></mfrac><mo>=</mo><mi>r</mi><mfrac><msub><mi>s</mi><mi>Y</mi></msub><msub><mi>s</mi><mi>X</mi></msub></mfrac><mo>=</mo><mn>1.6</mn></mrow><annotation encoding=\"application/x-tex\">b=\\frac{SP}{SS_X}=r\\frac{s_Y}{s_X}=1.6</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-27-artwork.webp",
+      "preview": "lecture10-assets/slide-27-preview.webp",
+      "thumb": "lecture10-assets/slide-27-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-28",
+      "title": "Standardizing changes the units, not the relationship",
+      "number": 28,
+      "alt": "Actual lecture raw and z-score plots; b=1.6 versus .8; same R².",
+      "explanation": "The original axes give a slope of 1.6. After centering and dividing both axes by their own sample standard deviations, the fitted slope becomes .80, equal to r. The fit describes .80 response standard deviations per predictor standard deviation on the standardized axes.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-28-artwork.webp",
+      "preview": "lecture10-assets/slide-28-preview.webp",
+      "thumb": "lecture10-assets/slide-28-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-29",
+      "title": "The intercept anchors the line at the centroid",
+      "number": 29,
+      "alt": "Centroid (5,6), intercept −2, fitted endpoints; distinguish observed and fitted coordinates.",
+      "explanation": "The line passes through the centroid, so 6 = a + 1.6(5) and a = −2. The two highlighted points mark the centroid and the intercept at X = 0. Here zero is outside the data range, so the intercept need not be a meaningful real-world prediction.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>a</mi><mo>=</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><mo>−</mo><mi>b</mi><mover><mi>x</mi><mo accent=\"true\">‾</mo></mover><mo>=</mo><mn>6</mn><mo>−</mo><mn>1.6</mn><mo stretchy=\"false\" form=\"prefix\">(</mo><mn>5</mn><mo stretchy=\"false\" form=\"postfix\">)</mo><mo>=</mo><mi>−</mi><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">a=\\bar y-b\\bar x=6-1.6(5)=-2</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-29-artwork.webp",
+      "preview": "lecture10-assets/slide-29-preview.webp",
+      "thumb": "lecture10-assets/slide-29-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-30",
+      "title": "Draw the line using fitted coordinates",
+      "number": 30,
+      "alt": "Actual fitted endpoints (3,2.8),(7,9.2), not observed points.",
+      "explanation": "Evaluate ŷ = −2 + 1.6x at X = 3 and X = 7. Draw the line through the fitted coordinates (3,2.8) and (7,9.2). The observed responses at those same settings are 4 and 11, so using the data points as the ends of the line would give a different fit.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-30-artwork.webp",
+      "preview": "lecture10-assets/slide-30-preview.webp",
+      "thumb": "lecture10-assets/slide-30-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-31",
+      "title": "Residuals are signed vertical gaps",
+      "number": 31,
+      "alt": "Five residuals; positive/negative directions and zero sum.",
+      "explanation": "For the same five cases, read the vertical signed gaps as observed minus fitted. In case order the residuals are +1.8, −1.4, −2.6, +1.2 and +1.0. Positive means the model underpredicts. Negative means it overpredicts. The residual sum is zero for this fitted model with intercept.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>e</mi><mi>i</mi></msub><mo>=</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mi>i</mi></msub></mrow><annotation encoding=\"application/x-tex\">e_i=y_i-\\hat y_i</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-31-artwork.webp",
+      "preview": "lecture10-assets/slide-31-preview.webp",
+      "thumb": "lecture10-assets/slide-31-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-32",
+      "title": "Read one residual on editable axes",
+      "number": 32,
+      "alt": "At predictor 6, a vertical segment joins fitted response 7.6 to observed response 5.",
+      "explanation": "At X = 6 the point marking observed 5 sits below the fitted value 7.6. The amber vertical segment links those positions at the same predictor value. Its signed residual is 5 − 7.6 = −2.6 response units. A positive length on the page can represent a negative residual because subtraction defines the direction.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>e</mi><mo>=</mo><mn>5</mn><mo>−</mo><mn>7.6</mn><mo>=</mo><mi>−</mi><mn>2.6</mn></mrow><annotation encoding=\"application/x-tex\">e=5-7.6=-2.6</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-32-artwork.webp",
+      "thumb": "lecture10-assets/slide-32-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-33",
+      "title": "Square the residuals before adding",
+      "number": 33,
+      "alt": "Residual and square table; exact SSE=14.4.",
+      "explanation": "Squares of the five residuals are 3.24, 1.96, 6.76, 1.44 and 1.00. Their sum is 14.40 squared response units. Hogarth contributes the largest term even though that residual is negative. Squared loss measures size rather than direction.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>E</mi><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msubsup><mi>e</mi><mi>i</mi><mn>2</mn></msubsup><mo>=</mo><mn>14.4</mn></mrow><annotation encoding=\"application/x-tex\">SSE=\\sum_i e_i^2=14.4</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-33-artwork.webp",
+      "thumb": "lecture10-assets/slide-33-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-34",
+      "title": "Least squares has a unique minimum",
+      "number": 34,
+      "alt": "Candidate lines pivot at the centroid. A separate squared-error curve shows the minimizing slope.",
+      "explanation": "The candidate lines have slopes .6, 1.6 and 2.6 and pivot through the same sample centroid (5,6). For slope b, the best intercept is 6 − 5b. The squared error is 14.4 + 10(b − 1.6)² along these centroid-constrained fits. It is 24.4 at .6 and 2.6, with a unique minimum of 14.4 at 1.6.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi><mi>S</mi><mi>E</mi><mo stretchy=\"false\" form=\"prefix\">(</mo><mi>b</mi><mo stretchy=\"false\" form=\"postfix\">)</mo><mo>=</mo><mn>14.4</mn><mo>+</mo><mn>10</mn><mo stretchy=\"false\" form=\"prefix\">(</mo><mi>b</mi><mo>−</mo><mn>1.6</mn><msup><mo stretchy=\"false\" form=\"postfix\">)</mo><mn>2</mn></msup><mo>,</mo><mspace width=\"1.0em\"></mspace><mi>a</mi><mo>=</mo><mn>6</mn><mo>−</mo><mn>5</mn><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">SSE(b)=14.4+10(b-1.6)^2,\\quad a=6-5b</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-34-artwork.webp",
+      "preview": "lecture10-assets/slide-34-preview.webp",
+      "thumb": "lecture10-assets/slide-34-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-35",
+      "title": "Sign and units",
+      "number": 35,
+      "alt": "Concept-check slide. Full question and three choices are available in the accompanying text.",
+      "explanation": "Sign and units A fitted response is 9 points at a person’s X. The observed response is 12 points. What is this observation’s residual?\n\nA. −3 points\n\nB. +3 squared points\n\nC. +3 points",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-35-artwork.webp",
+      "thumb": "lecture10-assets/slide-35-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-36",
+      "title": "Answer — Sign and units",
+      "number": 36,
+      "alt": "Answer slide with an explanation in the accompanying text.",
+      "explanation": "C. The residual is 12 − 9 = +3 points. The sign means the prediction was below the observed value. Squaring produces 9 squared points for the loss, a different quantity from the residual.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-36-artwork.webp",
+      "thumb": "lecture10-assets/slide-36-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-37",
+      "title": "The mean-only model is the baseline",
+      "number": 37,
+      "alt": "Five total deviations, mean reference and total SS=40.",
+      "explanation": "The mean-only prediction is 6 for every case. The observed-minus-mean deviations are 5, −3, −1, −2 and 1. Squaring and adding gives 40. That total is the loss before taking predictor values into account.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi><msub><mi>S</mi><mi>T</mi></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mo stretchy=\"false\" form=\"prefix\">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><msup><mo stretchy=\"false\" form=\"postfix\">)</mo><mn>2</mn></msup><mo>=</mo><mn>40</mn></mrow><annotation encoding=\"application/x-tex\">SS_T=\\sum_i(y_i-\\bar y)^2=40</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-37-artwork.webp",
+      "preview": "lecture10-assets/slide-37-preview.webp",
+      "thumb": "lecture10-assets/slide-37-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-38",
+      "title": "The model moves the prediction",
+      "number": 38,
+      "alt": "Five fitted deviations, regression SS=25.6.",
+      "explanation": "The blue gaps compare each fitted value with the mean of 6. The fitted-minus-mean deviations are 3.2, −1.6, 1.6, −3.2 and 0. Their squared sum is 25.6, so this amount of variation is attributed to the fitted differences across X.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi><msub><mi>S</mi><mi>R</mi></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mo stretchy=\"false\" form=\"prefix\">(</mo><msub><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><msup><mo stretchy=\"false\" form=\"postfix\">)</mo><mn>2</mn></msup><mo>=</mo><mn>25.6</mn></mrow><annotation encoding=\"application/x-tex\">SS_R=\\sum_i(\\hat y_i-\\bar y)^2=25.6</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-38-artwork.webp",
+      "preview": "lecture10-assets/slide-38-preview.webp",
+      "thumb": "lecture10-assets/slide-38-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-39",
+      "title": "What remains is residual variation",
+      "number": 39,
+      "alt": "Five residual gaps, residual SS=14.4.",
+      "explanation": "The amber gaps compare each observation with the fit at that same X. Their square sum is 14.4. Unlike the gaps to the horizontal mean, these residuals represent variation still present after using the predictor.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi><msub><mi>S</mi><mi>E</mi></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mo stretchy=\"false\" form=\"prefix\">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mi>i</mi></msub><msup><mo stretchy=\"false\" form=\"postfix\">)</mo><mn>2</mn></msup><mo>=</mo><mn>14.4</mn></mrow><annotation encoding=\"application/x-tex\">SS_E=\\sum_i(y_i-\\hat y_i)^2=14.4</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-39-artwork.webp",
+      "preview": "lecture10-assets/slide-39-preview.webp",
+      "thumb": "lecture10-assets/slide-39-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-40",
+      "title": "One deviation, two signed pieces",
+      "number": 40,
+      "alt": "Aligned scale and three signed distances; individual squared terms do not add.",
+      "explanation": "Lulu’s response is 11, fitted response is 9.2 and the mean is 6. The signed total deviation 5 is the sum of 3.2 fitted and 1.8 residual. Their separate squares give 13.48 rather than 25. The cross-product term 2(3.2)(1.8) supplies the missing 11.52.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo stretchy=\"false\" form=\"prefix\">(</mo><mn>3.2</mn><mo>+</mo><mn>1.8</mn><msup><mo stretchy=\"false\" form=\"postfix\">)</mo><mn>2</mn></msup><mo>=</mo><mn>10.24</mn><mo>+</mo><mn>3.24</mn><mo>+</mo><mn>2</mn><mo stretchy=\"false\" form=\"prefix\">(</mo><mn>3.2</mn><mo stretchy=\"false\" form=\"postfix\">)</mo><mo stretchy=\"false\" form=\"prefix\">(</mo><mn>1.8</mn><mo stretchy=\"false\" form=\"postfix\">)</mo><mo>=</mo><mn>25</mn></mrow><annotation encoding=\"application/x-tex\">(3.2+1.8)^2=10.24+3.24+2(3.2)(1.8)=25</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-40-artwork.webp",
+      "preview": "lecture10-assets/slide-40-preview.webp",
+      "thumb": "lecture10-assets/slide-40-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-41",
+      "title": "Across all observations, the cross-term cancels",
+      "number": 41,
+      "alt": "Full deviation table and cross-product cancellation.",
+      "explanation": "The table’s cross-product terms are +11.52, +4.48, −8.32, −7.68 and 0. They sum to zero because OLS with an intercept makes residuals orthogonal to the constant and predictor, and thus to the centered fitted values. The partition into squared terms holds across cases, not generally within a case.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><munder><mo>∑</mo><mi>i</mi></munder><mo stretchy=\"false\" form=\"prefix\">(</mo><msub><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mi>i</mi></msub><mo>−</mo><mover><mi>y</mi><mo accent=\"true\">‾</mo></mover><mo stretchy=\"false\" form=\"postfix\">)</mo><msub><mi>e</mi><mi>i</mi></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\sum_i (\\hat y_i-\\bar y)e_i=0</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-41-artwork.webp",
+      "thumb": "lecture10-assets/slide-41-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-42",
+      "title": "Partition the 40 squared response units",
+      "number": 42,
+      "alt": "Proportional bar 64/36, exact SST=SSR+SSE and R².",
+      "explanation": "The top bar represents 40 squared response units. The teal and blue parts of the second bar represent fitted variation 25.6 and residual variation 14.4. R² = 25.6/40 = .64 for this fit with an intercept. It is a sample reduction in squared error, not a causal percentage or a percent of individual predictions that are correct.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>25.6</mn><mn>40</mn></mfrac><mo>=</mo><mn>0.64</mn></mrow><annotation encoding=\"application/x-tex\">R^2=\\frac{25.6}{40}=0.64</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-42-artwork.webp",
+      "preview": "lecture10-assets/slide-42-preview.webp",
+      "thumb": "lecture10-assets/slide-42-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-43",
+      "title": "Degrees of freedom measure remaining variation",
+      "number": 43,
+      "alt": "df total=4, reg=1, residual=3; MS values and ANOVA table.",
+      "explanation": "There are four total degrees of freedom. The one predictor accounts for one regression df and fitting both coefficients leaves three residual df. Dividing the two component sums by their degrees of freedom gives 25.6 and 4.8. F is their ratio, 5.3333, not the ratio of the raw sums.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mn>25.6</mn><mi>/</mi><mn>1</mn></mrow><mrow><mn>14.4</mn><mi>/</mi><mn>3</mn></mrow></mfrac><mo>=</mo><mn>5.333</mn><mi>…</mi></mrow><annotation encoding=\"application/x-tex\">F=\\frac{25.6/1}{14.4/3}=5.333\\ldots</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-43-artwork.webp",
+      "thumb": "lecture10-assets/slide-43-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-44",
+      "title": "State the model before testing",
+      "number": 44,
+      "alt": "State the model before testing",
+      "explanation": "The model test compares H₀: β₁ = 0 with H₁: β₁ ≠ 0. Exact classical small-sample inference requires a linear conditional mean and independent errors with common variance and conditional normality. Neither observed variable must have a normally distributed marginal histogram. Model fitting and valid classical inference are separate issues.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn><mo>,</mo><mspace width=\"1.0em\"></mspace><msub><mi>H</mi><mn>1</mn></msub><mo>:</mo><msub><mi>β</mi><mn>1</mn></msub><mo>≠</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">H_0:\\beta_1=0,\\quad H_1:\\beta_1\\ne0</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-44-artwork.webp",
+      "thumb": "lecture10-assets/slide-44-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-45",
+      "title": "The regression test uses the upper tail",
+      "number": 45,
+      "alt": "An upper-tail F distribution marks the observed and critical boundaries, with a magnified tail inset.",
+      "explanation": "The main F(1,3) curve and inset use the same observed boundary 5.333 and critical boundary 10.128. Teal plus amber to the right of the observed boundary is p ≈ .1041. Amber beyond the critical value is the .05 rejection region. Both tails continue beyond the plot. Since the observed statistic is before the critical boundary, fail to reject.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>P</mi><mo stretchy=\"false\" form=\"prefix\">(</mo><msub><mi>F</mi><mrow><mn>1</mn><mo>,</mo><mn>3</mn></mrow></msub><mo>≥</mo><mn>5.333</mn><mi>…</mi><mo stretchy=\"false\" form=\"postfix\">)</mo><mo>≈</mo><mn>.1041</mn></mrow><annotation encoding=\"application/x-tex\">P(F_{1,3}\\ge 5.333\\ldots)\\approx .1041</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-45-artwork.webp",
+      "preview": "lecture10-assets/slide-45-preview.webp",
+      "thumb": "lecture10-assets/slide-45-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-46",
+      "title": "Use the reference tail",
+      "number": 46,
+      "alt": "Concept-check slide. Full question and three choices are available in the accompanying text.",
+      "explanation": "Use the reference tail In a different simple regression, observed F = 4.2 and the upper-tail .05 critical F is 5.1. What is the correct decision?\n\nA. Reject because F is positive.\n\nB. Fail to reject because 4.2 is below 5.1.\n\nC. Accept a zero population slope as proven.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-46-artwork.webp",
+      "thumb": "lecture10-assets/slide-46-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-47",
+      "title": "Answer — Use the reference tail",
+      "number": 47,
+      "alt": "Answer slide with an explanation in the accompanying text.",
+      "explanation": "B. The .05 rejection region begins at 5.1 and extends to the right. The observed 4.2 is below that boundary. Failing to reject leaves a zero slope compatible with these data. It does not demonstrate the slope is exactly zero.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-47-artwork.webp",
+      "thumb": "lecture10-assets/slide-47-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-48",
+      "title": "Residual scale is not coefficient uncertainty",
+      "number": 48,
+      "alt": "Residual MS 4.8, residual SE 2.191, slope SE .693, intercept SE 3.6.",
+      "explanation": "The residual standard error is √(14.4/3) ≈ 2.191 response units. It describes scatter around the fitted line. The slope standard error divides that scale by √SSₓ, giving about .693 in slope units. The intercept standard error is 3.600 response units because it also depends on sample size and distance to X = 0.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>s</mi><mi>e</mi></msub><mo>=</mo><msqrt><mrow><mn>14.4</mn><mi>/</mi><mn>3</mn></mrow></msqrt><mo>≈</mo><mn>2.191</mn><mo>,</mo><mspace width=\"1.0em\"></mspace><mi>S</mi><mi>E</mi><mo stretchy=\"false\" form=\"prefix\">(</mo><mi>b</mi><mo stretchy=\"false\" form=\"postfix\">)</mo><mo>=</mo><mfrac><msub><mi>s</mi><mi>e</mi></msub><msqrt><mrow><mi>S</mi><msub><mi>S</mi><mi>X</mi></msub></mrow></msqrt></mfrac><mo>≈</mo><mn>.693</mn></mrow><annotation encoding=\"application/x-tex\">s_e=\\sqrt{14.4/3}\\approx2.191,\\quad SE(b)=\\frac{s_e}{\\sqrt{SS_X}}\\approx .693</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-48-artwork.webp",
+      "preview": "lecture10-assets/slide-48-preview.webp",
+      "thumb": "lecture10-assets/slide-48-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-49",
+      "title": "Individual coefficient tests use t",
+      "number": 49,
+      "alt": "Exact t values, df, two-sided p, confidence intervals; intercept versus slope.",
+      "explanation": "For each coefficient, divide the estimate by its own standard error. For the slope, 1.6/.69282 ≈ 2.309 with two-sided p ≈ .104. The intercept gives t ≈ −.556 and p ≈ .617. Both displayed 95% intervals include zero. The intercept tests the mean at X = 0, not whether the slope is nonzero.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>t</mi><mi>b</mi></msub><mo>=</mo><mfrac><mn>1.6</mn><mn>.69282</mn></mfrac><mo>≈</mo><mn>2.3094</mn></mrow><annotation encoding=\"application/x-tex\">t_b=\\frac{1.6}{.69282}\\approx 2.3094</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-49-artwork.webp",
+      "thumb": "lecture10-assets/slide-49-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-50",
+      "title": "Two-sided slope test and upper-tail F test agree",
+      "number": 50,
+      "alt": "t(3) curve, ±observed and ±critical; F=t², same p.",
+      "explanation": "The t(3) plot shades both observed tails beyond approximately ±2.309. The .05 critical boundaries are ±3.182. In simple OLS with an intercept, the overall F is the square of the slope t, giving 5.3333 and the same p. Squaring loses the sign of the slope.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>F</mi><mo>=</mo><msubsup><mi>t</mi><mi>b</mi><mn>2</mn></msubsup><mo>≈</mo><mn>5.3333</mn></mrow><annotation encoding=\"application/x-tex\">F=t_b^2\\approx 5.3333</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-50-artwork.webp",
+      "preview": "lecture10-assets/slide-50-preview.webp",
+      "thumb": "lecture10-assets/slide-50-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-51",
+      "title": "Optional textbook support",
+      "number": 51,
+      "alt": "Optional textbook support",
+      "explanation": "These supplementary textbook illustrations use two separate hypothetical datasets. The eight patients in the 2018 example and ten in the 2024 example illustrate the same fitting method with different paired values. Neither sample establishes that attendance causes a change in symptoms.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-51-artwork.webp",
+      "thumb": "lecture10-assets/slide-51-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-52",
+      "title": "Textbook example: a negative fitted slope",
+      "number": 52,
+      "alt": "Distinct 8- and 10-patient datasets, common axes, full precision fits.",
+      "explanation": "Sessions attended are on X and symptoms on Y. The 2018 eight-case fit is approximately 5.741 − .570x. The 2024 ten-case fit is approximately 6.333 − .667x. The coincident points in the 2024 graphic are two cases. Each slope estimates how the fitted symptom count changes per additional session in its own dataset.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-52-artwork.webp",
+      "preview": "lecture10-assets/slide-52-preview.webp",
+      "thumb": "lecture10-assets/slide-52-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-53",
+      "title": "Different textbook data give different results",
+      "number": 53,
+      "alt": "Side-by-side exact summary of distinct example data and fitted model tests.",
+      "explanation": "Using unrounded inputs, the 2018 fit gives F ≈ 28.6557 with p ≈ .00174 and R² ≈ .8269. The 2024 fit gives F ≈ 15.6308 with p ≈ .00421 and R² ≈ .6615. Both reject their corresponding zero-slope null at .05 under the classical assumptions. The 2018 printed F differs slightly after intermediate rounding.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-53-artwork.webp",
+      "thumb": "lecture10-assets/slide-53-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-54",
+      "title": "A straight line can miss a curved response",
+      "number": 54,
+      "alt": "Inverted-U scatter and actual residual plot; not recovered anxiety scores.",
+      "explanation": "The left plot is a constructed inverted U with an exactly horizontal OLS line. On the right, the residuals are negative at the edges and positive in the middle. Residuals are plotted against X because every fitted value is the same. The pattern indicates that a straight line misses systematic curvature.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-54-artwork.webp",
+      "preview": "lecture10-assets/slide-54-preview.webp",
+      "thumb": "lecture10-assets/slide-54-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-55",
+      "title": "Inspect residual spread and shape",
+      "number": 55,
+      "alt": "Two actual illustrative residual sequences; equal axes; schematic not fitted residuals.",
+      "explanation": "The two constructed residual patterns have similar centers. The right plot fans out as fitted values increase, unlike the approximately stable vertical spread at left. This is evidence to investigate unequal conditional error variance. It does not by itself identify a changing mean curve.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-55-artwork.webp",
+      "preview": "lecture10-assets/slide-55-preview.webp",
+      "thumb": "lecture10-assets/slide-55-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-56",
+      "title": "Original constructed baseline",
+      "number": 56,
+      "alt": "Common axes, exact baseline/refit, original residual and slope; no source-coordinate reconstruction.",
+      "explanation": "This constructed eleven-point baseline uses ŷ = 20 + x and mean X = 65. Exact original base coordinates were unavailable. The next three comparisons keep these baseline points fixed and add one of the coordinates from the original lecture, so the changes in the fit are comparable.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-56-artwork.webp",
+      "preview": "lecture10-assets/slide-56-preview.webp",
+      "thumb": "lecture10-assets/slide-56-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-57",
+      "title": "Distant X and a large original residual",
+      "number": 57,
+      "alt": "Common axes, exact baseline/refit, original residual and slope; no source-coordinate reconstruction.",
+      "explanation": "At the added case (30,90), the old line predicts 50, giving an original residual of +40. With the point included, the intercept rises to about 43.91 and the slope falls to .669. The refitted residual is about +26.04. The distant X and the observed change in fit answer different questions about leverage and influence.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-57-artwork.webp",
+      "preview": "lecture10-assets/slide-57-preview.webp",
+      "thumb": "lecture10-assets/slide-57-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-58",
+      "title": "Large residual near the center of X",
+      "number": 58,
+      "alt": "Common axes, exact baseline/refit, original residual and slope; no source-coordinate reconstruction.",
+      "explanation": "At (65,100) the original prediction is 85 and the residual is +15. Because X = 65 is the center of the baseline predictors, the refitted slope stays 1.000 in this designed example. The intercept changes to 21.25 and the refitted residual falls to +13.75.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-58-artwork.webp",
+      "preview": "lecture10-assets/slide-58-preview.webp",
+      "thumb": "lecture10-assets/slide-58-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-59",
+      "title": "Distant X exactly on the original line",
+      "number": 59,
+      "alt": "Common axes, exact baseline/refit, original residual and slope; no source-coordinate reconstruction.",
+      "explanation": "The new case (20,40) is far away in X but lies on the old fitted line. Both original and refitted residuals are zero. The intercept and slope remain 20 and 1. A distant predictor can change uncertainty and leverage even when the fitted coefficients stay fixed.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-59-artwork.webp",
+      "preview": "lecture10-assets/slide-59-preview.webp",
+      "thumb": "lecture10-assets/slide-59-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-60",
+      "title": "Unusual is not the same as influential",
+      "number": 60,
+      "alt": "Distinguish marginal outlier, residual outlier, leverage and influence; no automatic exclusion.",
+      "explanation": "A marginal outlier is unusual on one variable alone. A regression outlier is far vertically from the fitted line. A high-leverage point has an unusual X. Influence concerns change in the fit after inclusion or removal. Confirm measurement and eligibility and compare fits before drawing conclusions about exclusion.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-60-artwork.webp",
+      "preview": "lecture10-assets/slide-60-preview.webp",
+      "thumb": "lecture10-assets/slide-60-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-61",
+      "title": "Separate leverage from influence",
+      "number": 61,
+      "alt": "Concept-check slide. Full question and three choices are available in the accompanying text.",
+      "explanation": "Separate leverage from influence A new case is far to the right of the observed cloud and sits exactly on the old OLS line. What follows for the fitted coefficients?\n\nA. They remain the same for the augmented OLS fit.\n\nB. The slope must grow.\n\nC. The new case must have a large positive residual.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-61-artwork.webp",
+      "thumb": "lecture10-assets/slide-61-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-62",
+      "title": "Answer — Separate leverage from influence",
+      "number": 62,
+      "alt": "Answer slide with an explanation in the accompanying text.",
+      "explanation": "A. Adding a point exactly on the old fit contributes no squared loss at those coefficients. Since the old line already minimizes loss on existing cases, it remains optimal for the new set. A far-away X may still alter leverage and uncertainty.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-62-artwork.webp",
+      "thumb": "lecture10-assets/slide-62-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-63",
+      "title": "A large sample R² need not be significant",
+      "number": 63,
+      "alt": "Separate sample magnitude and test evidence; not probability of null.",
+      "explanation": "The fitted line accounts for 64% of response variation in the five observed cases. With only three residual degrees of freedom, F(1,3) ≈ 5.33 has p ≈ .104. Large sample improvement in fit therefore coexists with inconclusive evidence about a population slope.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-63-artwork.webp",
+      "preview": "lecture10-assets/slide-63-preview.webp",
+      "thumb": "lecture10-assets/slide-63-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-64",
+      "title": "Prediction follows X → line → fitted Y",
+      "number": 64,
+      "alt": "Actual line, x=7 prediction, observed Lulu point 11 separately.",
+      "explanation": "Start at Jamie’s X = 7, move to the fitted line, and read the horizontal guide to Y. Substitution gives −2 + 1.6(7) = 9.2. This is a fitted mean at the upper observed boundary. The source gives no actual response for Jamie.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mi>−</mi><mn>2</mn><mo>+</mo><mn>1.6</mn><mo stretchy=\"false\" form=\"prefix\">(</mo><mn>7</mn><mo stretchy=\"false\" form=\"postfix\">)</mo><mo>=</mo><mn>9.2</mn></mrow><annotation encoding=\"application/x-tex\">\\hat y=-2+1.6(7)=9.2</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-64-artwork.webp",
+      "preview": "lecture10-assets/slide-64-preview.webp",
+      "thumb": "lecture10-assets/slide-64-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-65",
+      "title": "Extrapolation goes beyond the observed range",
+      "number": 65,
+      "alt": "Actual range 3–7; dashed extension to 22; label extrapolation.",
+      "explanation": "The shaded strip covers observed X from 3 to 7. Extending the formula to X = 22 returns 33.2, shown on the dashed line. That is extrapolation. The data do not demonstrate that this relationship persists so far beyond the sample.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mi>−</mi><mn>2</mn><mo>+</mo><mn>1.6</mn><mo stretchy=\"false\" form=\"prefix\">(</mo><mn>22</mn><mo stretchy=\"false\" form=\"postfix\">)</mo><mo>=</mo><mn>33.2</mn></mrow><annotation encoding=\"application/x-tex\">\\hat y=-2+1.6(22)=33.2</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-65-artwork.webp",
+      "preview": "lecture10-assets/slide-65-preview.webp",
+      "thumb": "lecture10-assets/slide-65-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-66",
+      "title": "Mean and individual prediction uncertainty",
+      "number": 66,
+      "alt": "The fitted line is surrounded by a mean-response band and a wider individual prediction band.",
+      "explanation": "Supplementary. At X = 5 the fitted response is 6. Under the classical model, the pointwise 95% interval for the mean is [2.88,9.12], and the interval for one future response is [−1.64,13.64]. The individual interval incorporates additional outcome scatter and is wider. These are pointwise intervals, not simultaneous bands. Negative limits must be interpreted against the measurement scale.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mrow><mi mathvariant=\"normal\">C</mi><mi mathvariant=\"normal\">I</mi></mrow><mrow><mi>m</mi><mi>e</mi><mi>a</mi><mi>n</mi></mrow></msub><mo>=</mo><mo stretchy=\"false\" form=\"prefix\">[</mo><mn>2.88</mn><mo>,</mo><mn>9.12</mn><mo stretchy=\"false\" form=\"postfix\">]</mo><mo>,</mo><mspace width=\"1.0em\"></mspace><msub><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">I</mi></mrow><mrow><mi>i</mi><mi>n</mi><mi>d</mi><mi>i</mi><mi>v</mi><mi>i</mi><mi>d</mi><mi>u</mi><mi>a</mi><mi>l</mi></mrow></msub><mo>=</mo><mo stretchy=\"false\" form=\"prefix\">[</mo><mi>−</mi><mn>1.64</mn><mo>,</mo><mn>13.64</mn><mo stretchy=\"false\" form=\"postfix\">]</mo></mrow><annotation encoding=\"application/x-tex\">\\mathrm{CI}_{mean}=[2.88,9.12],\\quad\\mathrm{PI}_{individual}=[-1.64,13.64]</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-66-artwork.webp",
+      "preview": "lecture10-assets/slide-66-preview.webp",
+      "thumb": "lecture10-assets/slide-66-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-67",
+      "title": "Range and prediction",
+      "number": 67,
+      "alt": "Concept-check slide. Full question and three choices are available in the accompanying text.",
+      "explanation": "Range and prediction A fit used X values from 2 to 12. The model returns outcomes at X = 6 and at X = 19. Which claim is supported?\n\nA. Both are equally supported because both are computable.\n\nB. Both are extrapolations when no case has exactly the requested X.\n\nC. Six is within range; 19 requires justification beyond the fitted sample.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-67-artwork.webp",
+      "thumb": "lecture10-assets/slide-67-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-68",
+      "title": "Answer — Range and prediction",
+      "number": 68,
+      "alt": "Answer slide with an explanation in the accompanying text.",
+      "explanation": "C. X = 6 is inside the observed interval from 2 to 12. X = 19 is outside it, so using the line there needs justification beyond the sample. A computable prediction is not a guarantee that the same pattern applies.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-68-artwork.webp",
+      "thumb": "lecture10-assets/slide-68-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-69",
+      "title": "Read the result in context",
+      "number": 69,
+      "alt": "Read the result in context",
+      "explanation": "Read the output in three layers. The line ŷ = −2 + 1.6x gives 9.2 at X = 7. R² = .64 describes observed squared-loss reduction relative to the mean. F(1,3) = 5.33 with p = .104 describes evidence under the classical zero-slope model. At .05, fail to reject.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-69-artwork.webp",
+      "thumb": "lecture10-assets/slide-69-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-70",
+      "title": "From one predictor to more than one",
+      "number": 70,
+      "alt": "Simple vs multiple equation, conditional slope, scope limited to conceptual preview.",
+      "explanation": "One predictor gives one fitted slope in this lecture. In a multiple regression, each slope describes a fitted change in response as that predictor changes while the other predictor is held fixed. Adding variables can improve sample fit while leaving future prediction unchanged or worse. This is a preview, with no multiple-regression calculations required here.",
+      "keywords": "",
+      "math": [
+        "<math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mover><mi>y</mi><mo accent=\"true\">̂</mo></mover><mo>=</mo><mi>a</mi><mo>+</mo><msub><mi>b</mi><mn>1</mn></msub><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub><msub><mi>x</mi><mn>2</mn></msub></mrow><annotation encoding=\"application/x-tex\">\\hat y=a+b_1x_1+b_2x_2</annotation></semantics></math>"
+      ],
+      "artwork": "lecture10-assets/slide-70-artwork.webp",
+      "preview": "lecture10-assets/slide-70-preview.webp",
+      "thumb": "lecture10-assets/slide-70-thumb.webp",
+      "usePreview": true
+    },
+    {
+      "id": "slide-71",
+      "title": "Practice before the next lecture",
+      "number": 71,
+      "alt": "Practice before the next lecture",
+      "explanation": "Use the worksheet to read slope and intercept, substitute predictor values and sketch a fit. Practice Chapter 13 exercises 21, 23, 31, 32 and 36 using their numbers rather than pagination. Exercise 23 describes eight patients but provides only five pairs. Use the printed pairs without inventing observations. The linked Study Guide and practice forms offer further review.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-71-artwork.webp",
+      "thumb": "lecture10-assets/slide-71-thumb.webp",
+      "usePreview": false
+    },
+    {
+      "id": "slide-72",
+      "title": "Sources for this lecture",
+      "number": 72,
+      "alt": "Sources for this lecture",
+      "explanation": "The lecture and worksheet by Matthew Sigal establish the course sequence. Privitera’s 2018 second edition and 2024 fourth edition provide supplementary regression examples and interpretation. The approved Study Guide and assessments reinforce the same course scope.",
+      "keywords": "",
+      "artwork": "lecture10-assets/slide-72-artwork.webp",
+      "thumb": "lecture10-assets/slide-72-thumb.webp",
+      "usePreview": false
+    }
+  ],
+  "pdf": "pdf/lecture10-student.pdf"
+}

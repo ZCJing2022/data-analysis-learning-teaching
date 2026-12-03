@@ -1,0 +1,26 @@
+---
+title: "Lecture 10 — Correlation and Ordinary Least Squares Regression"
+toc: false
+page-layout: full
+css: viewer.css
+---
+
+```{=html}
+<div class="lecture-viewer" id="lecture-viewer"><p role="status">Loading presentation…</p></div>
+<script type="module">
+import {mount} from "./viewer.js";
+const viewer = document.getElementById("lecture-viewer");
+try {
+  const response = await fetch("./lecture10-assets/manifest.json");
+  if (!response.ok) throw new Error(response.statusText);
+  mount(viewer, await response.json());
+} catch (error) {
+  viewer.textContent = "The presentation could not load. Reload the page or contact the course team.";
+  console.error(error);
+}
+</script>
+```
+
+::: {.lv-resources}
+[Study Guide](../study-guides/week10-regression.qmd) · [Practice Bank](../study-guides/week10-practice-bank.qmd) · [Practice Exam A](../study-guides/week10-practice-exam-a.qmd) · [Practice Exam B](../study-guides/week10-practice-exam-b.qmd)
+:::

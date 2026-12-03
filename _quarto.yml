@@ -21,6 +21,7 @@ project:
   - lecture-presentations/lecture07-assets/**
   - lecture-presentations/lecture08-assets/**
   - lecture-presentations/lecture09-assets/**
+  - lecture-presentations/lecture10-assets/**
 website:
   title: 'Data Analysis: Learning & Teaching'
   navbar:
