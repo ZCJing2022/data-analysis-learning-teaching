@@ -124,7 +124,9 @@ The fitted outcome determines which observed values are compared with prediction
 
 ### Question 7 — Variance on a common scale
 
-A fitted model with an intercept leaves 27 squared units of residual variation. The mean-only predictor leaves 45. How much variation did fitting the line remove?
+A fitted model with an intercept leaves 27 squared units of residual variation. The mean-only predictor leaves 45. Use @fig-bank-partition. How much variation did fitting the line remove?
+
+![Partitioning total squared error under OLS with an intercept.](figures/week10-assessment/ss-partition.svg){#fig-bank-partition fig-alt="The total bar reaches 45 and is divided into reduction from fitting and remaining error. The remaining portion represents 27 squared units."}
 
 - **A.** 45 squared response units
 - **B.** 27 squared response units
@@ -177,7 +179,7 @@ Interpolation concerns the observed predictor range. Prediction also depends on 
 
 Which candidate line has the least squared error among those shown in @fig-bank-sse?
 
-![Four fits to the same three points.](figures/week10-assessment/candidate-lines.svg){#fig-bank-sse fig-alt="Observed (X, Y) pairs: (1, 2), (2, 3), and (3, 7). Candidate 1: fitted Y = 2 + X. Candidate 2: fitted Y = 3 + X. Candidate 3: fitted Y = X. Candidate 4: fitted Y = 4. The four plots use the same axes and show the vertical gaps from each line."}
+![Four fits to the same three points.](figures/week10-assessment/candidate-lines.svg){#fig-bank-sse fig-alt="All four panels contain observations (1, 2), (2, 3), and (3, 7). Candidate 1 has intercept 2 and slope 1; Candidate 2 has intercept 3 and slope 1; Candidate 3 has intercept 0 and slope 1; Candidate 4 is a horizontal line at Y = 4. Vertical gaps represent residuals."}
 
 - **A.** The candidate with residuals $(1,1,4)$
 - **B.** The candidate with residuals $(-2,-2,1)$
@@ -322,7 +324,9 @@ Both rank means are 3. Centered cross-products sum to $-9.5$ and rank sums of sq
 
 ### Integrated Problem 3 — Evaluate a borderline result
 
-An observational model with intercept has $n=7$, $SS_{\mathrm{reg}}=48$, and $SS_{\mathrm{res}}=40$. Test overall fit at $\alpha=.05$ under the classical assumptions. Use $F_{\mathrm{crit}}(1,5)=6.608$. Give $R^2$ and distinguish the two results.
+An observational model with one predictor and an intercept has $n=7$, $SS_{\mathrm{reg}}=48$, and $SS_{\mathrm{res}}=40$. Test overall fit at $\alpha=.05$ under the classical assumptions. Use $F_{\mathrm{crit}}(1,5)=6.608$. Explain where the observed statistic falls on @fig-bank-ftail, then give $R^2$ and distinguish the two results.
+
+![F reference curve with 1 and 5 degrees of freedom.](figures/week10-assessment/f-tail-bank.svg){#fig-bank-ftail fig-alt="The upper rejection region starts at 6.608 and continues to the right beyond the graph. Place the obtained statistic on this axis."}
 
 ::: {.callout-tip collapse="true" title="Answer"}
 $F(1,5)=6.00$, $R^2=.5455$, fail to reject. The upper-tail $p\approx.0580$.

@@ -231,7 +231,9 @@ Middle residuals are negative, so observed outcomes fall below predictions. The 
 
 ### Integrated Problem 1 — Read a model-fit output [7 points]
 
-An OLS model with one predictor uses 12 independent observations. Assume the classical model conditions hold. Regression SS is 28 and total SS is 63. Complete the SS, df and MS parts of the ANOVA table and compute $F$ (4 points). Decide at .05 using $F_{\mathrm{crit}}(1,10)=4.965$ (1 point). Interpret $R^2$ and the decision without a causal claim (2 points).
+An OLS model with one predictor uses 12 independent observations. Assume the classical model conditions hold. Regression SS is 28 and total SS is 63. Complete the SS, df and MS parts of the ANOVA table and compute $F$ (4 points). Decide at .05 using $F_{\mathrm{crit}}(1,10)=4.965$ and the rejection region in @fig-a-ftail (1 point). Interpret $R^2$ and the decision without a causal claim (2 points).
+
+![F reference curve with 1 and 10 degrees of freedom.](figures/week10-assessment/f-tail-a.svg){#fig-a-ftail fig-alt="The upper rejection region starts at 4.965 and continues to the right beyond the graph. Compare your obtained statistic with this cutoff."}
 
 ::: {.callout-tip collapse="true" title="Answer"}
 $F=8.00$, reject zero slope, $R^2=.4444$.

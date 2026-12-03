@@ -255,7 +255,9 @@ Use the slope SE, not the intercept SE. $\lvert -.90/.30\rvert=3$ exceeds 2.120,
 
 ### Integrated Problem 3 — Reconstruct fit from errors [7 points]
 
-A simple OLS fit with intercept used pairs $(0,2)$, $(1,4)$, $(2,4)$, and $(3,6)$. Its reported fitted line is $\hat y=2.2+1.2x$. Find the four residuals (2 points), $SS_{\mathrm{res}}$ and $SS_{\mathrm{total}}$ (2 points), and $SS_{\mathrm{reg}}$, $R^2$ and the residual standard error (3 points).
+A simple OLS fit with intercept used pairs $(0,2)$, $(1,4)$, $(2,4)$, and $(3,6)$. Its reported fitted line is $\hat y=2.2+1.2x$. Use @fig-b-partition to keep each vertical deviation tied to the correct reference. Find the four residuals (2 points), $SS_{\mathrm{res}}$ and $SS_{\mathrm{total}}$ (2 points), and $SS_{\mathrm{reg}}$, $R^2$ and the residual standard error (3 points).
+
+![Fitted and observed responses relative to the mean.](figures/week10-assessment/fit-partition-b.svg){#fig-b-partition fig-alt="The four points and fitted line appear on common axes. At x=2 the observed response is on the mean line at 4, below the fitted line at 4.6."}
 
 ::: {.callout-tip collapse="true" title="Answer"}
 Residuals $-.2,.6,-.6,.2$. SSE $.8$, total SS $8$, regression SS $7.2$, $R^2=.90$, residual standard error $\sqrt{.4}\approx.6325$.

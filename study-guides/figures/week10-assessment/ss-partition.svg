@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 420 228" width="420" height="228" font-family="system-ui, sans-serif"><title id="title">Partition of total squared loss</title><desc id="desc">The same scale shows the mean-only squared loss of 45 and a residual segment of length 27. Find the remaining length.</desc><rect width="420" height="228" rx="8" fill="#f6f8fa"/>
+<text x="20" y="29" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Mean-only squared loss = 45</text>
+<rect x="35.00000" y="53" width="350.00000" height="34" fill="#21334b"/>
+<text x="210" y="76" text-anchor="middle" fill="white" font-size="15" font-weight="400">Total</text>
+<rect x="35.00000" y="108" width="140.00000" height="38" fill="#086f73"/>
+<rect x="175.00000" y="108" width="210.00000" height="38" fill="#ad492c"/>
+<text x="105.0" y="132" text-anchor="middle" fill="white" font-size="15" font-weight="650">Reduction?</text>
+<text x="280.0" y="132" text-anchor="middle" fill="white" font-size="15" font-weight="650">Residual 27</text>
+<line x1="35.0000" y1="157.0000" x2="35.0000" y2="164.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="35.0" y="184" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="151.6667" y1="157.0000" x2="151.6667" y2="164.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="151.66666666666669" y="184" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">15</text>
+<line x1="268.3333" y1="157.0000" x2="268.3333" y2="164.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="268.33333333333337" y="184" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">30</text>
+<line x1="385.0000" y1="157.0000" x2="385.0000" y2="164.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="385.0" y="184" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">45</text>
+<line x1="35.0000" y1="157.0000" x2="385.0000" y2="157.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="210" y="210" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Squared response units</text>
+</svg>

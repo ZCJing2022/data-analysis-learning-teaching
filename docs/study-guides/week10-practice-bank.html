@@ -447,7 +447,17 @@ Figure&nbsp;2: Residuals versus fitted values.
 </section>
 <section id="question-7-variance-on-a-common-scale" class="level3">
 <h3 class="anchored" data-anchor-id="question-7-variance-on-a-common-scale">Question 7 — Variance on a common scale</h3>
-<p>A fitted model with an intercept leaves 27 squared units of residual variation. The mean-only predictor leaves 45. How much variation did fitting the line remove?</p>
+<p>A fitted model with an intercept leaves 27 squared units of residual variation. The mean-only predictor leaves 45. Use <a href="#fig-bank-partition" class="quarto-xref">Figure&nbsp;3</a>. How much variation did fitting the line remove?</p>
+<div id="fig-bank-partition" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The total bar reaches 45 and is divided into reduction from fitting and remaining error. The remaining portion represents 27 squared units.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-bank-partition-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/week10-assessment/ss-partition.svg" class="img-fluid figure-img" alt="The total bar reaches 45 and is divided into reduction from fitting and remaining error. The remaining portion represents 27 squared units.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-bank-partition-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Partitioning total squared error under OLS with an intercept.
+</figcaption>
+</figure>
+</div>
 <ul>
 <li><strong>A.</strong> 45 squared response units</li>
 <li><strong>B.</strong> 27 squared response units</li>
@@ -573,14 +583,14 @@ Figure&nbsp;2: Residuals versus fitted values.
 </section>
 <section id="question-10-compare-squared-error" class="level3">
 <h3 class="anchored" data-anchor-id="question-10-compare-squared-error">Question 10 — Compare squared error</h3>
-<p>Which candidate line has the least squared error among those shown in <a href="#fig-bank-sse" class="quarto-xref">Figure&nbsp;3</a>?</p>
-<div id="fig-bank-sse" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Observed (X, Y) pairs: (1, 2), (2, 3), and (3, 7). Candidate 1: fitted Y = 2 + X. Candidate 2: fitted Y = 3 + X. Candidate 3: fitted Y = X. Candidate 4: fitted Y = 4. The four plots use the same axes and show the vertical gaps from each line.">
+<p>Which candidate line has the least squared error among those shown in <a href="#fig-bank-sse" class="quarto-xref">Figure&nbsp;4</a>?</p>
+<div id="fig-bank-sse" class="quarto-float quarto-figure quarto-figure-center anchored" alt="All four panels contain observations (1, 2), (2, 3), and (3, 7). Candidate 1 has intercept 2 and slope 1; Candidate 2 has intercept 3 and slope 1; Candidate 3 has intercept 0 and slope 1; Candidate 4 is a horizontal line at Y = 4. Vertical gaps represent residuals.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-bank-sse-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="figures/week10-assessment/candidate-lines.svg" class="img-fluid figure-img" alt="Observed (X, Y) pairs: (1, 2), (2, 3), and (3, 7). Candidate 1: fitted Y = 2 + X. Candidate 2: fitted Y = 3 + X. Candidate 3: fitted Y = X. Candidate 4: fitted Y = 4. The four plots use the same axes and show the vertical gaps from each line.">
+<img src="figures/week10-assessment/candidate-lines.svg" class="img-fluid figure-img" alt="All four panels contain observations (1, 2), (2, 3), and (3, 7). Candidate 1 has intercept 2 and slope 1; Candidate 2 has intercept 3 and slope 1; Candidate 3 has intercept 0 and slope 1; Candidate 4 is a horizontal line at Y = 4. Vertical gaps represent residuals.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-bank-sse-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: Four fits to the same three points.
+Figure&nbsp;4: Four fits to the same three points.
 </figcaption>
 </figure>
 </div>
@@ -952,7 +962,17 @@ Figure&nbsp;3: Four fits to the same three points.
 </section>
 <section id="integrated-problem-3-evaluate-a-borderline-result" class="level3">
 <h3 class="anchored" data-anchor-id="integrated-problem-3-evaluate-a-borderline-result">Integrated Problem 3 — Evaluate a borderline result</h3>
-<p>An observational model with intercept has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">n=7</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><msub><mi>S</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">g</mi></mrow></msub><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">SS_{\mathrm{reg}}=48</annotation></semantics></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><msub><mi>S</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">SS_{\mathrm{res}}=40</annotation></semantics></math>. Test overall fit at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>.05</mn></mrow><annotation encoding="application/x-tex">\alpha=.05</annotation></semantics></math> under the classical assumptions. Use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6.608</mn></mrow><annotation encoding="application/x-tex">F_{\mathrm{crit}}(1,5)=6.608</annotation></semantics></math>. Give <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> and distinguish the two results.</p>
+<p>An observational model with one predictor and an intercept has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">n=7</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><msub><mi>S</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">g</mi></mrow></msub><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">SS_{\mathrm{reg}}=48</annotation></semantics></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><msub><mi>S</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">SS_{\mathrm{res}}=40</annotation></semantics></math>. Test overall fit at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>.05</mn></mrow><annotation encoding="application/x-tex">\alpha=.05</annotation></semantics></math> under the classical assumptions. Use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>6.608</mn></mrow><annotation encoding="application/x-tex">F_{\mathrm{crit}}(1,5)=6.608</annotation></semantics></math>. Explain where the observed statistic falls on <a href="#fig-bank-ftail" class="quarto-xref">Figure&nbsp;5</a>, then give <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math> and distinguish the two results.</p>
+<div id="fig-bank-ftail" class="quarto-float quarto-figure quarto-figure-center anchored" alt="The upper rejection region starts at 6.608 and continues to the right beyond the graph. Place the obtained statistic on this axis.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-bank-ftail-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/week10-assessment/f-tail-bank.svg" class="img-fluid figure-img" alt="The upper rejection region starts at 6.608 and continues to the right beyond the graph. Place the obtained statistic on this axis.">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-bank-ftail-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: F reference curve with 1 and 5 degrees of freedom.
+</figcaption>
+</figure>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled" title="Answer">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
