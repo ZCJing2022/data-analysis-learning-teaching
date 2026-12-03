@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 420 248" width="420" height="248" font-family="system-ui, sans-serif"><title id="title">Worksheet 4 fitted line</title><desc id="desc">Three worksheet points with their fitted values on the line y equals 4 plus x.</desc><rect width="420" height="248" rx="8" fill="#f6f8fa"/>
+<text x="18" y="23" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Three observations and one fitted line</text>
+<text x="54" y="37" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Response Y</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="187.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">2</text>
+<line x1="57.0000" y1="150.8889" x2="392.0000" y2="150.8889" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="155.88888888888889" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">4</text>
+<line x1="57.0000" y1="119.7778" x2="392.0000" y2="119.7778" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="124.77777777777777" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">6</text>
+<line x1="57.0000" y1="88.6667" x2="392.0000" y2="88.6667" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="93.66666666666667" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">8</text>
+<line x1="57.0000" y1="57.5556" x2="392.0000" y2="57.5556" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="62.55555555555556" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">10</text>
+<text x="112.83333333333334" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">1</text>
+<text x="168.66666666666669" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">2</text>
+<text x="224.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<text x="280.33333333333337" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">4</text>
+<text x="336.1666666666667" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">5</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="182.0000" x2="57.0000" y2="42.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="225" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Predictor X</text>
+<line x1="57.0000" y1="150.8889" x2="392.0000" y2="57.5556" stroke="#086f73" stroke-width="2" stroke-dasharray="none"/>
+<line x1="112.8333" y1="150.8889" x2="112.8333" y2="135.3333" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="112.8333" cy="135.3333" r="3" fill="#086f73"/>
+<line x1="224.5000" y1="73.1111" x2="224.5000" y2="104.2222" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="224.5000" cy="104.2222" r="3" fill="#086f73"/>
+<line x1="336.1667" y1="88.6667" x2="336.1667" y2="73.1111" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="336.1667" cy="73.1111" r="3" fill="#086f73"/>
+<circle cx="112.8333" cy="150.8889" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="73.1111" r="4" fill="#21334b"/>
+<circle cx="336.1667" cy="88.6667" r="4" fill="#21334b"/>
+</svg>

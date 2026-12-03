@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 420 281" width="420" height="281" font-family="system-ui, sans-serif"><title id="title">Decomposition of response variation</title><desc id="desc">Lulu has fitted deviation 3.2 and residual 1.8. For the full set, 40 equals 25.6 plus 14.4.</desc><rect width="420" height="281" rx="8" fill="#f6f8fa"/>
+<text x="20" y="27" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Lulu’s fitted value and residual</text>
+<line x1="92.0000" y1="83.0000" x2="258.4000" y2="83.0000" stroke="#086f73" stroke-width="5" stroke-dasharray="none"/>
+<line x1="258.4000" y1="83.0000" x2="352.0000" y2="83.0000" stroke="#ad492c" stroke-width="4" stroke-dasharray="5 3"/>
+<text x="175.2" y="69" text-anchor="middle" fill="#086f73" font-size="15" font-weight="400">+3.2 fitted</text>
+<text x="305.2" y="69" text-anchor="middle" fill="#ad492c" font-size="15" font-weight="400">+1.8 error</text>
+<circle cx="92.0000" cy="83.0000" r="4" fill="#21334b"/>
+<text x="92" y="111" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">Mean 6</text>
+<circle cx="258.4000" cy="83.0000" r="4" fill="#21334b"/>
+<text x="258.4" y="111" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">Fitted 9.2</text>
+<circle cx="352.0000" cy="83.0000" r="4" fill="#21334b"/>
+<text x="352" y="111" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">Observed 11</text>
+<text x="20" y="165" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">All five cases: sums of squares</text>
+<rect x="30" y="189" width="230.4" height="45" fill="#086f73"/>
+<text x="145.2" y="218" text-anchor="middle" fill="white" font-size="15" font-weight="600">Fitted 25.6</text>
+<rect x="260.4" y="189" width="129.6" height="45" fill="#ad492c"/>
+<text x="325.2" y="218" text-anchor="middle" fill="white" font-size="15" font-weight="600">Residual 14.4</text>
+<text x="210" y="263" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Total 40.0</text>
+</svg>

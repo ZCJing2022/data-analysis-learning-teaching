@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 420 765" width="420" height="765" font-family="system-ui, sans-serif"><title id="title">From data cloud to least-squares fit</title><desc id="desc">Lecture points compared with candidate lines and with the least-squares fit.</desc><rect width="420" height="765" rx="8" fill="#f6f8fa"/>
+<text x="18" y="23" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Start with the observed pairs</text>
+<text x="54" y="37" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Response Y</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="187.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="149.6923" x2="392.0000" y2="149.6923" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="154.69230769230768" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">3</text>
+<line x1="57.0000" y1="117.3846" x2="392.0000" y2="117.3846" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="122.38461538461539" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">6</text>
+<line x1="57.0000" y1="85.0769" x2="392.0000" y2="85.0769" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="90.07692307692308" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">9</text>
+<line x1="57.0000" y1="52.7692" x2="392.0000" y2="52.7692" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="57.769230769230774" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">12</text>
+<text x="90.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<text x="157.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">4</text>
+<text x="224.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">5</text>
+<text x="291.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">6</text>
+<text x="358.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">7</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="182.0000" x2="57.0000" y2="42.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="225" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Predictor X</text>
+<circle cx="358.5000" cy="63.5385" r="4" fill="#21334b"/>
+<circle cx="157.5000" cy="149.6923" r="4" fill="#21334b"/>
+<circle cx="291.5000" cy="128.1538" r="4" fill="#21334b"/>
+<circle cx="90.5000" cy="138.9231" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="106.6154" r="4" fill="#21334b"/>
+<text x="18" y="265" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Compare candidate lines</text>
+<text x="54" y="279" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Response Y</text>
+<line x1="57.0000" y1="424.0000" x2="392.0000" y2="424.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="429.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="391.6923" x2="392.0000" y2="391.6923" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="396.6923076923077" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">3</text>
+<line x1="57.0000" y1="359.3846" x2="392.0000" y2="359.3846" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="364.38461538461536" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">6</text>
+<line x1="57.0000" y1="327.0769" x2="392.0000" y2="327.0769" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="332.0769230769231" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">9</text>
+<line x1="57.0000" y1="294.7692" x2="392.0000" y2="294.7692" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="299.7692307692308" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">12</text>
+<text x="90.5" y="444" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<text x="157.5" y="444" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">4</text>
+<text x="224.5" y="444" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">5</text>
+<text x="291.5" y="444" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">6</text>
+<text x="358.5" y="444" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">7</text>
+<line x1="57.0000" y1="424.0000" x2="392.0000" y2="424.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="424.0000" x2="57.0000" y2="284.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="467" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Predictor X</text>
+<line x1="57.0000" y1="380.9231" x2="392.0000" y2="294.7692" stroke="#ad492c" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="57.0000" y1="424.0000" x2="392.0000" y2="337.8462" stroke="#ad492c" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="57.0000" y1="359.3846" x2="392.0000" y2="359.3846" stroke="#21334b" stroke-width="2" stroke-dasharray="9 5"/>
+<circle cx="358.5000" cy="305.5385" r="4" fill="#21334b"/>
+<circle cx="157.5000" cy="391.6923" r="4" fill="#21334b"/>
+<circle cx="291.5000" cy="370.1538" r="4" fill="#21334b"/>
+<circle cx="90.5000" cy="380.9231" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="348.6154" r="4" fill="#21334b"/>
+<text x="18" y="489" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Short dashes: shifted lines. Long dashes: mean.</text>
+<text x="18" y="531" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Minimize the squared vertical gaps</text>
+<text x="54" y="545" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Response Y</text>
+<line x1="57.0000" y1="690.0000" x2="392.0000" y2="690.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="695.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="657.6923" x2="392.0000" y2="657.6923" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="662.6923076923077" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">3</text>
+<line x1="57.0000" y1="625.3846" x2="392.0000" y2="625.3846" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="630.3846153846154" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">6</text>
+<line x1="57.0000" y1="593.0769" x2="392.0000" y2="593.0769" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="598.0769230769231" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">9</text>
+<line x1="57.0000" y1="560.7692" x2="392.0000" y2="560.7692" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="565.7692307692307" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">12</text>
+<text x="90.5" y="710" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<text x="157.5" y="710" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">4</text>
+<text x="224.5" y="710" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">5</text>
+<text x="291.5" y="710" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">6</text>
+<text x="358.5" y="710" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">7</text>
+<line x1="57.0000" y1="690.0000" x2="392.0000" y2="690.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="690.0000" x2="57.0000" y2="550.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="733" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Predictor X</text>
+<line x1="57.0000" y1="668.4615" x2="392.0000" y2="582.3077" stroke="#086f73" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="625.3846" x2="392.0000" y2="625.3846" stroke="#21334b" stroke-width="2" stroke-dasharray="9 5"/>
+<line x1="358.5000" y1="571.5385" x2="358.5000" y2="590.9231" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="358.5000" cy="590.9231" r="3" fill="#086f73"/>
+<line x1="157.5000" y1="657.6923" x2="157.5000" y2="642.6154" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="157.5000" cy="642.6154" r="3" fill="#086f73"/>
+<line x1="291.5000" y1="636.1538" x2="291.5000" y2="608.1538" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="291.5000" cy="608.1538" r="3" fill="#086f73"/>
+<line x1="90.5000" y1="646.9231" x2="90.5000" y2="659.8462" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="90.5000" cy="659.8462" r="3" fill="#086f73"/>
+<line x1="224.5000" y1="614.6154" x2="224.5000" y2="625.3846" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="224.5000" cy="625.3846" r="3" fill="#086f73"/>
+<circle cx="358.5000" cy="571.5385" r="4" fill="#21334b"/>
+<circle cx="157.5000" cy="657.6923" r="4" fill="#21334b"/>
+<circle cx="291.5000" cy="636.1538" r="4" fill="#21334b"/>
+<circle cx="90.5000" cy="646.9231" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="614.6154" r="4" fill="#21334b"/>
+<text x="18" y="755" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Solid: fitted line. Short vertical dashes: residuals.</text>
+</svg>

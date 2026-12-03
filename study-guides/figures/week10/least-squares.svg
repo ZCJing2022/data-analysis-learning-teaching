@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 420 548" width="420" height="548" font-family="system-ui, sans-serif"><title id="title">Least-squares minimum through the sample centroid</title><desc id="desc">Slopes .6, 1.6, and 2.6 give squared errors 24.4, 14.4, and 24.4. A parabola bottoms out at slope 1.6.</desc><rect width="420" height="548" rx="8" fill="#f6f8fa"/>
+<text x="18" y="23" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Three lines through the same center</text>
+<text x="54" y="37" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Response Y</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="187.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="149.6923" x2="392.0000" y2="149.6923" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="154.69230769230768" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">3</text>
+<line x1="57.0000" y1="117.3846" x2="392.0000" y2="117.3846" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="122.38461538461539" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">6</text>
+<line x1="57.0000" y1="85.0769" x2="392.0000" y2="85.0769" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="90.07692307692308" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">9</text>
+<line x1="57.0000" y1="52.7692" x2="392.0000" y2="52.7692" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="57.769230769230774" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">12</text>
+<text x="90.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<text x="157.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">4</text>
+<text x="224.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">5</text>
+<text x="291.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">6</text>
+<text x="358.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">7</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="182.0000" x2="57.0000" y2="42.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="225" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Predictor X</text>
+<line x1="57.0000" y1="133.5385" x2="392.0000" y2="101.2308" stroke="#ad492c" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="57.0000" y1="160.4615" x2="392.0000" y2="74.3077" stroke="#086f73" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="187.3846" x2="392.0000" y2="47.3846" stroke="#55438b" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="358.5000" cy="63.5385" r="4" fill="#21334b"/>
+<circle cx="157.5000" cy="149.6923" r="4" fill="#21334b"/>
+<circle cx="291.5000" cy="128.1538" r="4" fill="#21334b"/>
+<circle cx="90.5000" cy="138.9231" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="106.6154" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="117.3846" r="5" fill="#086f73"/>
+<text x="227" y="244" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Centroid (5, 6)</text>
+<text x="83" y="268" text-anchor="middle" fill="#ad492c" font-size="15" font-weight="650">b = 0.6</text>
+<text x="83" y="288" text-anchor="middle" fill="#ad492c" font-size="15" font-weight="400">SSE 24.4</text>
+<text x="210" y="268" text-anchor="middle" fill="#086f73" font-size="15" font-weight="650">b = 1.6</text>
+<text x="210" y="288" text-anchor="middle" fill="#086f73" font-size="15" font-weight="400">SSE 14.4</text>
+<text x="337" y="268" text-anchor="middle" fill="#55438b" font-size="15" font-weight="650">b = 2.6</text>
+<text x="337" y="288" text-anchor="middle" fill="#55438b" font-size="15" font-weight="400">SSE 24.4</text>
+<text x="18" y="320" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Squared error across all slopes</text>
+<line x1="57.0000" y1="485.0000" x2="392.0000" y2="485.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="490" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">10</text>
+<line x1="57.0000" y1="435.0000" x2="392.0000" y2="435.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="440" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">20</text>
+<line x1="57.0000" y1="385.0000" x2="392.0000" y2="385.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="390" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">30</text>
+<line x1="57.0000" y1="335.0000" x2="392.0000" y2="335.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="340" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">40</text>
+<line x1="57.0000" y1="485.0000" x2="392.0000" y2="485.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="485.0000" x2="57.0000" y2="335.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<polyline points="57.00000,335.00000 59.09375,338.18000 61.18750,341.32000 63.28125,344.42000 65.37500,347.48000 67.46875,350.50000 69.56250,353.48000 71.65625,356.42000 73.75000,359.32000 75.84375,362.18000 77.93750,365.00000 80.03125,367.78000 82.12500,370.52000 84.21875,373.22000 86.31250,375.88000 88.40625,378.50000 90.50000,381.08000 92.59375,383.62000 94.68750,386.12000 96.78125,388.58000 98.87500,391.00000 100.96875,393.38000 103.06250,395.72000 105.15625,398.02000 107.25000,400.28000 109.34375,402.50000 111.43750,404.68000 113.53125,406.82000 115.62500,408.92000 117.71875,410.98000 119.81250,413.00000 121.90625,414.98000 124.00000,416.92000 126.09375,418.82000 128.18750,420.68000 130.28125,422.50000 132.37500,424.28000 134.46875,426.02000 136.56250,427.72000 138.65625,429.38000 140.75000,431.00000 142.84375,432.58000 144.93750,434.12000 147.03125,435.62000 149.12500,437.08000 151.21875,438.50000 153.31250,439.88000 155.40625,441.22000 157.50000,442.52000 159.59375,443.78000 161.68750,445.00000 163.78125,446.18000 165.87500,447.32000 167.96875,448.42000 170.06250,449.48000 172.15625,450.50000 174.25000,451.48000 176.34375,452.42000 178.43750,453.32000 180.53125,454.18000 182.62500,455.00000 184.71875,455.78000 186.81250,456.52000 188.90625,457.22000 191.00000,457.88000 193.09375,458.50000 195.18750,459.08000 197.28125,459.62000 199.37500,460.12000 201.46875,460.58000 203.56250,461.00000 205.65625,461.38000 207.75000,461.72000 209.84375,462.02000 211.93750,462.28000 214.03125,462.50000 216.12500,462.68000 218.21875,462.82000 220.31250,462.92000 222.40625,462.98000 224.50000,463.00000 226.59375,462.98000 228.68750,462.92000 230.78125,462.82000 232.87500,462.68000 234.96875,462.50000 237.06250,462.28000 239.15625,462.02000 241.25000,461.72000 243.34375,461.38000 245.43750,461.00000 247.53125,460.58000 249.62500,460.12000 251.71875,459.62000 253.81250,459.08000 255.90625,458.50000 258.00000,457.88000 260.09375,457.22000 262.18750,456.52000 264.28125,455.78000 266.37500,455.00000 268.46875,454.18000 270.56250,453.32000 272.65625,452.42000 274.75000,451.48000 276.84375,450.50000 278.93750,449.48000 281.03125,448.42000 283.12500,447.32000 285.21875,446.18000 287.31250,445.00000 289.40625,443.78000 291.50000,442.52000 293.59375,441.22000 295.68750,439.88000 297.78125,438.50000 299.87500,437.08000 301.96875,435.62000 304.06250,434.12000 306.15625,432.58000 308.25000,431.00000 310.34375,429.38000 312.43750,427.72000 314.53125,426.02000 316.62500,424.28000 318.71875,422.50000 320.81250,420.68000 322.90625,418.82000 325.00000,416.92000 327.09375,414.98000 329.18750,413.00000 331.28125,410.98000 333.37500,408.92000 335.46875,406.82000 337.56250,404.68000 339.65625,402.50000 341.75000,400.28000 343.84375,398.02000 345.93750,395.72000 348.03125,393.38000 350.12500,391.00000 352.21875,388.58000 354.31250,386.12000 356.40625,383.62000 358.50000,381.08000 360.59375,378.50000 362.68750,375.88000 364.78125,373.22000 366.87500,370.52000 368.96875,367.78000 371.06250,365.00000 373.15625,362.18000 375.25000,359.32000 377.34375,356.42000 379.43750,353.48000 381.53125,350.50000 383.62500,347.48000 385.71875,344.42000 387.81250,341.32000 389.90625,338.18000 392.00000,335.00000" fill="none" stroke="#21334b" stroke-width="2"/>
+<line x1="119.8125" y1="485.0000" x2="119.8125" y2="413.0000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="119.8125" cy="413.0000" r="5" fill="#ad492c"/>
+<text x="119.8125" y="509" text-anchor="middle" fill="#ad492c" font-size="15" font-weight="400">0.6</text>
+<line x1="224.5000" y1="485.0000" x2="224.5000" y2="463.0000" stroke="#086f73" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="224.5000" cy="463.0000" r="5" fill="#086f73"/>
+<text x="224.5" y="509" text-anchor="middle" fill="#086f73" font-size="15" font-weight="400">1.6</text>
+<line x1="329.1875" y1="485.0000" x2="329.1875" y2="413.0000" stroke="#55438b" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="329.1875" cy="413.0000" r="5" fill="#55438b"/>
+<text x="329.1875" y="509" text-anchor="middle" fill="#55438b" font-size="15" font-weight="400">2.6</text>
+<text x="224.5" y="435" text-anchor="middle" fill="#086f73" font-size="16" font-weight="650">Minimum SSE = 14.4</text>
+<text x="225" y="533" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Candidate slope b</text>
+</svg>

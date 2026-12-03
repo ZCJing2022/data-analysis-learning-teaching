@@ -1,55 +1,686 @@
 ---
 title: "Week 10 — Introduction to Regression"
+toc-depth: 2
+format:
+  html:
+    html-math-method: mathml
 ---
 
-## Overview
+# Overview
 
-*To be developed from the supplied lecture notes, tutorials, exercises, and readings.*
+Week 9 used Pearson's $r$ to summarize how two variables move together. This week we use that same pattern to estimate a response. If you know someone's score on $X$, what value of $Y$ would you predict? How far off are those predictions, and how much evidence does the sample give for using a line in the population?
 
-## Learning Objectives
+Sigal (2026a, slides 2–56) moves from correlation and its limitations to fitting a line, testing model fit, checking the data, and making predictions. Privitera (2018, Chapter 13, Sections 13.8–13.13) supports the regression calculations. Material from Privitera (2024, Chapter 16) is labeled textbook support or supplementary where it extends the lecture.
 
-*To be added.*
+# Learning Objectives
 
-## Key Concepts
+1. Interpret linear, rank-based, and binary correlations and explain why the scatterplot and study design matter.
+2. Choose a predictor and response, distinguish observed values from fitted values, and interpret slope and intercept in context.
+3. Explain least squares and calculate a regression line from raw scores or from $r$ and standard deviations.
+4. Partition response variability and interpret $R^2$, residual variation, and the residual standard error.
+5. Test overall fit and individual coefficients and distinguish the size of a fitted relationship from the evidence for a population relationship.
+6. Check linearity, spread, independence, and unusual observations, and explain the limits of interpolation, extrapolation, and causal interpretation.
 
-*To be added.*
+# Part I — From Correlation to Prediction
 
-## How the Concepts Fit Together
+## 1. What the Correlation Tells You
 
-*To be added.*
+A scatterplot starts with one point per pair of measurements. Pearson's $r$ describes the direction and strength of the straight-line pattern. It is symmetric in $X$ and $Y$, and unitless because the sample covariance $SP/(n-1)$ is divided by $s_xs_y$. Regression has a direction chosen to match the research question. Predicting job performance from a test score uses vertical prediction errors in job-performance units. Predicting the test score from performance uses a different line and a different error scale.
 
-## Important Terms
+The lecture's whiteboard recap compares $r=0$, $r=.10$, and a perfect line. Their squares are 0, .01, and 1. A small positive correlation can account for very little variability. The lecture's rough magnitude benchmarks are $|r|=.10$, $.30$, and $.50$ for small, medium, and large. They depend on context. For $r=.97$, the squared coefficient is $.9409$, or roughly 94%. The dinosaur-shaped data on slide 8 illustrate how a single number can hide visible structure.
 
-| Term | Plain-language explanation |
+- **Third variables and directionality.** The lecture reports $r=.947$ for two time series involving cheese consumption and deaths involving bedsheets. A shared trend over time can generate a striking association. The design must support a causal claim. Longitudinal data can help compare plausible orderings of events, and a well-controlled experiment with random assignment can strengthen causal inference.
+- **Range restriction.** The lecture's narrow subset has $r=.07$, compared with $.85$ for the wider sample. With little predictor variation, the pattern may be hard to see. The effect of restricting a sample depends on the selection and the shape of the relationship.
+- **Unusual observations.** Adding a low-$Y$, extreme-$X$ case in the lecture example changes $r$ from $.85$ to $.28$. A point placed differently could strengthen an association.
+- **Applications.** Correlations can inform test evaluation, theory development, and comparisons with experimental findings. The annotated slide 17 sketches a matrix of correlations. Read each cell as a relationship between a particular pair of measures, with self-correlations equal to one when a measure varies.
+
+## 2. Rank and Binary Correlations
+
+Spearman's $r_s$ is Pearson correlation on ranks. A steadily decreasing curve can preserve every pair's reversed order even if the distances between the raw values change substantially. In the lecture example, $(3,12)$, $(4,6)$, $(5,5)$, $(10,4)$, $(13,3)$ become $(1,5)$, $(2,4)$, $(3,3)$, $(4,2)$, $(5,1)$. Both rank means are 3. Thus $SP=-10$, $SS_X=SS_Y=10$, and $r_s=-10/\sqrt{10(10)}=-1$. The raw Pearson correlation is about $-.756$. The squared rank correlation of 1 refers to the ranks. A U-shaped relationship can escape a rank correlation because it changes direction.
+
+Rank the two variables separately from smallest to largest. For the lecture's sorted values $3,3,5,6,6,6,12$, assign $1.5,1.5,3,5,5,5,7$ by averaging the occupied ranks for each tie. For the lecture's two-sided test, compare $|r_s|$ with Appendix C.6 at sample size $n$ for $H_0:\rho_s=0$ versus $H_1:\rho_s\ne0$. In the five-pair example without ties, only two of the $5!=120$ possible rank orderings are perfect in either direction, giving an exact two-sided $p=2/120=.0167$ under random pairing.
+
+With one continuous variable and a binary variable coded 0 and 1, Pearson's computation gives the **point-biserial** correlation. It connects to the pooled independent-samples test through $r_{pb}^2=t^2/(t^2+df)$. With two binary variables it gives **phi**. The uncorrected Pearson chi-square gives $|\phi|=\sqrt{\chi^2/N}$ for a $2\times2$ table. The sign comes from the coding and the association in the table.
+
+# Part II — Fitting a Line
+
+## 3. What the model predicts
+
+Choose the predictor $X$ and outcome $Y$ before fitting. For example, a hiring study might use test score as $X$ and a later job performance rating as $Y$. A positive slope would mean a higher *predicted* rating for a higher test score. Common causes or selection effects may still help explain that pattern.
+
+The lecture starts with a rising cloud ($r=.891$, slides 21–26). One candidate line predicts too high throughout, another too low, and a third passes through the cloud at an unsuitable angle. Look at each vertical gap at its actual $x$ before deciding which line fits best.
+
+The population relationship is $Y_i=\beta_0+\beta_1X_i+\epsilon_i$. The first two terms give the population mean response at $X_i$ when $E(\epsilon_i\mid X_i)=0$. We estimate them in a sample with the intercept $a$ and slope $b$. The fitted line is $\hat y_i=a+bx_i$, and the observed residual is $e_i=y_i-\hat y_i$. The population error $\epsilon_i$ is measured from the unknown population line.
+
+- **Slope $b$** is the change in fitted $Y$ for one more unit of $X$, expressed in response units per predictor unit. For $\hat y=7-3x$, the line drops three units in fitted $Y$ per unit of $X$. At $x=3$ the fitted value is $-2$, as shown in the annotated lecture.
+- **Intercept $a$** is the fitted value at $x=0$. The algebra gives an intercept even when a predictor value of zero is outside the data range or has little practical meaning.
+- At **zero slope**, the fitted line is horizontal at $\bar y$. This says the straight line offers no sample improvement over the mean. The scatterplot can still show a curved relationship.
+
+## 4. Least squares and the two slope formulas
+
+A positive residual means the line predicted too low. A negative residual means it predicted too high. Adding signed residuals lets large errors cancel. Squaring each residual before adding makes both signs count and gives larger errors more weight. Ordinary least squares (OLS) chooses $a$ and $b$ that minimize $\sum_i e_i^2$ across candidate straight lines. These are vertical distances because we are predicting $Y$ at a given $X$.
+
+Write $SP=\sum_i(x_i-\bar x)(y_i-\bar y)$ and $SS_X=\sum_i(x_i-\bar x)^2$. Then
+
+$$
+b=\frac{SP}{SS_X}=r\frac{s_y}{s_x},\qquad a=\bar y-b\bar x .
+$$
+
+The first expression compares co-variation with predictor variation. The second converts the dimensionless $r$ into the original units of the slope. In standardized units the intercept is 0 and the slope is $r$, so $\widehat z_y=r z_x$. For $|r|<1$, a prediction lies closer to the response mean in standardized units than the predictor lies to its own mean. This connects to regression toward the mean in Week 9. The formulas require variation in $X$, and the formula involving $r$ also requires variation in $Y$.
+
+The intercept puts $(\bar x,\bar y)$ on the line. With an intercept, the OLS residuals sum to zero and their cross-product with $X$ also sums to zero. Those properties underlie the variance decomposition in Part III.
+
+## 5. Worked lecture example — Fit and draw the line
+
+Slides 38–39 give these illustrative observations without measurement units. They are a separate dataset from the Spearman example.
+
+::: {.table-responsive role="region" tabindex="0" aria-label="Lecture coefficient calculation"}
+| Case | $x$ | $y$ | $x-\bar x$ | $y-\bar y$ | Product | $(x-\bar x)^2$ |
+|---|---:|---:|---:|---:|---:|---:|
+| Lulu | 7 | 11 | 2 | 5 | 10 | 4 |
+| Mya | 4 | 3 | −1 | −3 | 3 | 1 |
+| Hogarth | 6 | 5 | 1 | −1 | −1 | 1 |
+| Tiki | 3 | 4 | −2 | −2 | 4 | 4 |
+| Mouchie | 5 | 7 | 0 | 1 | 0 | 0 |
+| | | | | **Sum** | **16** | **10** |
+:::
+
+Here $\bar x=5$ and $\bar y=6$. The slope is $16/10=1.6$, and the intercept is $6-1.6(5)=-2$. The equation is $\hat y=-2+1.6x$. To draw it, evaluate at two $x$ values, for example $(3,2.8)$ and $(7,9.2)$. Use *fitted* coordinates for the line. The observed points at those values are $(3,4)$ and $(7,11)$.
+
+![Three plots of the lecture observations. The first shows the point cloud, the second compares shifted and flat candidate lines, and the third draws the fitted line and each vertical residual.](figures/week10/fit.svg){#fig-w10-fit fig-alt="Five lecture observations are shown with candidate lines and then the least-squares line. A dashed horizontal line marks the mean of 6. Residuals run vertically to the fit."}
+
+In @fig-w10-fit, the fitted line passes through the mean pair $(5,6)$. Moving it up or down by two units would add $5(2^2)=20$ to the residual sum of squares because the original residuals sum to zero. Predicting $\bar y$ for everyone gives a residual sum of squares of 40. The OLS fit reduces that total to 14.4.
+
+For a fixed candidate slope $b$, the intercept that minimizes the squared error is $a=\bar y-b\bar x=6-5b$. We can therefore compare lines through $(5,6)$ and still solve the full OLS problem with an intercept. In @fig-w10-minimum, slopes $.6$ and $2.6$ give the same squared error of $24.4$. They lie one slope unit on either side of the minimum. For these data, the residual sum of squares along the candidate family is $14.4+10(b-1.6)^2$. The squared term is smallest at $b=1.6$, so the full fit has residual sum of squares $14.4$.
+
+![Three candidate lines share the sample centroid. Below them, a plot of squared error by slope shows the lowest point at slope 1.6 and squared error 14.4.](figures/week10/least-squares.svg){#fig-w10-minimum fig-alt="All three candidate lines pass through (5,6). Slopes .6 and 2.6 both give residual sum of squares 24.4. The parabola reaches its minimum of 14.4 at slope 1.6."}
+
+# Part III — Where the Variation Goes
+
+## 6. From the mean-only prediction to the fitted prediction
+
+Week 8 ANOVA divided total variation into a part attributed to group differences and a within-group part. Here the baseline also predicts $\bar y$ for everyone. The fitted line moves the prediction away from $\bar y$ at each $x$. Any remaining vertical gap is the residual. A two-group pooled $t$ test can be represented by a regression on a 0/1 group indicator, and one-way ANOVA can use indicators for multiple groups.
+
+::: {.table-responsive role="region" tabindex="0" aria-label="Lecture fitted values and residuals"}
+| Case | Observed $y$ | Fitted $\hat y$ | $y-\bar y$ | $\hat y-\bar y$ | $e=y-\hat y$ |
+|---|---:|---:|---:|---:|---:|
+| Lulu | 11 | 9.2 | 5 | 3.2 | 1.8 |
+| Mya | 3 | 4.4 | −3 | −1.6 | −1.4 |
+| Hogarth | 5 | 7.6 | −1 | 1.6 | −2.6 |
+| Tiki | 4 | 2.8 | −2 | −3.2 | 1.2 |
+| Mouchie | 7 | 6.0 | 1 | 0.0 | 1.0 |
+| **Sum of squared deviations** | | | **40.0** | **25.6** | **14.4** |
+:::
+
+For each observation, $y_i-\bar y=(\hat y_i-\bar y)+e_i$. When we square and sum, the cross-term vanishes because $e_i$ sums to zero and is orthogonal to $X$. This gives the OLS identity (with an intercept)
+
+$$
+SS_{\mathrm{total}}=SS_{\mathrm{reg}}+SS_{\mathrm{res}},
+\qquad 40=25.6+14.4 .
+$$
+
+![For Lulu, the fitted value is 3.2 units above the mean and the observation is 1.8 units above the fit. The overall sum of squares divides into 25.6 fitted and 14.4 residual.](figures/week10/variation.svg){#fig-w10-variation fig-alt="The upper strip marks Lulu's mean, fitted and observed values at 6, 9.2 and 11. The lower bar splits 40 into 25.6 fitted and 14.4 residual."}
+
+The upper strip of @fig-w10-variation decomposes one **signed deviation**. The lower panel partitions **sums of squared deviations** across the sample. Individual squared deviations generally do not add the way the three sample sums do.
+
+## 7. The model test
+
+For one predictor, test $H_0:\beta_1=0$ against $H_1:\beta_1\ne0$. The numerator mean square measures fitted variation per predictor degree of freedom. The denominator measures residual variation per remaining degree of freedom. With $k$ predictors and an intercept, $df_{\mathrm{reg}}=k$, $df_{\mathrm{res}}=n-k-1$, and $df_{\mathrm{total}}=n-1$. The test uses the upper tail of $F$ because large ratios indicate departures from the null in either slope direction.
+
+::: {.table-responsive role="region" tabindex="0" aria-label="Regression analysis of variance"}
+| Source | $SS$ | $df$ | $MS$ | $F$ |
+|---|---:|---:|---:|---:|
+| Regression | 25.60 | 1 | 25.60 | 5.33 |
+| Residual | 14.40 | 3 | 4.80 | |
+| Total | 40.00 | 4 | | |
+:::
+
+At $\alpha=.05$, the lecture uses Appendix C.3: $F_{\mathrm{crit}}(1,3)=10.13$. Because $5.33<10.13$, fail to reject $H_0$. The exact upper-tail probability is $p=.104$. A positive fitted slope and a sizeable sample $R^2$ can coexist with inconclusive evidence when the estimate comes from only five observations. This decision leaves the population slope uncertain.
+
+![The upper tail beyond 5.33 includes both shaded colors, while the rejection region begins farther right at 10.13.](figures/week10/regression-f.svg){#fig-w10-f fig-alt="Under F with 1 and 3 degrees of freedom, the full upper tail from 5.33 has area .1041. Its rust-colored subset from 10.13 is the .05 rejection region. Both tails continue beyond the display."}
+
+In @fig-w10-f the observed statistic starts the full shaded tail. The critical value starts the rust-colored subset that defines rejection at $\alpha=.05$. Although the line accounts for 64% of the sample variation, the denominator of $F$ estimates residual variance from just three degrees of freedom. Under the zero-slope model, a ratio at least this large still occurs with probability about .104.
+
+## 8. Tests and uncertainty for individual coefficients
+
+**Textbook support (Privitera, 2024, Sections 16.4–16.7).** The residual standard error $s_e=\sqrt{MS_{\mathrm{res}}}$ is a scale for the unexplained scatter in $Y$ units. Here $s_e=\sqrt{4.8}=2.191$. It measures a different kind of variability from the standard errors of the fitted coefficients.
+
+$$
+SE(b)=\frac{s_e}{\sqrt{SS_X}},\qquad
+SE(a)=s_e\sqrt{\frac1n+\frac{\bar x^2}{SS_X}} .
+$$
+
+For a zero null, divide each estimate by its own standard error and use a $t$ reference distribution with $n-2$ degrees of freedom. Here $SE(b)=.693$, so $t(3)=1.6/.693=2.31$, $p=.104$ (two-sided). For the intercept $SE(a)=3.600$, so $t(3)=-2/3.6=-.56$, $p=.617$ (two-sided). The intercept test concerns the mean at $x=0$, outside this sample's $X$ range. In this one-predictor fit, the two-sided slope test and the upper-tail model test agree because $F=t_b^2$. The intercept test answers a separate question.
+
+**Assigned reading worked example — The eight-patient version.** Privitera (2018, Example 13.2, pp. 752–762) uses $(9,0)$, $(5,3)$, $(8,2)$, $(2,5)$, $(6,3)$, $(3,4)$, $(5,2)$, $(4,3)$. The mean pair is $(5.25,2.75)$, with $SP=-22.5$ and $SS_X=39.5$. So $b=-22.5/39.5\approx-.56962$ and $a=2.75-b(5.25)\approx5.74051$. Four sessions predict about 3.462 symptoms. Using full precision, $SS_{\mathrm{total}}=15.5$, $SS_{\mathrm{reg}}=12.8165$, and $SS_{\mathrm{res}}=2.6835$. The model gives $F(1,6)=28.66$, $p=.002$, $R^2=.827$, and $s_e=.669$. The printed $F=28.83$ differs slightly after rounding intermediate quantities. Both values exceed 5.99 at $\alpha=.05$.
+
+**Supplementary textbook example — The ten-patient version.** Privitera (2024, Example 16.3, pp. 668–683) uses hypothetical $(\text{sessions},\text{symptoms})$ pairs $(8,0)$, $(4,4)$, $(8,2)$, $(2,5)$, $(6,3)$, $(3,6)$, $(5,2)$, $(3,3)$, $(4,3)$, $(4,4)$. With $\bar x=4.7$, $\bar y=3.2$, $SP=-25.4$, and $SS_X=38.1$, the fitted line has $b=-2/3$ and $a=19/3$. Four sessions give a prediction of $11/3\approx3.67$ symptoms. Repeated $x$ values get the same prediction even when observed symptoms differ. Each additional session corresponds to about two-thirds of one fewer fitted symptom. Using full precision, $SS_{\mathrm{reg}}=16.933$, $SS_{\mathrm{res}}=8.667$, and $s_e=1.041$. The result is $F(1,8)=15.63$, $p=.004$, $R^2=.661$. Whether attendance causes changes depends on the design.
+
+# Part IV — Check the Model and Use It Carefully
+
+## 9. Form, spread, and unusual observations
+
+The lecture's anxiety and exam-score plot peaks at moderate anxiety. A horizontal or shallow line can hide that structure. Start with the scatterplot, then plot $e_i$ against $\hat y_i$ (or against $x_i$ in simple regression). Positive residuals above zero indicate underprediction. A curved run of residuals suggests a missing shape, and a fan of residuals suggests the error spread changes with the predictor.
+
+**Textbook support for classical inference.** The usual $t$ and $F$ procedures assume that the conditional mean is linear, errors are independent, and error variance is constant. Normally distributed errors at each $X$ support exact small-sample reference tests under these assumptions. A residual Q–Q plot can help assess strong departures from normality, though five points give little diagnostic information. Neither a normal-looking predictor nor a normal-looking marginal response guarantees these conditions. Use study design to assess independence. Repeated measurements on a person can share errors. A regression can be fit algebraically even if its standard inferential assumptions are questionable.
+
+- A **univariate outlier** is unusual on one variable considered alone.
+- A **regression outlier** has a large vertical residual relative to the fitted scatter.
+- A point with an unusual predictor value has **high leverage**. A point is **influential** when including or excluding it changes the fit materially. An extreme predictor with a substantial departure from the original line deserves attention. A leverage point close to the existing line can leave that line almost unchanged.
+
+The lecture holds the original complaints-versus-raises plot fixed while adding one case at a time (slides 46–49). The added $(30,90)$ point substantially flattens the original positive line. The added $(65,100)$ point is well above the pattern near the middle of $X$, and shifts the line slightly upward. The added $(20,40)$ point is far to the left but close to the original trend and barely changes it. Check any unusual measurement against the record, then assess how the fit responds with and without it. A change in statistical significance alone gives no reason to drop a case.
+
+![Synthetic teaching examples show an inverted-U residual pattern, a fanning spread, and three individual additions to a baseline line.](figures/week10/diagnostics.svg){#fig-w10-diagnostics fig-alt="Synthetic residual plots show curvature and a fan. Separate refits contrast a distant off-line point, a central off-line point, and a distant on-line point."}
+
+## 10. Effect size and prediction
+
+With an intercept and a response that varies, the coefficient of determination compares the OLS fit with the mean-only prediction.
+
+$$
+R^2=\frac{SS_{\mathrm{reg}}}{SS_{\mathrm{total}}}
+   =1-\frac{SS_{\mathrm{res}}}{SS_{\mathrm{total}}}
+   =1-\frac{14.4}{40}=.64 .
+$$
+
+For this OLS fit with an intercept, the line accounts for 64% of the variability in $Y$ about its mean, leaving 36% in the residuals. For simple OLS with an intercept and nonconstant $X$ and $Y$, $R^2=r^2$. The lecture uses $r^2$ for this case. To recover the signed $r$, use the slope sign and magnitude $\sqrt{R^2}$. Here $r=+.80$.
+
+Jamie's $x=7$ gives $\hat y=-2+1.6(7)=9.2$. That is a prediction at the upper edge of the observed range $[3,7]$. An $x$ between 3 and 7 is interpolation. Even at an observed $x$, different people can have different outcomes. Mya's $x=4$ gives $\hat y=4.4$ while her observed score is 3, with $e=-1.4$. At $x=22$, the equation yields $33.2$. This is extrapolation far beyond the sample. The lecture's example tracking the word “sustainable” over time makes the same point. Extending a short trend far enough can yield an impossible frequency.
+
+**Supplementary textbook extension — Prediction uncertainty.** A fitted value estimates a mean response at that $x$. An interval for one future response is wider than the corresponding interval for the mean because it also allows for individual scatter. In @fig-w10-intervals the curves are pointwise 95% intervals under the classical model with a linear mean, independent normal errors, and constant error variance. With $n-2=3$ degrees of freedom, the multiplier is $t_{.975,3}\approx3.182$. For $h(x)=1/n+(x-\bar x)^2/SS_X$, the mean interval uses the standard error $s_e\sqrt{h(x)}$, and the individual interval uses $s_e\sqrt{1+h(x)}$. Both intervals widen as $x$ moves away from $\bar x$. At $x=5$ the fitted mean is $6.00$, the mean interval is $[2.88,9.12]$, and the individual interval is $[-1.64,13.64]$. The negative lower endpoint follows from the model's allowance for continuous errors. Check the measurement scale before interpreting such a value. These interval calculations extend the lecture.
+
+![The fitted line is surrounded by a narrower confidence band for the mean and a wider prediction band for a new observation.](figures/week10/regression-intervals.svg){#fig-w10-intervals fig-alt="Across predictor values 3 to 7, the wider prediction band encloses the confidence band. At x of 5 the fitted mean is 6, its interval is 2.88 to 9.12, and the individual prediction interval is minus 1.64 to 13.64."}
+
+Both intervals depend on the model and sample being applicable to the new case. Even perfect in-sample fit gives limited assurance for extrapolation.
+
+# Part V — Worksheet, Integration, and Practice
+
+## 11. Lecture 10 Worksheet Walkthrough
+
+The six checks below follow the supplied lecture worksheet (Sigal, 2026b).
+
+1. **Read off the coefficients.** In $\hat y=-3x+7$, the slope is $-3$ and the intercept is 7. The intercept is the constant even when written last.
+2. **Substitute predictor values.** For $\hat y=-7+2x$ and $x=1,3,5,10$, the predictions are $-5,-1,3,13$. Each extra predictor unit adds 2 to the prediction.
+3. **Check the direction.** The worksheet statement is false. A negative slope runs from upper left to lower right as $X$ increases.
+4. **Fit three points.** Plot $(1,4)$, $(3,9)$, $(5,8)$. The means are 3 and 7. With $X$ deviations $(-2,0,2)$ and $Y$ deviations $(-3,2,1)$, $SP=8$ and $SS_X=8$. Thus $b=1$, $a=7-1(3)=4$, and $\hat y=4+x$. Draw it through the fitted coordinates $(1,5)$ and $(5,9)$. The residuals are $-1,2,-1$.
+5. **Fit ten pairs.** Keep the worksheet order when pairing the scores.
+
+   The $(x,y)$ pairs are $(13,8)$, $(14,8)$, $(9,7)$, $(5,7)$, $(19,12)$, $(14,9)$, $(10,10)$, $(19,9)$, $(7,8)$, $(13,11)$.
+
+   The means are $\bar x=12.3$ and $\bar y=8.9$. For the first pair the product of deviations is $(.7)(-.9)=-.63$ and the squared $X$ deviation is $.49$. Summing down the complete set gives $SP=43.3$ and $SS_X=194.1$. Therefore $b=43.3/194.1\approx.22308$ and $a=8.9-b(12.3)\approx6.15611$. The line is $\hat y\approx6.15611+.22308x$.
+
+6. **Extend the idea.** Multiple linear regression predicts one outcome using two or more predictors, for example $\hat y=a+b_1x_1+b_2x_2$. Each slope describes the change in fitted response for an increase in its predictor while holding the other predictor fixed. The least-squares idea still applies. This is the lecture's bridge to Week 11. Multiple-regression calculations from Privitera (2024, Sections 16.8–16.13) are supplementary for this guide.
+
+![Worksheet 4 scatterplot showing the points at x values 1, 3 and 5 and the fitted line with slope one.](figures/week10/worksheet.svg){#fig-w10-worksheet fig-alt="Worksheet 4 points are (1,4), (3,9), and (5,8). Their vertical residuals from the line y-hat equals 4 plus x are minus 1, 2, and minus 1."}
+
+Use @fig-w10-worksheet to check the signs and relative sizes of the residuals.
+
+## 12. Lecture-assigned textbook exercises
+
+Use Privitera (2018), Chapter 13, Exercises **21, 23, 31, 32, and 36**. The lecture lists pp. 453–458. In the supplied copy these questions appear on printed pp. 778, 779, 781, 782, and 783 (PDF pp. 81, 82, 84, 85, and 86). Exercise numbers resolve the pagination difference. Try each from your copy before opening the checks.
+
+::: {.callout-tip collapse="true" title="Checks for Exercises 21, 23, 31, 32, and 36"}
+**21.** Evaluating $2+1.3x$ at $0,2,4,8$ gives $2,4.6,7.2,12.4$.
+
+**23.** The supplied forest-bathing table contains five pairs while the prose says eight patients. Using the five printed pairs only, $\bar x=22.6$, $\bar y=21.4$, $SP=95.8$, and $SS_X=263.2$. The fitted line is $\hat y\approx13.1740+.363982x$. At 20 minutes the prediction is about $20.45$ mood-change units. This is conditional on the printed rows.
+
+**31.** For the four light-intensity and time-to-sleep observations, $b\approx.67652$ minutes per watt and $a\approx10.56522$ minutes. With a .05 check, $SS_{\mathrm{total}}=386.750$, $SS_{\mathrm{reg}}=328.959$, and $SS_{\mathrm{res}}=57.791$. Dividing the regression and residual sums by 1 and 2 gives $F(1,2)=11.38$, $p=.078$. The observed $F$ falls below the critical value of 18.51. Fail to reject the zero-slope null. The positive sample pattern ($R^2\approx.851$) and the test decision describe different features of the result.
+
+**32.** In the research results summarized by the textbook, higher math achievement tends to accompany higher math self-concept ($r=.61$). Higher verbal achievement likewise tends to accompany higher verbal self-concept ($r=.49$). The math association is larger in this summary. A formal test of their difference would require more information.
+
+**36.** The fitted slope $1.01$ is positive, so the simple-regression correlation is positive. At 40 scale points the expected liking score is $4.71+1.01(40)=45.11$.
+:::
+
+The lecture also suggests **Guess the Correlation!** Estimate direction before strength. Check the dispersion around a straight trend, since changing axis units can change apparent steepness.
+
+## 13. Formula map and common mistakes
+
+::: {.table-responsive role="region" tabindex="0" aria-label="Regression formulas"}
+| Task | Formula or decision |
 |---|---|
-| *To be added* | |
+| Fit the line | $SP=\sum(x_i-\bar x)(y_i-\bar y)$, $SS_X=\sum(x_i-\bar x)^2$, $b=SP/SS_X=r(s_y/s_x)$, $a=\bar y-b\bar x$ |
+| Predict and check an observation | $\hat y_i=a+bx_i$, $e_i=y_i-\hat y_i$ |
+| Compare with the mean | $SS_{\mathrm{total}}=\sum(y_i-\bar y)^2$, $SS_{\mathrm{reg}}=\sum(\hat y_i-\bar y)^2$, $SS_{\mathrm{res}}=\sum e_i^2$ |
+| Measure fit with an intercept and varying $Y$ | $R^2=SS_{\mathrm{reg}}/SS_{\mathrm{total}}=1-SS_{\mathrm{res}}/SS_{\mathrm{total}}$ |
+| Test fit | $F=(SS_{\mathrm{reg}}/k)/(SS_{\mathrm{res}}/(n-k-1))$, using upper-tail critical values |
+| Test one coefficient in simple regression | Estimate divided by its coefficient SE, using $df=n-2$ |
+| Describe error scale | $s_e=\sqrt{SS_{\mathrm{res}}/(n-k-1)}$ |
+:::
 
-## Worked Examples
+Use the sign of $y-\hat y$ when deciding whether the model over- or underpredicts. Compute $R^2$ relative to the total around $\bar y$, and compute the $F$ ratio from mean squares. Retain full precision until the last line. Interpret a slope in its original units and a fitted $R^2$ as a proportion of **sample variability**, rather than a proportion of accurate predictions. In a report give the fitted direction and units, effect size, test statistic and degrees of freedom, $p$ value, and any limitation of design or range that affects interpretation.
 
-*To be added.*
+## 14. Optional software verification
 
-## Common Misunderstandings
+```r
+x <- c(7, 4, 6, 3, 5)
+y <- c(11, 3, 5, 4, 7)
+fit <- lm(y ~ x)
+coef(fit)
+cbind(x, y, fitted = fitted(fit), residual = residuals(fit))
+anova(fit)
+summary(fit)
+qf(.95, df1 = 1, df2 = 3)
+predict(fit, newdata = data.frame(x = 7))
+plot(fitted(fit), residuals(fit), xlab = "Fitted Y", ylab = "Residual")
+abline(h = 0, lty = 2)
+```
 
-*To be added.*
+The ANOVA line for `x` is the overall model test here. In the coefficient table, `x` and `(Intercept)` have separate $t$ tests.
 
-## Tutorial Preparation
+## Assignment-Style Practice
 
-*To be added.*
+The questions and numerical inputs below are original, constructed teaching examples.
 
-## Practice Questions
+### Question 1 — Predictor and response
 
-### Conceptual Questions
+A researcher records daily practice minutes and a later attention-test score. Which model setup answers whether minutes help estimate scores?
 
-*To be added.*
+- A. Attention score as $X$, practice minutes as $Y$
+- B. Practice minutes as $X$, attention score as $Y$
+- C. Practice minutes as both $X$ and $Y$
+- D. The within-person difference between minutes and score as $Y$
 
-### Applied Questions
+::: {.callout-tip collapse="true" title="Answer"}
+B. Practice minutes as $X$, attention score as $Y$
+:::
 
-*To be added.*
+::: {.callout-note collapse="true" title="Explanation"}
+The known input is time spent practicing. The score is the quantity to estimate, so vertical errors are measured in score points.
+:::
 
-## What You Should Be Able to Explain
+### Question 2 — Zero slope and form
 
-*To be added.*
+A scatterplot forms a symmetric inverted U and the fitted slope is zero. What follows?
 
-## Reading
+- A. Any relationship must be negligible.
+- B. Every residual must be zero.
+- C. Spearman's correlation must be perfect.
+- D. A straight line predicts the sample mean at all $x$ values.
 
-Privitera (2018), Chapter 13
+::: {.callout-tip collapse="true" title="Answer"}
+D. A straight line predicts the sample mean at all $x$ values.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The rise on one side can cancel the fall on the other in the cross-products. The zero slope describes the fitted straight line, while the scatterplot shows a relationship that changes direction.
+:::
+
+### Question 3 — Slope from summaries
+
+If $r=.60$, $s_x=3$ hours, and $s_y=12$ points, what is $b$?
+
+- A. 2.4 points per hour
+- B. .15 points per hour
+- C. 7.2 points per hour
+- D. .60 points per hour
+
+::: {.callout-tip collapse="true" title="Answer"}
+A. 2.4 points per hour
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Multiply the unitless $r$ by the ratio of response to predictor SD, $.60(12/3)=2.4$. Reversing the ratio gives .15 with the wrong units for this prediction.
+:::
+
+### Question 4 — Residual direction
+
+An observed score is 14 at $x=4$, and $\hat y=4+3x$. What is the residual?
+
+- A. $+2$
+- B. $+16$
+- C. $-2$
+- D. $-10$
+
+::: {.callout-tip collapse="true" title="Answer"}
+C. $-2$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The fitted value is 16. The residual is observed minus fitted, $14-16=-2$, so the model overpredicts.
+:::
+
+### Question 5 — Least-squares criterion
+
+A candidate line has residuals $-2,2,-2,2$. What quantity does OLS compare against the same quantity for other lines?
+
+- A. 0 signed units
+- B. 16 squared units
+- C. 8 absolute units
+- D. 4 squared units
+
+::: {.callout-tip collapse="true" title="Answer"}
+B. 16 squared units
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The OLS criterion adds four squared residuals of 4 each. Signed cancellation to zero says nothing about the overall size of misses.
+:::
+
+### Question 6 — Intercept in context
+
+The data cover ages 18–29. A fitted model of reaction time on age has intercept 240 ms. What does it represent?
+
+- A. Mean reaction time across ages 18–29
+- B. Predicted change over the first year in the data
+- C. Observed reaction time of the youngest participant
+- D. The line's value at age zero
+
+::: {.callout-tip collapse="true" title="Answer"}
+D. The line's value at age zero
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The intercept is evaluated at zero. Age zero is outside the observed range, which limits its interpretation as a substantive prediction.
+:::
+
+### Question 7 — One point's two deviations
+
+Which expression represents the model-accounted part of a case's deviation from $\bar y$?
+
+- A. $\hat y_i-\bar y$
+- B. $y_i-\hat y_i$
+- C. $y_i-\bar y$
+- D. $x_i-\bar x$
+
+::: {.callout-tip collapse="true" title="Answer"}
+A. $\hat y_i-\bar y$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The model moves the prediction from the mean baseline to the fitted value. The residual is the remaining move to the observation.
+:::
+
+### Question 8 — Coefficient of determination
+
+A simple regression with an intercept has $SS_{\mathrm{total}}=50$ and $SS_{\mathrm{res}}=18$. What does the line account for?
+
+- A. 36% of variability in $Y$
+- B. 32% of variability in $Y$
+- C. 64% of variability in $Y$
+- D. 82% of variability in $Y$
+
+::: {.callout-tip collapse="true" title="Answer"}
+C. 64% of variability in $Y$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The reduction relative to the mean baseline is $(50-18)/50=.64$. The 36% figure is the residual share.
+:::
+
+### Question 9 — Model test tails
+
+Why does the usual omnibus regression test use the upper tail of $F$ when the slope alternative is two-sided?
+
+- A. Only positive slopes contribute to the fitted sum of squares.
+- B. Residuals used in $F$ are all positive.
+- C. A flat line always makes $MS_{\mathrm{res}}$ zero.
+- D. Large fitted variation increases the ratio for slopes in either direction.
+
+::: {.callout-tip collapse="true" title="Answer"}
+D. Large fitted variation increases the ratio for slopes in either direction.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Squared deviations of fitted values from the mean enter the numerator, so either slope direction can yield a large $F$. Its magnitude alone cannot indicate slope direction.
+:::
+
+### Question 10 — Influence and leverage
+
+A new case sits far to the right of all others and exactly on the original fitted line. What should you expect when adding it to an OLS model with an intercept?
+
+- A. The original line still minimizes the squared error.
+- B. The new slope must become much steeper.
+- C. Its large $X$ value implies a large residual.
+- D. The residual sum of squares must rise.
+
+::: {.callout-tip collapse="true" title="Answer"}
+A. The original line still minimizes the squared error.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The old line attains its original minimum on the old cases and zero loss for the new point. A different line cannot improve either component. The added case can still affect quantities such as coefficient uncertainty.
+:::
+
+### Question 11 — Error assumptions
+
+A residual plot shows increasing vertical spread with fitted values around an otherwise flat center. Which assumption is most directly in doubt?
+
+- A. Independence by design
+- B. Constant error variance
+- C. Zero mean of fitted values
+- D. Normal distribution of the predictor
+
+::: {.callout-tip collapse="true" title="Answer"}
+B. Constant error variance
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The fan shows changing residual spread. Independence depends on how observations arise, and a classical simple regression does not require a normal predictor distribution.
+:::
+
+### Question 12 — Ranking ties
+
+The sorted values are $2,4,4,9$. Which ranks go into a Spearman calculation?
+
+- A. $1,2,3,4$
+- B. $1,2,2,3$
+- C. $1,2.5,2.5,4$
+- D. $1,3,3,4$
+
+::: {.callout-tip collapse="true" title="Answer"}
+C. $1,2.5,2.5,4$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The repeated values occupy positions 2 and 3, so both get their average. The 9 stays in the fourth position.
+:::
+
+### Question 13 — Error scale
+
+A model has residual sum of squares 24 and six residual degrees of freedom. What is its residual standard error?
+
+- A. 2 response units
+- B. 4 response units
+- C. 4 squared response units
+- D. $\sqrt{24}$ response units
+
+::: {.callout-tip collapse="true" title="Answer"}
+A. 2 response units
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The residual mean square is $24/6=4$ squared units. The square root returns 2 in response units. This describes scatter around the line.
+:::
+
+### Question 14 — Slope test and overall test
+
+For a one-predictor model with an intercept, the slope test gives $t=-3$ for a zero null. What is the corresponding $F$?
+
+- A. $-3$
+- B. $3$
+- C. $-9$
+- D. $9$
+
+::: {.callout-tip collapse="true" title="Answer"}
+D. $9$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The one numerator degree of freedom makes the omnibus statistic $t_b^2=9$. The negative direction is retained in the slope estimate and its $t$ statistic.
+:::
+
+### Question 15 — Choice of correlation
+
+Which coefficient describes the Pearson relationship between two variables each coded 0 or 1?
+
+- A. Spearman's coefficient by definition
+- B. Phi
+- C. Point-biserial in the usual terminology
+- D. The residual standard error
+
+::: {.callout-tip collapse="true" title="Answer"}
+B. Phi
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Phi names Pearson's calculation when both variables are binary. The usual point-biserial case has one binary variable and one continuous variable.
+:::
+
+### Question 16 — Interpretation and study design
+
+Students choose whether to use a study app. A positive slope relates minutes on the app to quiz scores. What does the study support?
+
+- A. The app caused the increase in scores.
+- B. The $F$ test rules out pre-existing differences.
+- C. More minutes predict higher fitted scores in the sample, and prior motivation could contribute.
+- D. Reverse direction is ruled out whenever the quiz is taken later.
+
+::: {.callout-tip collapse="true" title="Answer"}
+C. More minutes predict higher fitted scores in the sample, and prior motivation could contribute.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The fitted association can be real in the sample while motivation or another difference explains part of it. Temporal order does not by itself handle self-selection.
+:::
+
+### Question 17 — Compare a correlation and a residual
+
+An observational survey reports $r=.87$ between weekly practice hours and task score. One participant scored 9 when the fitted line predicted 7. Compute $R^2$ for simple OLS with an intercept and the participant's residual. Interpret each.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$R^2=.7569$ and $e=+2$ score points.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Square the correlation for the sample fraction of response variation accounted for by the fitted line, about 75.7%. Subtract 7 from 9 for the individual's vertical gap. The model underpredicted this case by 2 points. The survey design leaves causal explanations open.
+:::
+
+### Question 18 — Fit a line and check its errors
+
+For synthetic pairs $(1,2)$, $(2,4)$, $(3,3)$, $(4,7)$, find the OLS line, the prediction and residual at $x=3$, and $SS_{\mathrm{res}}$.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$\hat y=.5+1.4x$. At $x=3$, $\hat y=4.7$ and $e=-1.7$. The residual sum of squares is 4.2.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The means are 2.5 and 4. Centering gives $SP=7$ and $SS_X=5$, so $b=1.4$ and $a=4-1.4(2.5)=.5$. The predicted values are $1.9,3.3,4.7,6.1$. Squaring and summing residuals $.1,.7,-1.7,.9$ gives $.01+.49+2.89+.81=4.20$.
+:::
+
+### Question 19 — Recover the line from summaries
+
+Suppose $\bar x=8$ hours, $\bar y=30$ points, $s_x=2$ hours, $s_y=10$ points, and $r=-.45$. Calculate and interpret the fitted coefficients.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$\hat y=48-2.25x$. The model predicts 2.25 fewer points per additional hour, and it predicts 48 points at zero hours.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Convert the standardized association into points per hour with $-.45(10/2)=-2.25$. To go from the mean pair $(8,30)$ to $x=0$, move eight hours left, increasing the fitted score by 18 points. Whether 48 has a practical interpretation depends on the actual range and setting.
+:::
+
+### Question 20 — Change the predictor's units
+
+One regression predicts score points from time in hours with slope $-2.25$ points per hour. How does converting hours to minutes change the coefficient, the prediction at 60 minutes, and $r$?
+
+::: {.callout-tip collapse="true" title="Answer"}
+The slope is $-.0375$ points per minute. The prediction at 60 minutes is the same as the old prediction at one hour, and $r$ is unchanged.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+One minute is $1/60$ of an hour, so multiply the old slope by $1/60$. Sixty minutes gives a change of $-.0375(60)=-2.25$ from the same intercept. The positive rescaling of $X$ cancels in standardization.
+:::
+
+### Question 21 — Complete and interpret the model test
+
+A simple model with an intercept uses eight independent observations and has $SS_{\mathrm{total}}=42$ and $SS_{\mathrm{res}}=12$. Assume the classical inference conditions hold. State the hypotheses, find $F$ and its degrees of freedom, decide at $\alpha=.05$, and interpret $R^2$.
+
+::: {.callout-tip collapse="true" title="Answer"}
+Test $H_0:\beta_1=0$ against $H_1:\beta_1\ne0$. $F(1,6)=15.00$, $p=.0082$. Reject $H_0$. The model accounts for about 71.4% of sample response variation.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The fitted sum of squares is $42-12=30$. The numerator mean square is $30/1$ and the denominator is $12/6=2$, giving $15$. The upper-tail .05 cutoff is about 5.99. The ratio $30/42=.7143$ measures sample fit. The $F$ statistic alone gives no slope direction.
+:::
+
+### Question 22 — Report a coefficient test
+
+In a simple model with an intercept fitted to 12 independent observations, $b=-.8$ and $SE(b)=.4$ response units per predictor unit. Under classical conditions, test a zero slope two-sided at $\alpha=.05$ and give the corresponding omnibus $F$.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$t(10)=-2.00$, $p=.073$, so fail to reject the null. $F(1,10)=4.00$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Divide the estimate by its SE. Compare $|t|=2$ with the two-sided critical magnitude 2.228. The estimated association is negative, but the test leaves zero plausible at the .05 level. Squaring $t$ gives the one-predictor $F$ and the same $p$ value.
+:::
+
+### Question 23 — Decide when to predict
+
+A line $\hat y=12+1.5x$ was fitted using $x$ from 2 to 8 hours. Compute predictions at 5 hours and 16 hours. Explain which has closer support and whether the estimate gives a guaranteed personal outcome.
+
+::: {.callout-tip collapse="true" title="Answer"}
+At 5 hours, $\hat y=19.5$ by interpolation. At 16 hours, $\hat y=36$ by extrapolation. Each is a fitted value, and the first has closer support from the observed range.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Both numbers are valid substitutions. Five is inside $[2,8]$, where the fit was informed by observations. Sixteen is beyond the observed range, where the same line may cease to apply. Individual outcomes can vary around the predicted mean even in the observed range.
+:::
+
+### Question 24 — Investigate a residual pattern
+
+At progressively higher $X$ values, a residual plot shows mostly negative residuals, then mostly positive residuals, then mostly negative residuals. A separate unusually high-$X$ point lies almost on the fitted line. Interpret the pattern and explain what you would compare before calling the point influential.
+
+::: {.callout-tip collapse="true" title="Answer"}
+The sign pattern suggests curvature. The high-$X$ point may have high leverage. Compare coefficient estimates or fitted values with and without it to assess influence.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The line overpredicts at the ends and underpredicts in the middle. Negative and positive gaps can sum to zero despite systematic misfit. An unusual $X$ combined with a small residual can have modest impact on the line. Check its measurement and use the observed change in the fit to describe its influence.
+:::
+
+## Self-Check Before Moving to Week 11
+
+- Given a plot and a research question, can you choose the response, describe what one slope unit means, and identify which observations the line underpredicts?
+- Can you reconstruct the five lecture predictions, split the total sum of squares, and explain why $R^2=.64$ and $p=.104$ answer different questions?
+- Can you use a coefficient table to distinguish the slope and intercept tests, and recognize when changing the predictor's units leaves predictions unchanged?
+- Can you read a curved residual pattern, separate high leverage from influence, and explain when a prediction would be extrapolation?
+- Can you describe what changes when a second predictor enters a model? Week 11 extends regression and introduces chi-square in the lecture sequence.
+
+## References
+
+Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE Publications.
+
+Privitera, G. J. (2024). *Statistics for the behavioral sciences* SAGE Publications.
+
+Sigal, M. (2026a, November 30). *Lecture 10: Correlation and the “ordinary least squares” regression model* [Course slides and annotated slides]. Simon Fraser University.
+
+Sigal, M. (2026b). *PSYC210 Lecture 10 worksheet* [Course worksheet]. Simon Fraser University.
+
+## Week 10 Takeaway
+
+A regression line translates a pattern of co-variation into a prediction in original units. Its slope tells you how the fitted response changes and its residuals show where and by how much the predictions miss. Use the scatterplot and residuals to judge form, $R^2$ to describe sample fit, and the model test to evaluate evidence for a population slope. Predictions depend on the range and study design that produced the line.
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const practicePanels = document.querySelectorAll(
+    '.callout[title="Answer"] > .callout-header[data-bs-toggle="collapse"], ' +
+    '.callout[title="Explanation"] > .callout-header[data-bs-toggle="collapse"], ' +
+    '.callout[title^="Checks for Exercises"] > .callout-header[data-bs-toggle="collapse"]'
+  );
+  practicePanels.forEach(function (header) {
+    const panelTitle = header.parentElement.getAttribute("title");
+    header.setAttribute("role", "button");
+    header.tabIndex = 0;
+    header.setAttribute("aria-label", panelTitle);
+    header.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        header.click();
+      }
+    });
+  });
+
+});
+</script>
+```
