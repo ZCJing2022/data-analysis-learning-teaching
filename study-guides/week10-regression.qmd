@@ -650,7 +650,7 @@ The line overpredicts at the ends and underpredicts in the middle. Negative and 
 
 Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE Publications.
 
-Privitera, G. J. (2024). *Statistics for the behavioral sciences* SAGE Publications.
+Privitera, G. J. (2024). *Statistics for the behavioral sciences* (4th ed.). SAGE Publications.
 
 Sigal, M. (2026a, November 30). *Lecture 10: Correlation and the “ordinary least squares” regression model* [Course slides and annotated slides]. Simon Fraser University.
 
