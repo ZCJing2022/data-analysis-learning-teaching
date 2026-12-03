@@ -1,0 +1,313 @@
+---
+title: "Week 10 — Regression Practice Exam A"
+toc-depth: 2
+format:
+  html:
+    html-math-method: mathml
+---
+
+# Exam Instructions
+
+Every scenario and dataset in this resource is original and synthetic. Try each item before opening its **Answer** and **Explanation** panels.
+
+[Study Guide](week10-regression.qmd) · [Week 10 — Regression Practice Bank](week10-practice-bank.qmd) · [Week 10 — Regression Practice Exam B](week10-practice-exam-b.qmd)
+
+**Suggested practice time: 50 minutes. Total: 40 points.**
+
+- Section A contains 12 multiple-choice items worth 1 point each. Allow about 15 minutes.
+- Section B contains 4 integrated problems worth 7 points each. Allow about 30 minutes, with 5 minutes to check your answers.
+- A basic calculator and the reference values supplied in the prompts are sufficient. Keep full precision until the end. Show formulas and intermediate steps for Section B.
+- The timing, scoring, and aids are for this Week 10 practice form. Official final-exam specifications were unavailable for comparison.
+
+# Section A — Multiple Choice
+
+### Question 1 — Compare equal fitted proportions
+
+Two independent simple OLS fits with intercept each have $R^2=.50$. Their sample sizes are 6 and 22. What are their model F statistics?
+
+- **A.** 2 and 10
+- **B.** 1 and 1
+- **C.** .5 and .5
+- **D.** 4 and 20
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 4 and 20
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The fitted and residual sums are equal in each model. Dividing the residual sum by $n-2$ makes $F=n-2$. The study with more observations gives a different test statistic even at the same fitted proportion.
+:::
+
+### Question 2 — Slope from cross-products
+
+An analyst makes two different rows with $SP=15$ in each. Which row gives the larger fitted slope when predicting $Y$?
+
+- **A.** You need $SS_Y$ to compute either slope.
+- **B.** $SS_X=10$
+- **C.** Both are identical because $SP$ is identical.
+- **D.** $SS_X=25$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** $SS_X=10$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The two slopes are $15/10=1.5$ and $15/25=.6$. To predict $Y$, the denominator of the slope from centered observations is the spread of $X$.
+:::
+
+### Question 3 — Rank agreement versus unit changes
+
+Two judges assign ordered ratings to the same entries. Their numbers are spaced differently, but each entry receives exactly the same rank from both judges with no ties. What can you conclude?
+
+- **A.** Spearman's correlation is $+1$.
+- **B.** Pearson's correlation must also be $+1$.
+- **C.** The fitted slope in original units must equal one.
+- **D.** Spearman's correlation is $0$.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** Spearman's correlation is $+1$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Identical nonconstant rank columns have Pearson correlation 1, which is Spearman's coefficient. Unequal raw spacings can prevent a perfect straight-line relationship.
+:::
+
+### Question 4 — Read the scale of a negative correlation
+
+A simple OLS fit has an intercept and $r=-.30$. Which paired description agrees with it?
+
+- **A.** Positive fitted slope and 9% of variation accounted for
+- **B.** Negative fitted slope and a negative $R^2$
+- **C.** Negative fitted slope and 9% of sample $Y$ variation accounted for
+- **D.** Negative fitted slope and 30% of sample $Y$ variation accounted for
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Negative fitted slope and 9% of sample $Y$ variation accounted for
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The slope has the sign of $r$ and the coefficient of determination is $(-.30)^2=.09$. Squaring discards the direction.
+:::
+
+### Question 5 — Why the mean is the baseline
+
+A team considers fitting a horizontal line to varying $Y$ values before adding a predictor. Which height minimizes its squared errors?
+
+- **A.** Zero whenever positive and negative scores occur
+- **B.** The median of $Y$ in every sample
+- **C.** $\bar y$
+- **D.** The most common $Y$ value
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** $\bar y$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Writing the line's height as $\bar y+c$ changes the sum of squared deviations from the mean by $nc^2$, because deviations around the mean sum to zero. The minimum occurs at $c=0$.
+:::
+
+### Question 6 — Back out the observation
+
+The fitted change in accuracy for a trainee is $-2$ percentage points, and the residual is $+5$ percentage points. What change was observed?
+
+- **A.** $-7$ percentage points
+- **B.** $-2$ percentage points
+- **C.** $+7$ percentage points
+- **D.** $+3$ percentage points
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** $+3$ percentage points
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Recover the observation by adding fitted value and residual. A positive residual means the observed outcome exceeds the prediction.
+:::
+
+### Question 7 — Direction of prediction from context
+
+An aquarium measures water temperature and oxygen concentration, and a monitor must forecast oxygen from a temperature reading. Which result is in the units of oxygen per degree?
+
+- **A.** The slope from predicting temperature using oxygen
+- **B.** Pearson's $r$
+- **C.** The slope from predicting oxygen using temperature
+- **D.** The residual from predicting oxygen
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** The slope from predicting oxygen using temperature
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The desired change is in the response per predictor unit. The residual has only oxygen units, and reversing the regression reverses the units of the slope.
+:::
+
+### Question 8 — Residual mean square from the standard error
+
+An output gives residual standard error 3.50 and residual $df=10$. Recover residual SS.
+
+- **A.** 3.50 squared response units
+- **B.** 35.00 squared response units
+- **C.** 12.25 squared response units
+- **D.** 122.50 squared response units
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 122.50 squared response units
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Square 3.50 to recover residual MS of 12.25, then multiply by 10. Different output columns express different stages of that calculation.
+:::
+
+### Question 9 — Dependence and sampling
+
+An investigator treats five daily measurements from each of eight people as 40 independent pairs. Which classical regression assumption has the clearest design-level concern?
+
+- **A.** The intercept must represent a physical zero
+- **B.** Independence of errors
+- **C.** All predictor values must differ
+- **D.** The fitted line must have a positive slope
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Independence of errors
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Measurements on the same person can share persistent characteristics or serial patterns. A scatterplot alone cannot establish independence.
+:::
+
+### Question 10 — Compare coefficient evidence
+
+The intercept has estimate 20 and SE 10. The slope has estimate 1.2 and SE .30. Which has the larger absolute test statistic against zero?
+
+- **A.** The slope, because $1.2/.30=4$
+- **B.** The intercept, because its coefficient is 20
+- **C.** The intercept, because its SE is 10
+- **D.** Both have the same statistic because they use the same residual df
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** The slope, because $1.2/.30=4$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The intercept statistic is 2 and the slope statistic is 4. Raw coefficient magnitudes are in different units and neither alone measures evidence.
+:::
+
+### Question 11 — Prediction and study design
+
+A company uses recorded break duration to predict fatigue. Workers choose their own break durations. Which conclusion would a significant slope support under the model assumptions?
+
+- **A.** Proof that forcing longer breaks changes fatigue by the estimated slope
+- **B.** Evidence of a linear association in the represented population
+- **C.** A guarantee of valid extrapolation to longer breaks
+- **D.** Proof that assignment to shifts had no effect
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Evidence of a linear association in the represented population
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The zero-slope test concerns a statistical association under the model. Self-selection, shift conditions and the predictor range affect causal and prediction claims.
+:::
+
+### Question 12 — Read nonlinearity
+
+In @fig-a-curve, the smooth residual pattern is high at both ends and low in the middle. What does the fitted line tend to do near the middle?
+
+![Residuals versus fitted values.](figures/week10-assessment/curve.svg){#fig-a-curve fig-alt="Residuals bow upward at either end and dip below zero in the middle."}
+
+- **A.** Overpredict the response
+- **B.** Produce leverage because its slope is zero
+- **C.** Underpredict the response
+- **D.** Predict every middle response exactly
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** Overpredict the response
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Middle residuals are negative, so observed outcomes fall below predictions. The change of residual sign over the fitted range suggests the conditional mean is curved.
+:::
+
+# Section B — Integrated Problems
+
+### Integrated Problem 1 — Read a model-fit output [7 points]
+
+An OLS model with one predictor uses 12 independent observations. Assume the classical model conditions hold. Regression SS is 28 and total SS is 63. Complete the SS, df and MS parts of the ANOVA table and compute $F$ (4 points). Decide at .05 using $F_{\mathrm{crit}}(1,10)=4.965$ (1 point). Interpret $R^2$ and the decision without a causal claim (2 points).
+
+::: {.callout-tip collapse="true" title="Answer"}
+$F=8.00$, reject zero slope, $R^2=.4444$.
+
+| Source | SS | df | MS |
+|---|---:|---:|---:|
+| Regression | 28 | 1 | 28 |
+| Residual | 35 | 10 | 3.5 |
+| Total | 63 | 11 | |
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Subtract 28 from 63, then divide the two component sums by their df. Since $28/3.5=8>4.965$, there is evidence of a linear population association under the usual assumptions ($p=.0179$). The line accounts for about 44.4% of sample response variation. Award one point each for sums, df, mean squares, F, decision, R squared interpretation, and inference wording.
+:::
+
+### Integrated Problem 2 — Audit two reported associations [7 points]
+
+A school reports $r=.52$ between screen minutes and later typing scores. It also records whether a participant used a touch screen and whether they completed a session, both coded 0/1. Identify an association coefficient for each pair with a reason (4 points), give a possible shared cause for the first association (1 point), and contrast the first correlation with predicting typing score (2 points).
+
+::: {.callout-tip collapse="true" title="Answer"}
+Pearson for the quantitative pair if the pattern of interest is linear, and phi for the two indicators. Prior typing fluency or device access could affect both quantitative variables. Predicting typing score requires specifying it as $Y$ and minimizing errors in score units.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Pearson summarizes standardized association without selecting an outcome. Phi uses Pearson on the two binary indicators. A plausible shared cause can produce an association even without an effect of screen time. Award two points per coefficient and rationale, one for a plausible shared cause, and two for outcome and prediction-error units.
+:::
+
+### Integrated Problem 3 — Separate residual size from influence [7 points]
+
+A trainer regresses sprint time on weekly workout minutes. Case L has ordinary $X$ and residual $+3.1$ seconds. Case K has unusually high $X$ and residual $+.2$ seconds. Removing L changes the slope from $-.015$ to $-.016$; removing K changes it to $-.005$. Classify the two residuals and leverage (4 points), identify the case more influential for slope (2 points), and name one check before excluding it (1 point).
+
+::: {.callout-tip collapse="true" title="Answer"}
+Both residuals are positive. L has the larger miss and ordinary leverage profile. K has the smaller miss and is the higher-leverage candidate. K has more influence on this slope. Verify measurement and eligibility.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Changes in slope magnitude are .001 for L and .010 for K, making K's deletion effect ten times as large for the slope. Predictor position assesses potential leverage, residual assesses fit at that location, and removal assesses influence. Award two points each for directions/sizes and leverage, two for slope comparison, one for a defensible source or eligibility check.
+:::
+
+### Integrated Problem 4 — Fit a short calibration run [7 points]
+
+A lab checks a sensor at reference settings $x=1,2,4,5$ and records readouts $y=3,5,6,10$. Calculate $SP$, $SS_X$, and the line (4 points). Find the fitted value and residual at $x=2$ (2 points), then interpret the residual (1 point).
+
+::: {.callout-tip collapse="true" title="Answer"}
+$SP=15$, $SS_X=10$, $\hat y=1.5+1.5x$. At $x=2$, prediction 4.5 and residual $+.5$ readout units. The line underpredicts.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The means are 3 and 6. The cross-products are $6,1,0,8$ and squared predictor deviations are $4,1,1,4$. Divide 15 by 10 and anchor the line at $(3,6)$. At $x=2$ subtract 4.5 from the observed 5. Award one point each for $SP$, $SS_X$, slope, intercept, prediction, residual, and interpretation.
+:::
+
+# References
+
+Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE Publications.
+
+Privitera, G. J. (2024). *Statistics for the behavioral sciences* (4th ed.). SAGE Publications.
+
+Sigal, M. (2026, November 30). *Lecture 10: Correlation and the “ordinary least squares” regression model* [Lecture slides, annotated slides, and companion worksheet]. Simon Fraser University.
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(
+    '.callout[title="Answer"] > .callout-header[data-bs-toggle="collapse"], ' +
+    '.callout[title="Explanation"] > .callout-header[data-bs-toggle="collapse"]'
+  ).forEach(function (header) {
+    header.setAttribute("role", "button");
+    header.tabIndex = 0;
+    header.setAttribute("aria-label", header.parentElement.getAttribute("title"));
+    header.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        header.click();
+      }
+    });
+  });
+});
+</script>
+```

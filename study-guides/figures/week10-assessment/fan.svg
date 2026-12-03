@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 420 245" width="420" height="245" font-family="system-ui, sans-serif"><title id="title">A widening residual spread</title><desc id="desc">Residual pairs widen symmetrically as fitted values increase.</desc><rect width="420" height="245" rx="8" fill="#f6f8fa"/>
+<text x="18" y="23" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Residuals and fitted values</text>
+<text x="54" y="37" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Residual</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="187.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">-3</text>
+<line x1="57.0000" y1="158.6667" x2="392.0000" y2="158.6667" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="163.66666666666666" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">-2</text>
+<line x1="57.0000" y1="135.3333" x2="392.0000" y2="135.3333" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="140.33333333333334" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">-1</text>
+<line x1="57.0000" y1="112.0000" x2="392.0000" y2="112.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="117.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="88.6667" x2="392.0000" y2="88.6667" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="93.66666666666667" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">1</text>
+<line x1="57.0000" y1="65.3333" x2="392.0000" y2="65.3333" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="70.33333333333333" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">2</text>
+<line x1="57.0000" y1="42.0000" x2="392.0000" y2="42.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="47.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">3</text>
+<text x="94.22222222222223" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">1</text>
+<text x="168.66666666666669" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<text x="243.11111111111111" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">5</text>
+<text x="317.55555555555554" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">7</text>
+<text x="392.0" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">9</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="182.0000" x2="57.0000" y2="42.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="225" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Fitted value</text>
+<line x1="57.0000" y1="112.0000" x2="392.0000" y2="112.0000" stroke="#086f73" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="94.2222" cy="121.3333" r="4" fill="#21334b"/>
+<circle cx="94.2222" cy="102.6667" r="4" fill="#21334b"/>
+<circle cx="131.4444" cy="128.3333" r="4" fill="#21334b"/>
+<circle cx="131.4444" cy="95.6667" r="4" fill="#21334b"/>
+<circle cx="168.6667" cy="135.3333" r="4" fill="#21334b"/>
+<circle cx="168.6667" cy="88.6667" r="4" fill="#21334b"/>
+<circle cx="205.8889" cy="142.3333" r="4" fill="#21334b"/>
+<circle cx="205.8889" cy="81.6667" r="4" fill="#21334b"/>
+<circle cx="243.1111" cy="149.3333" r="4" fill="#21334b"/>
+<circle cx="243.1111" cy="74.6667" r="4" fill="#21334b"/>
+<circle cx="280.3333" cy="156.3333" r="4" fill="#21334b"/>
+<circle cx="280.3333" cy="67.6667" r="4" fill="#21334b"/>
+<circle cx="317.5556" cy="163.3333" r="4" fill="#21334b"/>
+<circle cx="317.5556" cy="60.6667" r="4" fill="#21334b"/>
+<circle cx="354.7778" cy="170.3333" r="4" fill="#21334b"/>
+<circle cx="354.7778" cy="53.6667" r="4" fill="#21334b"/>
+</svg>

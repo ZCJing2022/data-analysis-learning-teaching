@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 420 245" width="420" height="245" font-family="system-ui, sans-serif"><title id="title">A curved residual pattern</title><desc id="desc">The ends sit above the zero line while the middle sits below.</desc><rect width="420" height="245" rx="8" fill="#f6f8fa"/>
+<text x="18" y="23" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Residuals and fitted values</text>
+<text x="54" y="37" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Residual</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="187.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">-4</text>
+<line x1="57.0000" y1="147.0000" x2="392.0000" y2="147.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="152.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">-2</text>
+<line x1="57.0000" y1="112.0000" x2="392.0000" y2="112.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="117.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="77.0000" x2="392.0000" y2="77.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="82.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">2</text>
+<line x1="57.0000" y1="42.0000" x2="392.0000" y2="42.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="47.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">4</text>
+<text x="90.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">1</text>
+<text x="157.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<text x="224.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">5</text>
+<text x="291.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">7</text>
+<text x="358.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">9</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="182.0000" x2="57.0000" y2="42.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="225" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Fitted value</text>
+<line x1="57.0000" y1="112.0000" x2="392.0000" y2="112.0000" stroke="#086f73" stroke-width="2" stroke-dasharray="5 3"/>
+<circle cx="90.5000" cy="59.7333" r="4" fill="#21334b"/>
+<circle cx="124.0000" cy="98.9333" r="4" fill="#21334b"/>
+<circle cx="157.5000" cy="126.9333" r="4" fill="#21334b"/>
+<circle cx="191.0000" cy="143.7333" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="149.3333" r="4" fill="#21334b"/>
+<circle cx="258.0000" cy="143.7333" r="4" fill="#21334b"/>
+<circle cx="291.5000" cy="126.9333" r="4" fill="#21334b"/>
+<circle cx="325.0000" cy="98.9333" r="4" fill="#21334b"/>
+<circle cx="358.5000" cy="59.7333" r="4" fill="#21334b"/>
+</svg>

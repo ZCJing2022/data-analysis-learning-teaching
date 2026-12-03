@@ -1,0 +1,307 @@
+---
+title: "Week 10 — Regression Practice Exam B"
+toc-depth: 2
+format:
+  html:
+    html-math-method: mathml
+---
+
+# Exam Instructions
+
+Every scenario and dataset in this resource is original and synthetic. Try each item before opening its **Answer** and **Explanation** panels.
+
+[Study Guide](week10-regression.qmd) · [Week 10 — Regression Practice Bank](week10-practice-bank.qmd) · [Week 10 — Regression Practice Exam A](week10-practice-exam-a.qmd)
+
+**Suggested practice time: 50 minutes. Total: 40 points.**
+
+- Section A contains 12 multiple-choice items worth 1 point each. Allow about 15 minutes.
+- Section B contains 4 integrated problems worth 7 points each. Allow about 30 minutes, with 5 minutes to check your answers.
+- A basic calculator and the reference values supplied in the prompts are sufficient. Keep full precision until the end. Show formulas and intermediate steps for Section B.
+- The timing, scoring, and aids are for this Week 10 practice form. Official final-exam specifications were unavailable for comparison.
+
+# Section A — Multiple Choice
+
+### Question 1 — Leverage on a plot
+
+In @fig-b-leverage the marked point occurs well beyond the other predictors and sits nearly on their trend. What is best supported before comparing fits?
+
+![An observation outside the main predictor cluster.](figures/week10-assessment/leverage.svg){#fig-b-leverage fig-alt="The outlined point is well to the right of the other observations and nearly on the dashed fitted line."}
+
+- **A.** It is ordinary in leverage because it sits near the line.
+- **B.** It must have the largest residual because its predictor is extreme.
+- **C.** Its predictor position suggests high leverage, while its near-zero residual indicates little vertical miss.
+- **D.** It must change the slope substantially.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Its predictor position suggests high leverage, while its near-zero residual indicates little vertical miss.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Leverage is driven by the $X$ value. Residual size is a vertical gap at that value. Compare fits to diagnose influence.
+:::
+
+### Question 2 — Compare additional squared loss
+
+An OLS line with intercept has residuals summing to zero and SSE 31 for nine observations. If you raise every fitted value by 1.5 without changing its slope, what is the new SSE?
+
+- **A.** 51.25
+- **B.** 33.25
+- **C.** 31.00
+- **D.** 44.50
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** 51.25
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+New residuals are $e_i-1.5$. Summing their squares leaves the old SSE plus $9(1.5)^2=20.25$, because the cross-term contains $\sum e_i=0$.
+:::
+
+### Question 3 — Separate significance from practicality
+
+A very large sample yields $R^2=.015$ and an overall $p$ value below .001. Which statement fits both?
+
+- **A.** The result is impossible because significant models account for at least 5%.
+- **B.** The typical residual is .015 response units.
+- **C.** The predictor explains 98.5% of variance.
+- **D.** The evidence against zero slope is strong, and the fitted line accounts for 1.5% of sample response variability.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** The evidence against zero slope is strong, and the fitted line accounts for 1.5% of sample response variability.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A large sample can estimate a small relationship precisely. $p$ concerns the zero-slope null under model conditions, and $R^2$ quantifies the sample improvement relative to a mean-only baseline.
+:::
+
+### Question 4 — Restriction and generalizability
+
+In a recruitment sample, the association of aptitude with training performance is weaker than in the wider pool. Everyone recruited was above the aptitude cutoff. Which explanation is plausible?
+
+- **A.** A strong population association requires identical correlations in all subsets.
+- **B.** Recruitment restricts the observed predictor range and can alter correlation.
+- **C.** Selection changes the sign of every residual.
+- **D.** The association is weaker because correlation is asymmetric.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Recruitment restricts the observed predictor range and can alter correlation.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A narrow aptitude range changes predictor variability and the portion of the joint pattern observed. Correlation need not stay constant after selection.
+:::
+
+### Question 5 — Change over a finite interval
+
+A line predicts 76 units of accuracy at 12 practice trials and 68 at 8 trials. What does the slope represent?
+
+- **A.** An increase of 8 fitted accuracy units per trial
+- **B.** An increase of .5 fitted trials per accuracy unit in this model
+- **C.** A fitted accuracy of 68 at zero trials
+- **D.** An increase of 2 fitted accuracy units per trial
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** An increase of 2 fitted accuracy units per trial
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The rise between fitted values is $76-68=8$ across four units of $X$, so the slope is 2. The 8-unit change applies to a four-trial increment.
+:::
+
+### Question 6 — Interpret an impossible prediction
+
+A line fitted to fractions between 0 and 1 predicts 1.08 at an $X$ just above the observed range. Which interpretation is sound?
+
+- **A.** The fitted value signals an extrapolation problem for an outcome bounded above by 1.
+- **B.** Every original outcome must have exceeded 1.
+- **C.** The fitted value becomes an observed fraction merely by rounding.
+- **D.** A statistically significant slope would validate the prediction.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** The fitted value signals an extrapolation problem for an outcome bounded above by 1.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Substituting into a straight line can return a number beyond a meaningful scale, especially outside the observed range. The model equation does not change the response bounds.
+:::
+
+### Question 7 — Test a negative slope from F
+
+A simple OLS model produces a negative slope and overall $F=16$. What is the corresponding zero-slope $t$ statistic?
+
+- **A.** $+16$
+- **B.** $-16$
+- **C.** $-4$
+- **D.** $+4$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** $-4$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The single-predictor model test equals the squared slope statistic. Take the square root for magnitude and recover the negative sign from the estimated slope.
+:::
+
+### Question 8 — Interpret a binary–quantitative link
+
+An equipment study records whether a participant wears gloves (0/1) and a continuous grip score. What gives the usual correlation of the two?
+
+- **A.** Phi for two binary variables
+- **B.** Point-biserial correlation
+- **C.** Spearman after replacing grip scores by a pass/fail code
+- **D.** A regression model's intercept
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Point-biserial correlation
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The Pearson calculation with one binary and one quantitative variable is called point-biserial. Recoding grip scores as pass/fail would change the data being analyzed.
+:::
+
+### Question 9 — Use a residual pattern
+
+Residual spread is fairly uniform except for one isolated vertical gap near the middle of the predictor range. Which next step addresses this evidence?
+
+- **A.** Delete every record above the fitted line.
+- **B.** Check that observation's measurement and compare fits with and without it.
+- **C.** Declare that independence has failed.
+- **D.** Conclude the errors fan out with $X$.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Check that observation's measurement and compare fits with and without it.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The plot highlights a potential regression outlier. A verification and sensitivity comparison assess measurement validity and impact without assuming that a large residual justifies deletion.
+:::
+
+### Question 10 — Compare prediction error scales
+
+Model 1 has residual SS 50 with residual df 10. Model 2 has residual SS 60 with residual df 15. Both predict response in the same units. Which has the smaller estimated residual SD?
+
+- **A.** The residual SD values cannot be compared without model SS
+- **B.** Model 1, because its fitted values must be closer in every case
+- **C.** Model 2, because $\sqrt{60/15}=2$
+- **D.** Model 1, because 50 is smaller than 60
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Model 2, because $\sqrt{60/15}=2$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Model 1 has residual standard error $\sqrt5\approx2.236$. The relevant comparison uses residual mean squares. This estimates remaining variability and need not rank errors for individual observations.
+:::
+
+### Question 11 — All predictor values coincide
+
+A technician regresses response on a predictor that equals 4 for every record. Why can the simple slope and intercept not be separately estimated?
+
+- **A.** Every line taking the fitted mean at $x=4$ gives the same predictions at that point.
+- **B.** Correlation is necessarily perfect when $X$ is constant.
+- **C.** The slope is always equal to the response mean.
+- **D.** All response values must equal 4.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** Every line taking the fitted mean at $x=4$ gives the same predictions at that point.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The predictor sum of squares is zero. The data identify the fitted mean at the single observed $X$ value and give no information about how the fitted mean changes with $X$.
+:::
+
+### Question 12 — Distinguish aggregate and case arithmetic
+
+A case lies 7 units above the outcome mean, and its fitted value lies 4 units above that mean. Which number is the case's squared residual?
+
+- **A.** 33
+- **B.** 16
+- **C.** 49
+- **D.** 9
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 9
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The observation lies $7-4=3$ units above the fit, giving 9 squared units. Although summed model and residual SS partition total SS, individual squares include a cross-term.
+:::
+
+# Section B — Integrated Problems
+
+### Integrated Problem 1 — Review a model before transfer [7 points]
+
+An observational study relates badge scans to participant engagement. The range is 3–22 scans, the observed linear fit is $\hat y=12+.7x$, and residuals fan outward at large fitted values. Evaluate fitted predictions at 18 and 30 scans (2 points), classify them by range (2 points), identify the assumption implicated by the plot (1 point), and explain one consequence for the usual inferential output and one causal limitation (2 points).
+
+::: {.callout-tip collapse="true" title="Answer"}
+The fitted values are 24.6 and 33.0. Eighteen interpolates, 30 extrapolates. The fan suggests nonconstant conditional error variance. Classical SEs may be unreliable, and scans could reflect other influences on engagement.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Substitute both values into the equation, then compare each with the training range. The fanning spread concerns equal error variance. Association from these paired observations does not isolate causality. Award one point per prediction, range classification, assumption, inferential consequence, and causal limitation.
+:::
+
+### Integrated Problem 2 — Test and communicate a coefficient [7 points]
+
+In a regression of memory scores on daily interruptions for 18 people, the intercept is 41 with SE 6, and slope is $-.90$ with SE .30. Under classical assumptions find slope $t$, its df, and equivalent model $F$ (3 points), decide with the two-sided .05 cutoff $\pm2.120$ (1 point), then give a fitted prediction at $x=7$ with a slope interpretation and causal limit (3 points).
+
+::: {.callout-tip collapse="true" title="Answer"}
+$t(16)=-3.00$, $F(1,16)=9.00$, reject the zero slope. Predicted score is 34.7 at $x=7$. Each additional interruption is associated with .90 fewer fitted score points, without a causal conclusion.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Use the slope SE, not the intercept SE. $\lvert -.90/.30\rvert=3$ exceeds 2.120, and the model F is $(-3)^2$. Substitution yields $41-.90(7)=34.7$. Award one point per requested calculation, decision, prediction, statistical interpretation, and causal limit.
+:::
+
+### Integrated Problem 3 — Reconstruct fit from errors [7 points]
+
+A simple OLS fit with intercept used pairs $(0,2)$, $(1,4)$, $(2,4)$, and $(3,6)$. Its reported fitted line is $\hat y=2.2+1.2x$. Find the four residuals (2 points), $SS_{\mathrm{res}}$ and $SS_{\mathrm{total}}$ (2 points), and $SS_{\mathrm{reg}}$, $R^2$ and the residual standard error (3 points).
+
+::: {.callout-tip collapse="true" title="Answer"}
+Residuals $-.2,.6,-.6,.2$. SSE $.8$, total SS $8$, regression SS $7.2$, $R^2=.90$, residual standard error $\sqrt{.4}\approx.6325$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Predictions are $2.2,3.4,4.6,5.8$. Square the four residuals and sum for $.8$. The response mean is 4 and its squared deviations are $4,0,0,4$. Subtract to get 7.2, divide by 8 for .90, and take $\sqrt{.8/(4-2)}$. Award one point for each correct residual pair and one per requested aggregate value.
+:::
+
+### Integrated Problem 4 — Recover two lines from summaries [7 points]
+
+In a sleep study, $n=10$, $\bar x=6$ hours, $\bar y=40$ points, $SP=-54$, $SS_X=36$ and $SS_Y=225$. Recover the slope and intercept predicting $Y$ (2 points), the reverse slope and intercept (2 points), and $r$ and both fitted values at their predictor means (3 points).
+
+::: {.callout-tip collapse="true" title="Answer"}
+Predicting $Y$: $b=-1.5$, $a=49$. Predicting $X$: slope $-.24$, intercept $15.6$. $r=-.60$. The mean-input predictions are 40 points and 6 hours.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The two slopes use denominators 36 and 225. Center each equation at its own predictor mean. The correlation is $-54/\sqrt{36(225)}=-.60$. Award one point per coefficient, the correlation, and each centroid check.
+:::
+
+# References
+
+Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE Publications.
+
+Privitera, G. J. (2024). *Statistics for the behavioral sciences* (4th ed.). SAGE Publications.
+
+Sigal, M. (2026, November 30). *Lecture 10: Correlation and the “ordinary least squares” regression model* [Lecture slides, annotated slides, and companion worksheet]. Simon Fraser University.
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(
+    '.callout[title="Answer"] > .callout-header[data-bs-toggle="collapse"], ' +
+    '.callout[title="Explanation"] > .callout-header[data-bs-toggle="collapse"]'
+  ).forEach(function (header) {
+    header.setAttribute("role", "button");
+    header.tabIndex = 0;
+    header.setAttribute("aria-label", header.parentElement.getAttribute("title"));
+    header.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        header.click();
+      }
+    });
+  });
+});
+</script>
+```

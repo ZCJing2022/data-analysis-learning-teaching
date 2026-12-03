@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 420 948" width="420" height="948" font-family="system-ui, sans-serif"><title id="title">Compare candidate lines and their residuals</title><desc id="desc">Observed (X, Y) pairs: (1, 2), (2, 3), and (3, 7). Candidate 1: fitted Y = 2 + X. Candidate 2: fitted Y = 3 + X. Candidate 3: fitted Y = X. Candidate 4: fitted Y = 4. The four plots use the same axes and show the vertical gaps from each line.</desc><rect width="420" height="948" rx="8" fill="#f6f8fa"/>
+<text x="18" y="23" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Candidate 1</text>
+<text x="54" y="37" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Response Y</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="187.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="147.0000" x2="392.0000" y2="147.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="152.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">2</text>
+<line x1="57.0000" y1="112.0000" x2="392.0000" y2="112.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="117.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">4</text>
+<line x1="57.0000" y1="77.0000" x2="392.0000" y2="77.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="82.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">6</text>
+<line x1="57.0000" y1="42.0000" x2="392.0000" y2="42.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="47.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">8</text>
+<text x="112.83333333333334" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">1</text>
+<text x="224.5" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">2</text>
+<text x="336.1666666666667" y="202" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<line x1="57.0000" y1="182.0000" x2="392.0000" y2="182.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="182.0000" x2="57.0000" y2="42.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="225" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Predictor X</text>
+<line x1="57.0000" y1="138.2500" x2="392.0000" y2="85.7500" stroke="#086f73" stroke-width="2" stroke-dasharray="none"/>
+<line x1="112.8333" y1="147.0000" x2="112.8333" y2="129.5000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="112.8333" cy="129.5000" r="3" fill="#086f73"/>
+<line x1="224.5000" y1="129.5000" x2="224.5000" y2="112.0000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="224.5000" cy="112.0000" r="3" fill="#086f73"/>
+<line x1="336.1667" y1="59.5000" x2="336.1667" y2="94.5000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="336.1667" cy="94.5000" r="3" fill="#086f73"/>
+<circle cx="112.8333" cy="147.0000" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="129.5000" r="4" fill="#21334b"/>
+<circle cx="336.1667" cy="59.5000" r="4" fill="#21334b"/>
+<text x="18" y="259" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Candidate 2</text>
+<text x="54" y="273" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Response Y</text>
+<line x1="57.0000" y1="418.0000" x2="392.0000" y2="418.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="423.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="383.0000" x2="392.0000" y2="383.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="388.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">2</text>
+<line x1="57.0000" y1="348.0000" x2="392.0000" y2="348.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="353.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">4</text>
+<line x1="57.0000" y1="313.0000" x2="392.0000" y2="313.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="318.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">6</text>
+<line x1="57.0000" y1="278.0000" x2="392.0000" y2="278.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="283.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">8</text>
+<text x="112.83333333333334" y="438" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">1</text>
+<text x="224.5" y="438" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">2</text>
+<text x="336.1666666666667" y="438" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<line x1="57.0000" y1="418.0000" x2="392.0000" y2="418.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="418.0000" x2="57.0000" y2="278.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="461" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Predictor X</text>
+<line x1="57.0000" y1="356.7500" x2="392.0000" y2="304.2500" stroke="#086f73" stroke-width="2" stroke-dasharray="none"/>
+<line x1="112.8333" y1="383.0000" x2="112.8333" y2="348.0000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="112.8333" cy="348.0000" r="3" fill="#086f73"/>
+<line x1="224.5000" y1="365.5000" x2="224.5000" y2="330.5000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="224.5000" cy="330.5000" r="3" fill="#086f73"/>
+<line x1="336.1667" y1="295.5000" x2="336.1667" y2="313.0000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="336.1667" cy="313.0000" r="3" fill="#086f73"/>
+<circle cx="112.8333" cy="383.0000" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="365.5000" r="4" fill="#21334b"/>
+<circle cx="336.1667" cy="295.5000" r="4" fill="#21334b"/>
+<text x="18" y="495" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Candidate 3</text>
+<text x="54" y="509" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Response Y</text>
+<line x1="57.0000" y1="654.0000" x2="392.0000" y2="654.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="659.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="619.0000" x2="392.0000" y2="619.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="624.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">2</text>
+<line x1="57.0000" y1="584.0000" x2="392.0000" y2="584.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="589.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">4</text>
+<line x1="57.0000" y1="549.0000" x2="392.0000" y2="549.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="554.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">6</text>
+<line x1="57.0000" y1="514.0000" x2="392.0000" y2="514.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="519.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">8</text>
+<text x="112.83333333333334" y="674" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">1</text>
+<text x="224.5" y="674" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">2</text>
+<text x="336.1666666666667" y="674" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<line x1="57.0000" y1="654.0000" x2="392.0000" y2="654.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="654.0000" x2="57.0000" y2="514.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="697" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Predictor X</text>
+<line x1="57.0000" y1="645.2500" x2="392.0000" y2="592.7500" stroke="#086f73" stroke-width="2" stroke-dasharray="none"/>
+<line x1="112.8333" y1="619.0000" x2="112.8333" y2="636.5000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="112.8333" cy="636.5000" r="3" fill="#086f73"/>
+<line x1="224.5000" y1="601.5000" x2="224.5000" y2="619.0000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="224.5000" cy="619.0000" r="3" fill="#086f73"/>
+<line x1="336.1667" y1="531.5000" x2="336.1667" y2="601.5000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="336.1667" cy="601.5000" r="3" fill="#086f73"/>
+<circle cx="112.8333" cy="619.0000" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="601.5000" r="4" fill="#21334b"/>
+<circle cx="336.1667" cy="531.5000" r="4" fill="#21334b"/>
+<text x="18" y="731" text-anchor="start" fill="#21334b" font-size="17" font-weight="650">Candidate 4</text>
+<text x="54" y="745" text-anchor="start" fill="#21334b" font-size="13" font-weight="400">Response Y</text>
+<line x1="57.0000" y1="890.0000" x2="392.0000" y2="890.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="895.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">0</text>
+<line x1="57.0000" y1="855.0000" x2="392.0000" y2="855.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="860.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">2</text>
+<line x1="57.0000" y1="820.0000" x2="392.0000" y2="820.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="825.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">4</text>
+<line x1="57.0000" y1="785.0000" x2="392.0000" y2="785.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="790.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">6</text>
+<line x1="57.0000" y1="750.0000" x2="392.0000" y2="750.0000" stroke="#d9e1e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="755.0" text-anchor="end" fill="#21334b" font-size="14" font-weight="400">8</text>
+<text x="112.83333333333334" y="910" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">1</text>
+<text x="224.5" y="910" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">2</text>
+<text x="336.1666666666667" y="910" text-anchor="middle" fill="#21334b" font-size="14" font-weight="400">3</text>
+<line x1="57.0000" y1="890.0000" x2="392.0000" y2="890.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<line x1="57.0000" y1="890.0000" x2="57.0000" y2="750.0000" stroke="#21334b" stroke-width="2" stroke-dasharray="none"/>
+<text x="227" y="933" text-anchor="middle" fill="#21334b" font-size="15" font-weight="400">Predictor X</text>
+<line x1="57.0000" y1="820.0000" x2="392.0000" y2="820.0000" stroke="#086f73" stroke-width="2" stroke-dasharray="none"/>
+<line x1="112.8333" y1="855.0000" x2="112.8333" y2="820.0000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="112.8333" cy="820.0000" r="3" fill="#086f73"/>
+<line x1="224.5000" y1="837.5000" x2="224.5000" y2="820.0000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="224.5000" cy="820.0000" r="3" fill="#086f73"/>
+<line x1="336.1667" y1="767.5000" x2="336.1667" y2="820.0000" stroke="#ad492c" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="336.1667" cy="820.0000" r="3" fill="#086f73"/>
+<circle cx="112.8333" cy="855.0000" r="4" fill="#21334b"/>
+<circle cx="224.5000" cy="837.5000" r="4" fill="#21334b"/>
+<circle cx="336.1667" cy="767.5000" r="4" fill="#21334b"/>
+</svg>

@@ -1,0 +1,422 @@
+---
+title: "Week 10 — Regression Practice Bank"
+toc-depth: 2
+format:
+  html:
+    html-math-method: mathml
+---
+
+# Overview
+
+Every scenario and dataset in this resource is original and synthetic. Try each item before opening its **Answer** and **Explanation** panels.
+
+[Study Guide](week10-regression.qmd) · [Week 10 — Regression Practice Exam A](week10-practice-exam-a.qmd) · [Week 10 — Regression Practice Exam B](week10-practice-exam-b.qmd)
+
+Use multiple choice for retrieval and written responses for showing your reasoning. The uncertainty-band item is supplementary.
+
+# Section A — Multiple Choice
+
+### Question 1 — Read a residual from a plot
+
+In @fig-bank-gap, which statement describes the highlighted observation at $x=4$?
+
+![Observed and fitted response at x = 4.](figures/week10-assessment/gap.svg){#fig-bank-gap fig-alt="The highlighted point at x 4 has observed response 8; the rising line has fitted response 5 at that x."}
+
+- **A.** It is 3 points above its fitted value.
+- **B.** It is 3 points below its fitted value.
+- **C.** Its fitted value is 8 points.
+- **D.** Its residual is zero because $x=4$ is observed.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** It is 3 points above its fitted value.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+At $x=4$ the dot is at 8 and the line is at 5. Its residual is $8-5=+3$. The model underestimates the observed score by three points.
+:::
+
+### Question 2 — Read an incomplete ANOVA table
+
+A simple regression with intercept uses $n=11$. The model SS is 30 and residual SS is 45. What is $F$?
+
+- **A.** 6.00
+- **B.** .67
+- **C.** .60
+- **D.** 7.33
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** 6.00
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The numerator $df$ is 1 and the residual $df$ is $11-2=9$. The ratio is $(30/1)/(45/9)=6$. Dividing the raw sums gives $.67$ and skips the df adjustment.
+:::
+
+### Question 3 — Diagnostic evidence
+
+In @fig-bank-fan residuals are centered around zero and their spread widens with fitted values. What is the most direct concern?
+
+![Residuals versus fitted values.](figures/week10-assessment/fan.svg){#fig-bank-fan fig-alt="Vertical spread increases as fitted values increase. The residuals stay approximately centered on zero."}
+
+- **A.** An outcome measured in ranks
+- **B.** Nonconstant error variance
+- **C.** An exactly flat fitted line
+- **D.** A negative mean residual across the sample
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Nonconstant error variance
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The pattern shows changing vertical spread at different fitted means. Centering around zero can coexist with a violation of equal error variance.
+:::
+
+### Question 4 — Read a high R squared
+
+A model with intercept yields $R^2=.81$ in sample. Which claim follows?
+
+- **A.** The fitted line reduces squared error by 81% relative to the mean-only predictor.
+- **B.** Exactly 81% of the observed outcomes equal their predictions.
+- **C.** The slope must be positive.
+- **D.** The model predicts all future outcomes within 19% of their values.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** The fitted line reduces squared error by 81% relative to the mean-only predictor.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+An $R^2$ uses squared deviations from the mean as its baseline. Sign comes from the slope, and predictive performance on new observations needs separate evidence.
+:::
+
+### Question 5 — Codes and association
+
+A study codes commute mode (car or transit) and attendance (present or absent) as 0/1. Which association measure gives Pearson's calculation for these two indicators?
+
+- **A.** Regression residual SD
+- **B.** Phi
+- **C.** Pearson correlation of ordinal ranks as the default
+- **D.** Point-biserial
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Phi
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Phi names the ordinary Pearson calculation in the two-binary case. Point-biserial is the conventional label when one variable is quantitative and the other binary.
+:::
+
+### Question 6 — Relationship versus prediction
+
+A laboratory reports the same Pearson $r$ whether grip force or release time is listed first. Which choice still requires the research team to specify an outcome?
+
+- **A.** Checking whether the association is positive
+- **B.** Squaring the reported correlation
+- **C.** Deciding whether $r$ is in its possible range
+- **D.** Choosing which variable's vertical prediction error to minimize
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** Choosing which variable's vertical prediction error to minimize
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The fitted outcome determines which observed values are compared with predictions. Reversing the variables changes the error units and generally changes the fitted slope. Pearson's $r$ uses the same paired cross-products either way.
+:::
+
+### Question 7 — Variance on a common scale
+
+A fitted model with an intercept leaves 27 squared units of residual variation. The mean-only predictor leaves 45. How much variation did fitting the line remove?
+
+- **A.** 45 squared response units
+- **B.** 27 squared response units
+- **C.** 18 squared response units
+- **D.** 72 squared response units
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** 18 squared response units
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The mean-only loss is $SS_{\mathrm{total}}=45$. The fitted-line loss is 27, so the reduction is $SS_{\mathrm{reg}}=18$. The proportion removed is $18/45=.40$.
+:::
+
+### Question 8 — Rank pattern
+
+A survey uses ordered difficulty ratings and ordered frustration ratings. The median frustration level rises quickly and then levels out across difficulty levels. What starting measure targets monotone association?
+
+- **A.** Point-biserial because the ratings are ordered
+- **B.** Pearson correlation after deleting all tied observations
+- **C.** Spearman correlation with tied ranks averaged
+- **D.** Phi because both measures use numeric codes
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Spearman correlation with tied ranks averaged
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Ranks preserve the direction of ordering while giving tied observations their average occupied positions. The curve can flatten without reversing direction.
+:::
+
+### Question 9 — Range versus mechanism
+
+A parcel-delivery model was fitted to distances from 3 to 14 km. A planner wants to apply it to a 10 km trip on an island with ferry delays absent from the data and a 19 km trip in the original region. Which comparison is correct?
+
+- **A.** Both predictions are equally reliable if the training slope is significant.
+- **B.** Both predictions interpolate because both distances are possible.
+- **C.** 10 km interpolates in distance but operational differences may limit transfer. 19 km extrapolates in distance.
+- **D.** Only the island prediction extrapolates in distance.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** 10 km interpolates in distance but operational differences may limit transfer. 19 km extrapolates in distance.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Interpolation concerns the observed predictor range. Prediction also depends on applicability to the new setting, so mileage alone cannot establish transfer to ferry routes.
+:::
+
+### Question 10 — Compare squared error
+
+Which candidate line has the least squared error among those shown in @fig-bank-sse?
+
+![Four fits to the same three points.](figures/week10-assessment/candidate-lines.svg){#fig-bank-sse fig-alt="Observed (X, Y) pairs: (1, 2), (2, 3), and (3, 7). Candidate 1: fitted Y = 2 + X. Candidate 2: fitted Y = 3 + X. Candidate 3: fitted Y = X. Candidate 4: fitted Y = 4. The four plots use the same axes and show the vertical gaps from each line."}
+
+- **A.** The candidate with residuals $(1,1,4)$
+- **B.** The candidate with residuals $(-2,-2,1)$
+- **C.** The candidate with residuals $(-2,-1,3)$
+- **D.** The candidate with residuals $(-1,-1,2)$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** The candidate with residuals $(-1,-1,2)$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Their squared-error totals are 6, 9, 18, and 14. Signed errors can cancel, so OLS compares squared totals. This comparison identifies only the best among the listed candidates.
+:::
+
+### Question 11 — Case comparison
+
+Removing a case with predictor far outside the cluster changes $b$ from 1.20 to .35. Which claim has direct evidence?
+
+- **A.** The case is influential for the slope.
+- **B.** The case must be a transcription error.
+- **C.** The case makes the population relation nonlinear.
+- **D.** The case has the largest fitted residual.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** The case is influential for the slope.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The size of the refit change is direct evidence of influence on the slope. Predictor distance suggests leverage, while a large individual residual or recording error needs separate evidence.
+:::
+
+### Question 12 — Response-scale error
+
+Two fits predict the same response from differently assembled samples. Their residual mean squares are 16 and 25. What are their residual standard errors?
+
+- **A.** .25 and .20 response units
+- **B.** 4 and 5 response units
+- **C.** 2 and about 2.24 response units
+- **D.** 16 and 25 response units
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** 4 and 5 response units
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Residual standard errors take square roots of mean squared residual errors. This restores the response units and describes a scale of residual scatter.
+:::
+
+### Question 13 — Center the predictor
+
+A fitted model is $\hat y=33+.8x$, where $x$ is minutes since a task began. An analyst now records $w=x-10$. What is the new intercept?
+
+- **A.** 33 score points
+- **B.** 41 score points
+- **C.** 25 score points
+- **D.** .8 score points
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** 41 score points
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The new origin $w=0$ is old $x=10$. Substitute $x=w+10$ to obtain $\hat y=41+.8w$. A shift of origin leaves the fitted change per minute unchanged.
+:::
+
+### Question 14 — Interpret an intercept test
+
+A model predicting hand temperature from room temperature in a range of 19–27°C reports $p=.002$ for the intercept. What hypothesis was tested?
+
+- **A.** The two temperatures have equal means.
+- **B.** Residual scatter is constant.
+- **C.** The conditional mean hand temperature at room temperature 0°C equals zero.
+- **D.** Room temperature predicts hand temperature in the population.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** The conditional mean hand temperature at room temperature 0°C equals zero.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The intercept represents the model mean at predictor zero, beyond the observed range here. The slope test addresses predictive linear association.
+:::
+
+### Question 15 — Convert scaled slopes
+
+A sample has covariance $-12$, $s_x=4$, and $s_y=6$. What slope predicts $Y$ from $X$?
+
+- **A.** $-.50$
+- **B.** $-.33$
+- **C.** $-3.00$
+- **D.** $-.75$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** $-.75$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The slope is $\operatorname{cov}(X,Y)/s_x^2=-12/16=-.75$. The value $-.50$ is Pearson's $r$ because the scaling denominator there is $4(6)$.
+:::
+
+### Question 16 — Classical reference distributions
+
+A small regression study uses an independent sample and a skewed predictor. Which normality condition is relevant to exact classical slope tests?
+
+- **A.** Both marginal variables must have the same normal distribution.
+- **B.** The fitted values must be normally distributed.
+- **C.** The predictor must be normally distributed across the sample.
+- **D.** Errors are normally distributed at each predictor value under the model.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** Errors are normally distributed at each predictor value under the model.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Condition on the predictor when applying the classical reference distribution. The exact small-sample reasoning concerns errors about the conditional mean and also depends on linear form, independence and equal conditional variance. A skewed predictor alone gives no evidence against conditional error normality.
+:::
+
+# Section B — Written Practice
+
+### Integrated Problem 1 — Fit a sensor calibration
+
+Use the four synthetic pairs $(0,3)$, $(2,6)$, $(4,6)$, $(6,9)$. Find $SP$, $SS_X$, both coefficients, and all fitted values and residuals.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$SP=18$, $SS_X=20$, $\hat y=3.3+.90x$. Fits $3.3,5.1,6.9,8.7$ and residuals $-.3,.9,-.9,.3$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The means are 3 and 6. Multiplying centered values yields $9+0+0+9=18$. Squared predictor deviations sum to $9+1+1+9=20$. The centroid gives intercept $6-.9(3)=3.3$. Subtract each fitted value from its paired response and check that residuals sum to zero.
+:::
+
+### Integrated Problem 2 — Review rank and restricted range
+
+Five sorted stress scores are $2,2,4,6,9$ with corresponding sleep-hour ranks $5,4,3,2,1$. Give the stress ranks and Spearman correlation to three decimals. Explain one reason a study selecting only high-stress participants could produce a different association.
+
+::: {.callout-tip collapse="true" title="Answer"}
+Stress ranks $1.5,1.5,3,4,5$ and $r_s=-.975$ to three decimals. Selection could restrict observable variation.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Both rank means are 3. Centered cross-products sum to $-9.5$ and rank sums of squares are 9.5 and 10, so $r_s=-9.5/\sqrt{95}=-.974679$. Selecting a narrow predictor range changes the paired pattern available for estimation. Its impact is data-dependent.
+:::
+
+### Integrated Problem 3 — Evaluate a borderline result
+
+An observational model with intercept has $n=7$, $SS_{\mathrm{reg}}=48$, and $SS_{\mathrm{res}}=40$. Test overall fit at $\alpha=.05$ under the classical assumptions. Use $F_{\mathrm{crit}}(1,5)=6.608$. Give $R^2$ and distinguish the two results.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$F(1,5)=6.00$, $R^2=.5455$, fail to reject. The upper-tail $p\approx.0580$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Compare fitted MS 48 with residual MS $40/5=8$. The ratio 6 is below 6.608. The sample proportion is $48/(48+40)$, and the F reference distribution accounts for uncertainty with only five residual df.
+:::
+
+### Integrated Problem 4 — Read uncertainty bands (supplementary)
+
+A fitted value at 8 trials is 15. Two classical pointwise 95% intervals are $[12,18]$ and $[6,24]$. Identify the interval for the population mean and the one for a single future response. State their shared limitation.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$[12,18]$ is for the mean and $[6,24]$ for a new individual. Both depend on the model and how applicable the sample is to the new case.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Estimating the mean involves uncertainty about the fitted line. Predicting a future observation adds individual error around that mean, which widens the interval under the usual assumptions.
+:::
+
+### Integrated Problem 5 — Diagnose from two views
+
+A scatterplot shows a smooth rise followed by a plateau. Its linear residuals have the same scatter at all predictor values but their center is negative at low and high values and positive in the middle. Identify the main problem and describe one consequence.
+
+::: {.callout-tip collapse="true" title="Answer"}
+The conditional mean appears nonlinear. The fitted line overpredicts at the ends and underpredicts in the center.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Nonrandom residual centers signal form misspecification. Even spread around a changing center provides little evidence of a fan. The linear model can produce systematic prediction bias where the curve bends.
+:::
+
+### Integrated Problem 6 — Build an error budget
+
+A simple OLS fit with intercept on $n=14$ yields $SS_{\mathrm{total}}=96$ and $R^2=.375$. Recover explained SS, residual SS, and residual standard error.
+
+::: {.callout-tip collapse="true" title="Answer"}
+Model SS 36, residual SS 60, residual standard error $\sqrt5\approx2.236$ response units.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Multiply 96 by .375 to get 36 and subtract from 96 to get 60. Divide 60 by $14-2=12$ residual df before taking the square root.
+:::
+
+### Integrated Problem 7 — Change the fitted line by swapping variables
+
+A dataset has $r=.72$, $s_x=5$, $s_y=15$, $\bar x=20$, $\bar y=70$. Compute both regression slopes and predict $Y$ from $X=25$. Is the slope for predicting $X$ the reciprocal of the other?
+
+::: {.callout-tip collapse="true" title="Answer"}
+$b_{Y\mid X}=2.16$, $b_{X\mid Y}=.24$, and predicted $Y=80.8$. The slopes are not reciprocals.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Each slope uses the SD of its own outcome in the numerator. The $Y$ fit is $70+2.16(x-20)$, yielding 80.8. The product of slopes is $.5184=r^2$, so taking the reciprocal would wrongly imply a product of 1.
+:::
+
+### Integrated Problem 8 — Separate coefficient decisions
+
+A single-predictor fit to 16 observations reports intercept 12 with SE 3 and slope $-.60$ with SE .25. Under classical assumptions test each coefficient against zero, two-sided at .05. Use $t_{\mathrm{crit}}=\pm2.145$. Name one interpretation limit.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$t_a(14)=4.00$ and $t_b(14)=-2.40$. Reject both zero nulls. The slope is a fitted prediction change per unit within this simple model and does not establish causality.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Each estimate uses its own SE. Both magnitudes exceed 2.145. The slope test supports a negative population linear association under the test assumptions. The intercept refers to the mean at $x=0$ and may be of little practical use outside the observed range.
+:::
+
+# References
+
+Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE Publications.
+
+Privitera, G. J. (2024). *Statistics for the behavioral sciences* (4th ed.). SAGE Publications.
+
+Sigal, M. (2026, November 30). *Lecture 10: Correlation and the “ordinary least squares” regression model* [Lecture slides, annotated slides, and companion worksheet]. Simon Fraser University.
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(
+    '.callout[title="Answer"] > .callout-header[data-bs-toggle="collapse"], ' +
+    '.callout[title="Explanation"] > .callout-header[data-bs-toggle="collapse"]'
+  ).forEach(function (header) {
+    header.setAttribute("role", "button");
+    header.tabIndex = 0;
+    header.setAttribute("aria-label", header.parentElement.getAttribute("title"));
+    header.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        header.click();
+      }
+    });
+  });
+});
+</script>
+```
