@@ -1,0 +1,890 @@
+---
+title: "Practice Final Exam 2 — Weeks 1–10"
+toc-depth: 2
+toc-title: "Practice Exam Contents"
+format:
+  html:
+    html-math-method: mathml
+---
+
+# Exam Instructions
+
+**Recommended time: 120 minutes.**
+
+The scenarios and datasets are original and synthetic.
+
+- **Section A:** 38 cumulative multiple-choice questions from Weeks 1–10.
+- **Section B:** 5 integrated short-answer problems from Weeks 6–10.
+- For a timed practice run, allow about 55 minutes for Section A, 60 minutes for Section B, and 5 minutes to review.
+- Choose one answer per multiple-choice item. For integrated problems, show your calculations, state the statistical decision where asked, and interpret it in context.
+- Each **Answer** and **Explanation** starts collapsed. Try each item before opening either panel.
+- Use the course formulas you have practiced. Reference values are included for integrated problems that need them. The practice timing and counts follow the published Practice Midterms.
+
+# Section A — Multiple Choice
+
+### Question 1
+
+**Week 2**
+
+Which variable supports the statement that one value is twice another in the measurement units used?
+
+- **A.** Temperature in degrees Celsius
+- **B.** Finish position in a race
+- **C.** Course section number
+- **D.** Number of pages read
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** Number of pages read
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Zero pages means no pages read. Celsius zero is conventional, and finish positions and section IDs do not describe ratios of amounts.
+:::
+
+### Question 2
+
+**Week 4**
+
+A dataset is strongly right-skewed. What happens if every observation is converted to a z score using that dataset's positive SD?
+
+- **A.** The distribution becomes left-skewed.
+- **B.** The extreme values disappear.
+- **C.** The right skew remains.
+- **D.** The distribution becomes symmetric.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** The right skew remains.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Centering and rescaling by a positive constant preserve the distribution's shape and ordering.
+:::
+
+### Question 3
+
+**Week 8**
+
+Each participant rates two sound clips in randomized order. Which set of values does the paired test analyze?
+
+- **A.** The participant identification numbers
+- **B.** The two sample SDs subtracted from each other
+- **C.** The within-participant rating differences
+- **D.** Every rating treated as an independent observation
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** The within-participant rating differences
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Each pair produces one signed difference. The test uses the mean and SD of those differences.
+:::
+
+### Question 4
+
+**Week 4**
+
+An individual has $z=-1.25$ on a scale with mean 64 and SD 8. What is the raw score?
+
+- **A.** 62.75
+- **B.** 74
+- **C.** 56
+- **D.** 54
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 54
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Solve $x=\mu+z\sigma=64+(-1.25)(8)=54$.
+:::
+
+### Question 5
+
+**Week 9**
+
+A strong positive $r$ almost vanishes when one isolated observation is removed. What is the best next step?
+
+- **A.** Delete it automatically because it influences the result.
+- **B.** Assume the observation is genuine and rules out any uncertainty.
+- **C.** Inspect the observation and report the sensitivity of the relationship.
+- **D.** Report only the larger correlation because it uses more observations.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Inspect the observation and report the sensitivity of the relationship.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+An isolated point can have strong influence. Check for recording issues and show how conclusions depend on it.
+:::
+
+### Question 6
+
+**Week 5**
+
+A team wants to cut the standard error of a mean in half without changing population variability. How should it change an independent sample of 25 to achieve that goal?
+
+- **A.** Decrease it to about 12.
+- **B.** Increase it to 100.
+- **C.** Increase it to 75.
+- **D.** Increase it to 50.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Increase it to 100.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Because $SE$ is inversely proportional to $\sqrt n$, halving it requires doubling $\sqrt n$ and quadrupling $n$.
+:::
+
+### Question 7
+
+**Week 10**
+
+Suppose $S_{xx}=20$ and $S_{xy}=-30$. What is the least-squares slope?
+
+- **A.** $-1.50$
+- **B.** $+1.50$
+- **C.** $-.67$
+- **D.** $-10$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** $-1.50$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Divide the centered cross-product sum by the predictor's centered squared-deviation sum, $-30/20=-1.50$.
+:::
+
+### Question 8
+
+**Week 8**
+
+A study randomly allocates separate participants to one of three schedules. Its primary question is whether average accuracy differs across schedules. Which analysis best fits?
+
+- **A.** One-way independent-groups ANOVA
+- **B.** One-sample $t$ test of all scores combined
+- **C.** Spearman correlation on arbitrary treatment codes
+- **D.** Three separate paired $t$ tests
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** One-way independent-groups ANOVA
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+There is one factor with three levels and an independent quantitative observation per participant. The omnibus ANOVA tests equality of the three means.
+:::
+
+### Question 9
+
+**Week 2**
+
+A researcher wants to compare counts of four unordered preferred commute modes. Which display best matches the variable?
+
+- **A.** A cumulative curve using an arbitrary category order
+- **B.** A scatterplot requiring a pair of measurements per person
+- **C.** A bar chart with one separated bar per mode
+- **D.** A histogram with adjacent numerical intervals
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** A bar chart with one separated bar per mode
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The commute categories are nominal. Separate bars compare their frequencies without suggesting a numerical continuum.
+:::
+
+### Question 10
+
+**Week 6**
+
+A two-sided study reports $p=.42$. Which conclusion is justified?
+
+- **A.** There is a 42% chance the treatment works.
+- **B.** The study did not supply strong evidence of a nonzero effect.
+- **C.** The population effect is exactly zero.
+- **D.** Failure to reject demonstrates equivalent treatments.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** The study did not supply strong evidence of a nonzero effect.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A large p value signals limited evidence against the tested null. Equivalence requires an appropriate design and a specified equivalence margin.
+:::
+
+### Question 11
+
+**Week 2**
+
+What is the midpoint of a score class running from 32 through 38?
+
+- **A.** 36
+- **B.** 6
+- **C.** 34
+- **D.** 35
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 35
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Average the endpoints, $(32+38)/2=35$. Subtracting them gives a span, a different quantity.
+:::
+
+### Question 12
+
+**Week 6**
+
+A sample mean is 56, the null mean is 50 and the population SD is 12. What population-SD-standardized mean difference does the sample estimate?
+
+- **A.** .50
+- **B.** .12
+- **C.** 2.00
+- **D.** 6.00
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** .50
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The standardized mean difference is $(56-50)/12=.50$. A test statistic would use the sample mean's standard error instead.
+:::
+
+### Question 13
+
+**Week 9**
+
+Across paired observations, positive deviations in one variable mostly align with negative deviations in the other. What is suggested about covariance?
+
+- **A.** It is the same numerical quantity as $r$ regardless of units.
+- **B.** It must be positive because absolute deviations are positive.
+- **C.** It is negative if those negative products dominate.
+- **D.** It must be exactly zero because deviations sum to zero.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** It is negative if those negative products dominate.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Covariance averages products of paired deviations. Opposite signs give negative products.
+:::
+
+### Question 14
+
+**Week 7**
+
+Using the same sample, which change widens a two-sided interval for the mean?
+
+- **A.** Lowering the critical multiplier
+- **B.** Increasing confidence from 95% to 99%
+- **C.** Replacing 95% with 90%
+- **D.** Reducing the sample SD while holding all else fixed
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Increasing confidence from 95% to 99%
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Greater confidence uses a larger critical multiplier with the same estimated SE. The margin of error increases.
+:::
+
+### Question 15
+
+**Week 10**
+
+What does ordinary least squares minimize in a regression predicting $Y$ from $X$?
+
+- **A.** The sum of signed vertical residuals
+- **B.** The total sum of squares around the outcome mean
+- **C.** The sum of squared horizontal distances
+- **D.** The sum of squared vertical residuals
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** The sum of squared vertical residuals
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Residuals measure observed minus fitted $Y$ at each observed $X$. OLS minimizes their squared sum.
+:::
+
+### Question 16
+
+**Week 3**
+
+A study records mean scores of 12 for 10 morning participants and 18 for 20 afternoon participants. What is the combined mean?
+
+- **A.** 14
+- **B.** 16
+- **C.** 15
+- **D.** 30
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** 16
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The total is $10(12)+20(18)=480$ across 30 participants, giving 16. The larger group contributes more weight.
+:::
+
+### Question 17
+
+**Week 9**
+
+If $r=-.60$ between two quantitative variables, what proportion of response variation is explained by a simple linear regression with an intercept?
+
+- **A.** $-.36$
+- **B.** .36
+- **C.** .40
+- **D.** .60
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** .36
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+With one predictor and an intercept, $R^2=r^2=(-.60)^2=.36$. The sign indicates direction but does not carry to the squared measure.
+:::
+
+### Question 18
+
+**Week 7**
+
+For $n=16$, $\bar x=31$, $s=8$ and null mean 35, what is the one-sample $t$ statistic?
+
+- **A.** $+2.00$
+- **B.** $-0.50$
+- **C.** $-4.00$
+- **D.** $-2.00$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** $-2.00$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The estimated SE is $8/4=2$. The numerator is $31-35=-4$, hence $t=-2.00$.
+:::
+
+### Question 19
+
+**Week 3**
+
+What is the median of the ordered sample $3,9,9,11,16,30$?
+
+- **A.** 10
+- **B.** 13
+- **C.** 11
+- **D.** 9
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** 10
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+With six values, average the third and fourth, $(9+11)/2=10$. The repeated 9 is the mode.
+:::
+
+### Question 20
+
+**Week 4**
+
+If about 84.13% of observations from a normal model are below $z=1.00$, what percentage is above it?
+
+- **A.** 68.26%
+- **B.** 84.13%
+- **C.** 34.13%
+- **D.** 15.87%
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 15.87%
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The areas below and above the cutoff sum to 100%, so the upper tail is $100-84.13=15.87\%$.
+:::
+
+### Question 21
+
+**Week 6**
+
+A useful memory intervention truly raises the population mean, but the study fails to reject a null of no improvement. What happened?
+
+- **A.** A Type II error
+- **B.** A correct rejection
+- **C.** A correct decision under a true null
+- **D.** A Type I error
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** A Type II error
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The statistical decision missed a real improvement. Power is the probability of detecting such an improvement under the specified conditions.
+:::
+
+### Question 22
+
+**Week 8**
+
+A one-way ANOVA has $SS_T=144$ and $SS_B=36$. What is $SS_W$?
+
+- **A.** 4
+- **B.** 108
+- **C.** .25
+- **D.** 180
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** 108
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Total variability partitions additively. $SS_W=144-36=108$.
+:::
+
+### Question 23
+
+**Week 6**
+
+A test yields $p=.027$. What are the decisions at .05 and .01?
+
+- **A.** Fail to reject at .05 and reject at .01.
+- **B.** Fail to reject at both thresholds.
+- **C.** Reject at .05 and fail to reject at .01.
+- **D.** Reject at both thresholds.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Reject at .05 and fail to reject at .01.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The p value is below .05 and above .01. Only the first threshold is met.
+:::
+
+### Question 24
+
+**Week 1**
+
+Two pre-existing classrooms use different feedback procedures assigned by the school. Students were not randomly assigned. Which description best fits the comparison?
+
+- **A.** Case study of one student
+- **B.** Quasi-experimental
+- **C.** One-sample survey of preference
+- **D.** Randomized experiment
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Quasi-experimental
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A procedure differs between intact classrooms, with no random assignment to conditions. Classroom characteristics could also explain a score difference.
+:::
+
+### Question 25
+
+**Week 7**
+
+Two independent groups have very unequal sizes and visibly different spreads. Which two-group mean procedure avoids assuming equal population variances?
+
+- **A.** A one-sample $z$ test with known SD
+- **B.** The paired-samples $t$ test
+- **C.** Welch's independent-samples $t$ test
+- **D.** The pooled independent-samples $t$ test
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Welch's independent-samples $t$ test
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Welch estimates each group's variance contribution separately and adjusts the degrees of freedom.
+:::
+
+### Question 26
+
+**Week 5**
+
+On one trial, a participant hears either a high tone with probability .25, a low tone with probability .40, or silence. What is the probability of hearing either tone?
+
+- **A.** .10
+- **B.** .65
+- **C.** .40
+- **D.** .35
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** .65
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The tone outcomes are mutually exclusive, so their probabilities add. Multiplying would not compute their union.
+:::
+
+### Question 27
+
+**Week 7**
+
+A pooled statistic comparing groups A minus B is $t=-2.40$. If the same data are analyzed as B minus A, what changes for a two-sided test?
+
+- **A.** Both the p value and the degrees of freedom are halved.
+- **B.** The p value changes because the denominator changes.
+- **C.** The statistic becomes $+2.40$ and the p value stays the same.
+- **D.** The statistic stays $-2.40$ and the p value doubles.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** The statistic becomes $+2.40$ and the p value stays the same.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Reversing the difference changes the numerator's sign. The SE and degrees of freedom are unchanged and the two-sided tail area uses the magnitude.
+:::
+
+### Question 28
+
+**Week 3**
+
+A technician adds 5 to every observation. Which pair of changes is correct?
+
+- **A.** The mean and SD both stay the same.
+- **B.** The mean stays the same and the SD rises by 5.
+- **C.** The mean and SD both increase by 5.
+- **D.** The mean increases by 5 and the SD stays the same.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** The mean increases by 5 and the SD stays the same.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Each observation and its new mean move by the same amount, so their deviations are unchanged.
+:::
+
+### Question 29
+
+**Week 8**
+
+The group means and between-group mean square stay fixed, but observations cluster more tightly within each group. What happens to $F$?
+
+- **A.** It increases as $MS_W$ decreases.
+- **B.** It stays fixed because means are fixed.
+- **C.** It becomes negative.
+- **D.** It decreases as $MS_W$ decreases.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** It increases as $MS_W$ decreases.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Within-group mean square is the denominator. A smaller positive denominator gives a larger $F$.
+:::
+
+### Question 30
+
+**Week 1**
+
+Let $x=(2,6,4)$ and $y=(7,3,4)$ in paired order. What is $\sum_i(x_i-y_i)$?
+
+- **A.** $-8$
+- **B.** $26$
+- **C.** $2$
+- **D.** $-2$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** $-2$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Subtract within each pair, giving $-5,3,0$. Their sum is $-2$, also equal to $12-14$.
+:::
+
+### Question 31
+
+**Week 10**
+
+A model with $x$ in kilometers predicts travel time. Its intercept is 5 minutes, and observed routes range from 4 to 18 km. What does the intercept mean mathematically?
+
+- **A.** Exactly five minutes of variation remain unexplained.
+- **B.** The mean observed time is 5 minutes.
+- **C.** The fitted time at zero kilometers is 5 minutes, outside the observed range.
+- **D.** Every extra kilometer adds 5 minutes.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** The fitted time at zero kilometers is 5 minutes, outside the observed range.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The intercept is the fitted response at $x=0$. Interpreting it substantively here requires extrapolation.
+:::
+
+### Question 32
+
+**Week 9**
+
+Measured quiet study time and course scores correlate positively. Which extra explanation is compatible with the correlation?
+
+- **A.** A third variable is impossible if $r$ is significant.
+- **B.** Prior motivation could affect both study time and course scores.
+- **C.** The fitted association cannot coexist with measurement error.
+- **D.** Increasing quiet time has been shown to cause exactly the observed difference.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Prior motivation could affect both study time and course scores.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+An observational association can arise from common causes or other pathways. Significance of $r$ does not distinguish them.
+:::
+
+### Question 33
+
+**Week 5**
+
+A normal population has SD 10. Which is more variable, one randomly selected score or a mean based on 25 independent scores?
+
+- **A.** One score, with SD 10 versus SE 2 for the mean.
+- **B.** They are equally variable because both are centered at the same mean.
+- **C.** The answer depends on the population mean.
+- **D.** The mean, with SE 50.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** One score, with SD 10 versus SE 2 for the mean.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A single score has SD 10. The mean's SD is $10/\sqrt{25}=2$.
+:::
+
+### Question 34
+
+**Week 10**
+
+Residuals are mostly positive at both ends of the fitted range and mostly negative near the middle. What is the principal concern?
+
+- **A.** The sample mean of residuals must be positive.
+- **B.** The residuals are necessarily independent.
+- **C.** Curvature omitted by the linear mean model
+- **D.** The slope must be exactly zero.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Curvature omitted by the linear mean model
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The systematic sign reversal suggests the fitted line misses a curved pattern. A residual plot should show scatter around zero without systematic location changes.
+:::
+
+### Question 35
+
+**Week 1**
+
+A librarian computes the mean visit duration of 75 sampled visitors. Which quantity is a parameter?
+
+- **A.** The mean visit duration of all visitors in the target population
+- **B.** The reported mean of the 75 visitors
+- **C.** The median of the sampled durations
+- **D.** The number of sampled visitors
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** The mean visit duration of all visitors in the target population
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The parameter summarizes the entire target population. The reported mean and median summarize the sample.
+:::
+
+### Question 36
+
+**Week 5**
+
+The observations are independent draws from a normal population. What is the shape of the sampling distribution of the mean for $n=6$?
+
+- **A.** Student's $t$ because $n<30$
+- **B.** Uniform
+- **C.** Always right-skewed at this sample size
+- **D.** Normal
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** Normal
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A mean of independent normal observations is normal at any sample size. A $t$ reference applies to a different statistic when the SD is estimated.
+:::
+
+### Question 37
+
+**Week 10**
+
+A simple regression with an intercept uses 20 observations. What degrees of freedom label the $F$ test for the slope?
+
+- **A.** 1 and 19
+- **B.** 19 and 18
+- **C.** 2 and 18
+- **D.** 1 and 18
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 1 and 18
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+There is one slope in the numerator. Estimating both intercept and slope leaves $20-2=18$ residual degrees of freedom.
+:::
+
+### Question 38
+
+**Week 9**
+
+A survey records whether each respondent cycles to campus and whether they own a helmet, with both answers coded yes or no. Which association measure is designed for this setup?
+
+- **A.** Phi
+- **B.** Pooled standard deviation
+- **C.** Point-biserial with a quantitative response
+- **D.** Spearman on a continuous response
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** Phi
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Both variables are binary, so phi is the appropriate named coefficient for the two-by-two table.
+:::
+
+# Section B — Integrated Short Answer
+
+### Integrated Problem 1
+
+**Week 6**
+
+A sensory lab uses a lower-tail $z$ test to check whether a revised protocol reduces the mean response time below the benchmark of 30 seconds. Independent samples contain 25 observations and $\sigma=10$ seconds is known. Assume normally distributed times. Use $\alpha=.05$ and lower critical $z=-1.645$. The observed mean is 26.5 seconds.
+
+a. State the hypotheses and find the rejection cutoff in raw mean units.  
+b. Compute the observed $z$, give the decision, and interpret it. The lower-tail area at $z=-1.75$ is .0401.  
+c. If the true mean is 27 seconds, find power and the Type II error probability. Use $\Phi(-.145)\approx.442$.  
+d. Explain which probability changes if the true reduction is larger with $n$ and alpha fixed.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. Test $H_0:\mu=30$ at the null boundary against $H_1:\mu<30$. $SE=10/5=2$. Reject for $\bar x$ at or below $30-1.645(2)=26.71$.  
+b. $z=(26.5-30)/2=-1.75$, $p=.0401$. Reject. The data support a lower mean under the revised protocol.  
+c. Power is $P_{\mu=27}(\bar X\le26.71)=\Phi[(26.71-27)/2]\approx.442$. $\beta=1-.442=.558$.  
+d. Power rises and $\beta$ falls.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Use the null distribution to set the cutoff. Then keep that cutoff fixed and center the alternative distribution at 27 to calculate detection probability. A larger true reduction shifts more of the alternative distribution into the lower rejection region.
+:::
+
+### Integrated Problem 2
+
+**Week 7**
+
+Eight independently selected trainees complete a reaction task. Their scores are $8,11,9,14,13,10,12,11$. Compare the population mean with the target of 10, two-sided at .05. Population SD is unknown. Assume a normal population and use critical $t^*=2.365$.
+
+a. Compute the mean, sample SD and estimated SE.  
+b. State the hypotheses and compute the test statistic and df. Decide.  
+c. Calculate the 95% CI and explain what the result says about the target.  
+d. Why would using the standard normal reference be inappropriate here?
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. $\bar x=88/8=11$. Squared deviations sum to 28, so $s=\sqrt{28/7}=2$ and $SE=2/\sqrt8=.7071$.  
+b. $H_0:\mu=10$, $H_1:\mu\ne10$. $t=(11-10)/.7071=1.414$, $df=7$. Fail to reject ($p=.2002$).  
+c. $11\pm2.365(.7071)\approx[9.33,12.67]$. The data are compatible with a mean of 10 under the model.  
+d. The standard error was estimated using the sample SD from only eight trainees. Use the $t_7$ reference.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The estimated SE differs from the SD of individual scores. The $t$ reference allows for uncertainty in estimating it. A mean of 10 lying inside the interval agrees with the two-sided test, while the full interval shows the range of plausible effect sizes.
+:::
+
+### Integrated Problem 3
+
+**Week 8**
+
+Six people each complete a route with and without an audio cue in randomized order. The recorded outcome is the number of correctly recalled landmarks. The paired counts are shown below.
+
+| Person | Without cue | With cue |
+|---:|---:|---:|
+| 1 | 5 | 7 |
+| 2 | 6 | 10 |
+| 3 | 7 | 8 |
+| 4 | 5 | 8 |
+| 5 | 8 | 11 |
+| 6 | 8 | 7 |
+
+a. Identify the appropriate test and form with-minus-without differences.  
+b. Compute the difference mean, SD, SE, test statistic and df. Use a two-sided test at .05 with critical $|t|=2.571$.  
+c. Make the decision and interpret the direction in context.  
+d. Explain one advantage of randomized condition order.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. Paired-samples $t$. The differences are $2,4,1,3,3,-1$.  
+b. $\bar D=12/6=2$. Squared deviations sum to 16. Thus $s_D=\sqrt{16/5}=1.789$, $SE_D=1.789/\sqrt6=.7303$ and $t=2/.7303=2.739$, $df=5$.  
+c. Reject $H_0:\mu_D=0$ ($p=.0409$). Recall was higher with the cue by two landmarks on average in the sample.  
+d. Randomizing order helps avoid confounding cue condition with practice or fatigue.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The unit of analysis is the person. Each contributes one difference, leaving six independent differences if people are independent. There is one negative difference, which illustrates that a positive mean effect need not occur for every individual.
+:::
+
+### Integrated Problem 4
+
+**Week 9**
+
+Two reviewers independently rank six project proposals, with rank 1 best. The ranks are complete and untied.
+
+| Proposal | Reviewer A | Reviewer B |
+|:--|---:|---:|
+| P | 1 | 2 |
+| Q | 2 | 1 |
+| R | 3 | 4 |
+| S | 4 | 3 |
+| T | 5 | 6 |
+| U | 6 | 5 |
+
+a. Choose a suitable coefficient and explain why.  
+b. Find each rank difference, the sum of squared differences and the coefficient.  
+c. Interpret the result. Would it demonstrate identical rankings?  
+d. Predict what happens to the coefficient if Reviewer B's ranks are coded in reverse.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. Spearman correlation because both inputs are ranks on the same proposals.  
+b. A minus B gives $-1,1,-1,1,-1,1$, so $\sum d_i^2=6$. $r_s=1-6(6)/[6(6^2-1)]=.8286$.  
+c. The orderings have a strong positive association, with each adjacent pair swapped.  
+d. $r_s$ becomes $-.8286$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Spearman correlation is Pearson correlation of the ranks. Reversing B applies $r_i'=7-r_i$ to every B rank, which reverses the covariance sign and preserves its magnitude. The high positive result for the original coding summarizes ordering, while the table shows the disagreements.
+:::
+
+### Integrated Problem 5
+
+**Week 10**
+
+Calibrations at settings $x=0,1,2,3$ produce readings $y=2,2,4,8$ in order. Compare candidate lines A, $\hat y=1+2x$, and B, $\hat y=.5+2.1x$.
+
+a. For each line, list the four fitted values and signed residuals.  
+b. Compute each residual sum of squares and select the better of the two by the least-squares criterion.  
+c. Verify which line, if either, is the OLS fit using the centered-sums formulas.  
+d. Describe the residual sign pattern for the OLS fit and suggest what you would check before using it to extrapolate.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. A yields fitted values $(1,3,5,7)$ and residuals $(1,-1,-1,1)$. B yields $(.5,2.6,4.7,6.8)$ and $(1.5,-.6,-.7,1.2)$.  
+b. $SSE_A=1+1+1+1=4$. $SSE_B=2.25+.36+.49+1.44=4.54$. A fits better.  
+c. $\bar x=1.5$, $\bar y=4$, $S_{xx}=5$, and $S_{xy}=10$. Thus $b=10/5=2$ and $a=4-2(1.5)=1$. A is the OLS line.  
+d. Residuals are positive at both ends and negative in the middle. Check for curvature with additional calibration observations before predicting outside 0–3.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Residuals compare observed and fitted outcomes at the same setting. Squaring prevents positive and negative residuals from canceling and gives larger errors more weight. The centered sums verify the optimum over all lines with an intercept, while the sign pattern suggests that even the best linear fit may miss structure.
+:::
+
+# Coverage Check
+
+| Week | Core emphasis | Multiple choice | Integrated problem |
+|---:|:---|---:|---:|
+| 1 | Research design, sampling, operational definitions and notation | 3 | — |
+| 2 | Measurement, frequency distributions and data displays | 3 | — |
+| 3 | Center, variability and transformations | 3 | — |
+| 4 | Standard scores and the normal distribution | 3 | — |
+| 5 | Probability, standard error and the sampling distribution | 4 | — |
+| 6 | Hypothesis tests, decisions, power and effect size | 4 | 1 |
+| 7 | One-sample and independent-samples t procedures | 4 | 2 |
+| 8 | Repeated measures and one-way ANOVA | 4 | 3 |
+| 9 | Pearson and alternative correlation coefficients | 5 | 4 |
+| 10 | OLS regression, interpretation and diagnostics | 5 | 5 |

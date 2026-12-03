@@ -1,0 +1,872 @@
+---
+title: "Practice Final Exam 3 — Weeks 1–10"
+toc-depth: 2
+toc-title: "Practice Exam Contents"
+format:
+  html:
+    html-math-method: mathml
+---
+
+# Exam Instructions
+
+**Recommended time: 120 minutes.**
+
+The scenarios and datasets are original and synthetic.
+
+- **Section A:** 38 cumulative multiple-choice questions from Weeks 1–10.
+- **Section B:** 5 integrated short-answer problems from Weeks 6–10.
+- For a timed practice run, allow about 55 minutes for Section A, 60 minutes for Section B, and 5 minutes to review.
+- Choose one answer per multiple-choice item. For integrated problems, show your calculations, state the statistical decision where asked, and interpret it in context.
+- Each **Answer** and **Explanation** starts collapsed. Try each item before opening either panel.
+- Use the course formulas you have practiced. Reference values are included for integrated problems that need them. The practice timing and counts follow the published Practice Midterms.
+
+# Section A — Multiple Choice
+
+### Question 1
+
+**Week 8**
+
+Which description matches the usual one-way ANOVA $F$ test?
+
+- **A.** A statistic confined between zero and one
+- **B.** A signed statistic evaluated equally in both tails
+- **C.** A nonnegative statistic evaluated in the upper tail
+- **D.** A statistic whose lower tail indicates larger treatment differences
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** A nonnegative statistic evaluated in the upper tail
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The ratio of mean squares is nonnegative. Unusually large ratios provide evidence against equal population means.
+:::
+
+### Question 2
+
+**Week 7**
+
+Group A has $n=5,s^2=16$ and group B has $n=9,s^2=4$. What is the pooled variance?
+
+- **A.** 20
+- **B.** 10
+- **C.** 8
+- **D.** 12
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** 8
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Weight the sample variances by their degrees of freedom. $[4(16)+8(4)]/12=8$.
+:::
+
+### Question 3
+
+**Week 9**
+
+A course records pass/fail status and quantitative study hours. Which named coefficient measures their relationship?
+
+- **A.** A pooled standard error
+- **B.** Phi
+- **C.** A correlation of two interval ranks only
+- **D.** Point-biserial
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** Point-biserial
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Point-biserial is Pearson correlation with one variable coded into two values and the other quantitative.
+:::
+
+### Question 4
+
+**Week 4**
+
+At an individual raw score of 72, $z=-1.60$. Which statement must hold?
+
+- **A.** The raw score must be below zero.
+- **B.** The population mean is higher than 72.
+- **C.** The proportion below the score is negative.
+- **D.** The population SD is negative.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** The population mean is higher than 72.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+With positive SD, the sign of $z$ matches the sign of $x-\mu$. A negative $z$ implies $x<\mu$.
+:::
+
+### Question 5
+
+**Week 10**
+
+Two models use the same students and outcome units. Model A has residual mean square 9 and model B has residual mean square 4. What are their residual standard errors?
+
+- **A.** 81 and 16
+- **B.** 4.5 and 2
+- **C.** 3 and 2
+- **D.** 9 and 4
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** 3 and 2
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Residual standard error is the square root of residual mean square. Taking that root converts squared response units back to response units.
+:::
+
+### Question 6
+
+**Week 5**
+
+Two populations have the same mean, with SDs 6 and 12. Independent samples of size 36 are taken from each. What are their standard errors?
+
+- **A.** .17 and .33
+- **B.** 6 and 12
+- **C.** 1 and 2
+- **D.** 36 and 72
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** 1 and 2
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Divide each population SD by $\sqrt{36}=6$. Doubling the population SD doubles the SE at fixed sample size.
+:::
+
+### Question 7
+
+**Week 8**
+
+A pre/post study enrolls 15 people, but three miss the posttest. A paired analysis uses complete pairs only. What degrees of freedom does it use?
+
+- **A.** 14
+- **B.** 12
+- **C.** 26
+- **D.** 11
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 11
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Twelve participants supply usable differences. A paired test uses $n_D-1=11$.
+:::
+
+### Question 8
+
+**Week 4**
+
+Measurements follow a normal model with mean 20 and SD 3. Which cutoff has the same upper-tail area as the lower-tail area below 14?
+
+- **A.** 23
+- **B.** 17
+- **C.** 14
+- **D.** 26
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 26
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A score of 14 is two SDs below 20. Symmetry puts the matching upper cutoff two SDs above, at 26.
+:::
+
+### Question 9
+
+**Week 8**
+
+Four groups have $SS_B=81$. What is $MS_B$?
+
+- **A.** 27
+- **B.** 20.25
+- **C.** 243
+- **D.** 81
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** 27
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Between-group degrees of freedom are $4-1=3$. Divide $81/3=27$.
+:::
+
+### Question 10
+
+**Week 1**
+
+For $x=(3,5,8,12)$, what is $\sum_i(x_i-2)$?
+
+- **A.** 26
+- **B.** 20
+- **C.** 28
+- **D.** 36
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** 20
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The original sum is 28. Subtract 2 from each of four observations, giving $28-4(2)=20$.
+:::
+
+### Question 11
+
+**Week 5**
+
+Two independent computerized checks pass with probabilities .90 and .80. What is the probability both pass?
+
+- **A.** .10
+- **B.** .98
+- **C.** .85
+- **D.** .72
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** .72
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Independence makes the joint probability the product, $.90(.80)=.72$.
+:::
+
+### Question 12
+
+**Week 6**
+
+A laboratory asks whether its new procedure changes the target reading of 40 in either direction. What is the appropriate alternative?
+
+- **A.** $\mu>40$
+- **B.** $\mu<40$
+- **C.** $\mu\ne40$
+- **D.** $\bar x=40$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** $\mu\ne40$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A change in either direction is a two-sided claim about the population mean.
+:::
+
+### Question 13
+
+**Week 3**
+
+All six values in a sample are 14. What is the sample SD?
+
+- **A.** 0
+- **B.** Undefined because no scores vary
+- **C.** $14/\sqrt 6$
+- **D.** 14
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** 0
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Every deviation from the sample mean is zero. The squared-deviation sum is zero and $n-1=5$ is positive.
+:::
+
+### Question 14
+
+**Week 2**
+
+A stopwatch records completion times rounded to the nearest second. Which statement is best?
+
+- **A.** Underlying duration becomes nominal because times are labels.
+- **B.** Underlying duration is continuous even though the recording is rounded.
+- **C.** The recorded times prove that duration has no possible values between seconds.
+- **D.** The measurement is ordinal because durations can be ranked.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Underlying duration is continuous even though the recording is rounded.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Duration can vary continuously. The instrument or recording rule limits the available precision.
+:::
+
+### Question 15
+
+**Week 9**
+
+A study measures the relationship between preparation and performance only among students who passed a high preparation cutoff. What is a plausible consequence?
+
+- **A.** The restricted predictor range can weaken the observed association compared with the full range.
+- **B.** Pearson $r$ must rise to exactly 1.
+- **C.** Restriction guarantees that all confounders disappear.
+- **D.** Restricting preparation changes only its mean and never affects $r$.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** The restricted predictor range can weaken the observed association compared with the full range.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A narrower predictor range can reduce the visible systematic signal relative to remaining variability. The subset correlation need not generalize to the full population.
+:::
+
+### Question 16
+
+**Week 2**
+
+In a histogram with equal-width bins, most observations are crowded at high scores with a thin tail stretching to low scores. How should its shape be described?
+
+- **A.** Symmetric merely because bin widths are equal
+- **B.** Uniform
+- **C.** Right-skewed
+- **D.** Left-skewed
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** Left-skewed
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Skew follows the direction of the longer tail, toward the low end here.
+:::
+
+### Question 17
+
+**Week 8**
+
+Why can matching repeated observations within people improve precision?
+
+- **A.** Pairing doubles the effective number of independent people.
+- **B.** Matching forces the difference SD to be zero.
+- **C.** Pairing guarantees all practice effects are removed.
+- **D.** Stable person-to-person differences can cancel in the paired difference.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** Stable person-to-person differences can cancel in the paired difference.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A person's stable baseline contributes to both measurements. Subtraction can remove much of that shared variation.
+:::
+
+### Question 18
+
+**Week 6**
+
+A preregistered upper-tail z test rejects for $z\ge1.645$. The result is $z=1.40$. Which decision follows?
+
+- **A.** Reject because the result is positive.
+- **B.** Fail to reject because the statistic is below the cutoff.
+- **C.** Change to a lower-tail test and reject.
+- **D.** Reject because 1.40 exceeds .05.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Fail to reject because the statistic is below the cutoff.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The observed statistic has not entered the prespecified upper rejection region, even though its direction matches the prediction.
+:::
+
+### Question 19
+
+**Week 9**
+
+Datasets A and B have the same positive $r$ and the same predictor SD. Dataset B has twice the response SD. What follows for predicting the response from the predictor?
+
+- **A.** The slopes must be equal because the correlations are equal.
+- **B.** A's simple regression slope is twice B's.
+- **C.** B's simple regression slope is twice A's.
+- **D.** B's slope switches sign.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** B's simple regression slope is twice A's.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The slope is $r(s_y/s_x)$. Doubling the response SD at fixed $r$ and predictor SD doubles it.
+:::
+
+### Question 20
+
+**Week 7**
+
+Why is a small-df $t$ reference wider-tailed than a standard normal reference?
+
+- **A.** The estimated denominator adds sampling variability.
+- **B.** The reference includes only positive values.
+- **C.** The sample mean must always be biased.
+- **D.** The null hypothesis uses a different population mean.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** The estimated denominator adds sampling variability.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The sample SD can be quite variable at small $n$. Occasional small estimates produce more extreme standardized values.
+:::
+
+### Question 21
+
+**Week 1**
+
+Volunteers from one club are randomly assigned to use paper or tablet notes. What does random assignment directly support?
+
+- **A.** Representativeness of all college students
+- **B.** Comparability of study conditions for estimating an effect among the participants
+- **C.** Selection of a random sample from the entire college
+- **D.** Elimination of all measurement error
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Comparability of study conditions for estimating an effect among the participants
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Assignment helps balance pre-existing characteristics across conditions. Recruitment determines who the participants represent.
+:::
+
+### Question 22
+
+**Week 4**
+
+One student has $z=-.50$ in chemistry and $z=-.50$ in physics. What does that establish?
+
+- **A.** Exactly half of each class scored below the student.
+- **B.** The raw scores in both subjects are identical.
+- **C.** Both scores are one-half SD below their own means.
+- **D.** The two subjects have equal SDs.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Both scores are one-half SD below their own means.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A z score gives standardized distance and direction. It does not fix raw units or a percentile without shape information.
+:::
+
+### Question 23
+
+**Week 2**
+
+A certification score class contains 14 of 56 candidates. What relative frequency belongs to that class?
+
+- **A.** .75
+- **B.** .14
+- **C.** .40
+- **D.** .25
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** .25
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Divide the count in the class by the total count, $14/56=.25$.
+:::
+
+### Question 24
+
+**Week 9**
+
+The scatterplot rises consistently but flattens at higher values. Which approach targets the monotonic pattern using ranks?
+
+- **A.** Spearman correlation
+- **B.** An independent-samples mean test
+- **C.** Pearson correlation with the original values as the only possible analysis
+- **D.** Phi after ignoring the ordered scores
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** Spearman correlation
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Spearman uses the rank order of each variable, so a monotonic relationship can be strong even when its raw-scale form is curved.
+:::
+
+### Question 25
+
+**Week 5**
+
+Two normal populations have the same mean but different SDs. At the same sample size, which gives a higher probability that $\bar X$ lies within two raw units of the common mean?
+
+- **A.** The population with the smaller SD
+- **B.** The population with the larger SD
+- **C.** The one with the higher mean
+- **D.** Both must give identical probabilities.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** The population with the smaller SD
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The smaller SD gives a smaller SE. The fixed interval spans more standard errors on either side of the common mean.
+:::
+
+### Question 26
+
+**Week 6**
+
+A very large trial detects a mean difference of .1 minute with $p<.001$. What should a decision-maker check before changing policy?
+
+- **A.** Whether the sample size makes estimation unnecessary
+- **B.** Whether .1 minute is practically meaningful and how precisely it was estimated
+- **C.** Whether the null is now exactly .001 likely
+- **D.** Whether $p<.001$ proves the effect is large
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** Whether .1 minute is practically meaningful and how precisely it was estimated
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A large sample can make a small difference precisely detectable. Effect size and its uncertainty help assess practical value.
+:::
+
+### Question 27
+
+**Week 3**
+
+Two ordered samples have the same minimum and maximum, but one clusters near the center and the other near the endpoints. Which statement is guaranteed?
+
+- **A.** The sample variances must be zero.
+- **B.** The means must equal the midpoint of the extremes.
+- **C.** The two ranges are equal.
+- **D.** The two SDs are equal.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** The two ranges are equal.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The range uses only the maximum minus the minimum. Measures based on all deviations can differ.
+:::
+
+### Question 28
+
+**Week 10**
+
+An OLS fit with intercept has slope 2.5 and the observed means are $\bar x=4$ and $\bar y=13$. What is the intercept?
+
+- **A.** 3
+- **B.** 23
+- **C.** 10
+- **D.** 13
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** 3
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The line passes through $(\bar x,\bar y)$. Substitute to obtain $a=13-2.5(4)=3$.
+:::
+
+### Question 29
+
+**Week 1**
+
+Which statement goes beyond describing the sample?
+
+- **A.** The study estimates a difference in mean recall for the community from which the participants were sampled.
+- **B.** Five participants recalled exactly 12 words.
+- **C.** The largest observed recall was 22 words.
+- **D.** The 24 participants had a mean recall of 14 words.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** The study estimates a difference in mean recall for the community from which the participants were sampled.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+An estimate for the community draws an inference from the observed sample. The other statements summarize observed outcomes.
+:::
+
+### Question 30
+
+**Week 3**
+
+Five observations average 12. A sixth score of 18 is added. What is the new mean?
+
+- **A.** 18
+- **B.** 13
+- **C.** 15
+- **D.** 12
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** 13
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The sum increases from $5(12)=60$ to 78. Divide by the new sample size of six.
+:::
+
+### Question 31
+
+**Week 5**
+
+A simulation draws 2,000 samples of size 12 and computes a mean for each. Which values form the simulated sampling distribution?
+
+- **A.** The 2,000 population means
+- **B.** The 2,000 sample means
+- **C.** The 12 observations from the final sample
+- **D.** The 24,000 individual observations pooled together
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** The 2,000 sample means
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Each simulated repetition contributes one statistic. The histogram of those statistics approximates the sampling distribution for this sample size.
+:::
+
+### Question 32
+
+**Week 10**
+
+A point lies far from the mean of $X$ but close to the fitted line. What can be concluded just from its location?
+
+- **A.** It cannot have high leverage unless its response is extreme.
+- **B.** It necessarily has the largest absolute residual.
+- **C.** It must be deleted before fitting.
+- **D.** It has high leverage, and its actual influence needs assessment.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** It has high leverage, and its actual influence needs assessment.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Leverage concerns unusual predictor values. Influence concerns how much the fit changes and can be checked by refitting or using an influence diagnostic.
+:::
+
+### Question 33
+
+**Week 7**
+
+An independent-groups test gives $t(18)=2.30$ for A minus B, $p=.033$. Which report is appropriate at .05?
+
+- **A.** A scored higher on average in the sample, and the result was significant at .05.
+- **B.** Every participant in A scored higher than every participant in B.
+- **C.** The result proves that the group label caused the difference.
+- **D.** The population means differ by exactly 2.30 score units.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** A scored higher on average in the sample, and the result was significant at .05.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The statistic's sign follows A minus B, and .033 is below .05. The statistic is in standard-error units and does not imply complete group separation.
+:::
+
+### Question 34
+
+**Week 10**
+
+A regression with intercept has varying outcomes and zero residual SS. What is $R^2$?
+
+- **A.** 0
+- **B.** A negative value
+- **C.** Undefined because residual SS is zero
+- **D.** 1
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 1
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Total SS is positive because outcomes vary. The proportion explained is $1-0/SS_T=1$.
+:::
+
+### Question 35
+
+**Week 9**
+
+Which reported Pearson correlation is impossible?
+
+- **A.** $-1.00$
+- **B.** $+1.12$
+- **C.** $0$
+- **D.** $-.98$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** $+1.12$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The standardized covariance is bounded from $-1$ to $+1$. The endpoints are possible for perfectly linear nonconstant pairs.
+:::
+
+### Question 36
+
+**Week 6**
+
+With the same alpha, population SD and nonzero effect, which design change usually increases one-sample test power?
+
+- **A.** Add unrelated measurement noise.
+- **B.** Center the alternative closer to the null.
+- **C.** Increase the number of independent participants.
+- **D.** Reduce the number of participants.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Increase the number of independent participants.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+More observations reduce the SE and make the sampling distribution under the fixed alternative more distinct from the null reference.
+:::
+
+### Question 37
+
+**Week 7**
+
+A mean interval is reported as $\bar x\pm2.10(SE)$ with margin 6.30. What is its SE?
+
+- **A.** 3.00
+- **B.** 13.23
+- **C.** 8.40
+- **D.** 4.20
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** 3.00
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The margin is the multiplier times the SE. Divide $6.30/2.10=3.00$.
+:::
+
+### Question 38
+
+**Week 10**
+
+A model is $\hat y=11+.75x$. What does it predict at $x=8$?
+
+- **A.** 19
+- **B.** 11.75
+- **C.** 17
+- **D.** 6
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** 17
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Substitute $x=8$: $11+.75(8)=11+6=17$.
+:::
+
+# Section B — Integrated Short Answer
+
+### Integrated Problem 1
+
+**Week 6**
+
+A usability metric has null mean 60 and known population SD 10. A normal-model upper-tail $z$ test at .05 is planned because only increases are relevant. Assume independent observations. The team wants to detect a true mean of 63, and can collect either 25 or 100 observations. Use $z^*=1.645$ and the supplied normal areas $P(Z>.145)=.442$ and $P(Z>-1.355)=.912$.
+
+a. Find the standard error and the rejection cutoff in sample-mean units for each sample size.  
+b. Under the alternative mean of 63, calculate power and Type II error probability for each design.  
+c. Which design reaches 80% power? Explain why power changes even though the null rejection probability stays fixed.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. For $n=25$, $SE=10/5=2$ and the upper cutoff is $60+1.645(2)=63.29$. For $n=100$, $SE=10/10=1$ and the cutoff is 61.645.  
+b. At $n=25$, the cutoff is $(63.29-63)/2=.145$ alternative SEs above 63, so power is .442 and $\beta=.558$. At $n=100$, it is $(61.645-63)/1=-1.355$, so power is .912 and $\beta=.088$.  
+c. Only $n=100$ reaches 80%. The mean difference of 3 represents 3 SEs instead of 1.5 SEs at the larger sample size.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The critical z value is the same for both designs, so under the null each still rejects about 5% of the time. Increasing $n$ shrinks the SE, which moves the raw critical cutoff closer to 60 and concentrates sample means more tightly about 63 when the alternative is true.
+:::
+
+### Integrated Problem 2
+
+**Week 7**
+
+Two independent groups use different navigation interfaces. Group A has $n_A=8$, mean 22, and SD 6. Group B has $n_B=20$, mean 18, and SD 2. The outcome is completion time in seconds. The study asks whether either interface differs in mean time. A Welch analysis uses approximately 7.63 degrees of freedom and a 95% critical multiplier of 2.326.
+
+a. Explain why an unequal-variance comparison is appropriate and state the hypotheses.  
+b. Using A minus B, compute the estimated difference, Welch standard error and $t$ statistic.  
+c. Compute the 95% CI and decide at .05.  
+d. Does this result establish that the interfaces have practically equivalent times? Explain.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. The SDs and group sizes differ substantially, so a pooled variance assumption is questionable. $H_0:\mu_A-\mu_B=0$ and $H_1:\mu_A-\mu_B\ne0$.  
+b. Difference $=22-18=4$ seconds. $SE=\sqrt{6^2/8+2^2/20}=\sqrt{4.7}=2.168$. $t=4/2.168=1.845$.  
+c. $4\pm2.326(2.168)\approx[-1.04,9.04]$ seconds. Fail to reject at .05 ($p=.1040$).  
+d. No. The interval includes zero and differences that may be practically meaningful. Establishing equivalence would require a specified equivalence margin and a suitable design.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Welch uses each group's estimated variance divided by its own sample size. The smaller and more variable group contributes $4.5$ of the total $4.7$ estimated variance of the difference. This limits precision even with many observations from the less variable group.
+:::
+
+### Integrated Problem 3
+
+**Week 8**
+
+Nine participants are assigned independently to three rehearsal formats. Scores are A: $4,5,6$, B: $6,7,8$, and C: $8,9,10$. Treat the scores as an illustrative dataset and assume the usual one-way ANOVA conditions. Use $F_{.95}(2,6)=5.143$.
+
+a. Calculate the three group means and grand mean.  
+b. Use deviations from the grand mean and the group means to obtain $SS_B$ and $SS_W$. Check their sum against $SS_T$.  
+c. Calculate the mean squares and $F$ with both degrees of freedom. Decide at .05.  
+d. Explain what a follow-up analysis would have to address.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. The group means are 5, 7 and 9. The grand mean is 7.  
+b. $SS_B=3[(5-7)^2+(7-7)^2+(9-7)^2]=24$. Each group's residual squared deviations sum to 2, so $SS_W=6$. Directly squaring deviations from 7 gives $SS_T=30=24+6$.  
+c. $MS_B=24/2=12$, $MS_W=6/6=1$. $F(2,6)=12.00$, $p=.0080$. Reject equality of all three means.  
+d. Follow-up comparisons would identify which means differ while accounting for multiple comparisons.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Group-mean departures are weighted by their group sizes for $SS_B$. Within-group variation uses individual departures from their own group mean. Although adjacent sample means are both two units apart, the omnibus test alone does not establish that each adjacent contrast is significant.
+:::
+
+### Integrated Problem 4
+
+**Week 9**
+
+An observational study compares the relation between workshop attendance and confidence ratings. Attendance is coded $X=0$ for non-attendees and $X=1$ for attendees. The observed ratings are $1,3,3,4,4$ for non-attendees and $3,5,6,6,7$ for attendees. For computation, the centered sums are $S_{xx}=2.50$, $S_{xy}=6.00$ and $S_{yy}=29.60$.
+
+a. Choose the named correlation coefficient for these variables and calculate it.  
+b. Calculate each group mean and use them to interpret the sign of the coefficient.  
+c. If the attendance codes are exchanged, find the new coefficient and explain the change.  
+d. Can the coefficient establish that attendance raised confidence? Explain.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. The point-biserial coefficient is Pearson's $r$ for this binary and quantitative pair. $r_{pb}=6/\sqrt{2.50(29.60)}=.6975$.  
+b. The non-attendee mean is $15/5=3.0$, and the attendee mean is $27/5=5.4$. The higher code corresponds to higher average confidence.  
+c. The new coefficient is $-.6975$. Recoding replaces $X$ with $1-X$, reversing deviations without changing their magnitudes.  
+d. No. People selected whether to attend, so a third variable such as initial motivation could influence both attendance and ratings.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The binary variable has only two possible values, yet the Pearson centered-sums formula still applies. Recoding reverses the interpretation of direction while leaving the strength of association unchanged. The observed mean difference describes the groups and does not isolate an intervention effect.
+:::
+
+### Integrated Problem 5
+
+**Week 10**
+
+A lab measures settings and responses of $(1,3),(2,6),(3,9),(4,10),(5,9),(10,4)$. The OLS fit with all six points is $\hat y=7.1475-.0754x$. Omitting the observation at $x=10$ yields $\hat y=2.6+1.6x$. Use the scatterplot and the two fits to assess the effect of that observation.
+
+![Six observed settings and responses with two fitted lines. The point at setting 10 is separated horizontally from the other five. The fit using all points is nearly horizontal and the fit using settings 1 through 5 rises.](figures/practice-finals/form-03-influence.svg)
+
+a. Calculate the fitted value and signed residual of the $x=10$ observation in the full fit.  
+b. Distinguish its leverage from its influence, using the plot and the change in slope.  
+c. Compute the two fitted values at $x=4$. In the full fit, also compute the residual there.  
+d. Should the lab discard the last point or use the five-point line to predict at $x=10$? Give a defensible next step.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. $\hat y\approx7.1475-.0754(10)=6.394$, so $e\approx4-6.394=-2.394$.  
+b. Its predictor value is separated from all other settings, giving high leverage. The slope changes from about $-.0754$ to $1.60$ when it is omitted, demonstrating influence.  
+c. At $x=4$, the full fit gives $6.846$ and the five-point fit gives $9.00$. The full-fit residual is $10-6.846\approx3.154$.  
+d. Check recording and experimental conditions. Report both fits as a sensitivity comparison. Prediction at 10 from the five-point line would extrapolate beyond 1–5.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A high-leverage point need not have the largest absolute residual. Here the point at 10 pulls the fitted line toward itself, while the residual at 4 is larger in magnitude. The fitted slopes give direct evidence of influence, but they do not identify the cause of the unusual observation.
+:::
+
+# Coverage Check
+
+| Week | Core emphasis | Multiple choice | Integrated problem |
+|---:|:---|---:|---:|
+| 1 | Research design, sampling, operational definitions and notation | 3 | — |
+| 2 | Measurement, frequency distributions and data displays | 3 | — |
+| 3 | Center, variability and transformations | 3 | — |
+| 4 | Standard scores and the normal distribution | 3 | — |
+| 5 | Probability, standard error and the sampling distribution | 4 | — |
+| 6 | Hypothesis tests, decisions, power and effect size | 4 | 1 |
+| 7 | One-sample and independent-samples t procedures | 4 | 2 |
+| 8 | Repeated measures and one-way ANOVA | 4 | 3 |
+| 9 | Pearson and alternative correlation coefficients | 5 | 4 |
+| 10 | OLS regression, interpretation and diagnostics | 5 | 5 |

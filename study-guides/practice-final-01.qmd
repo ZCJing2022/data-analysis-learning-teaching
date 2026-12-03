@@ -1,0 +1,878 @@
+---
+title: "Practice Final Exam 1 — Weeks 1–10"
+toc-depth: 2
+toc-title: "Practice Exam Contents"
+format:
+  html:
+    html-math-method: mathml
+---
+
+# Exam Instructions
+
+**Recommended time: 120 minutes.**
+
+The scenarios and datasets are original and synthetic.
+
+- **Section A:** 38 cumulative multiple-choice questions from Weeks 1–10.
+- **Section B:** 5 integrated short-answer problems from Weeks 6–10.
+- For a timed practice run, allow about 55 minutes for Section A, 60 minutes for Section B, and 5 minutes to review.
+- Choose one answer per multiple-choice item. For integrated problems, show your calculations, state the statistical decision where asked, and interpret it in context.
+- Each **Answer** and **Explanation** starts collapsed. Try each item before opening either panel.
+- Use the course formulas you have practiced. Reference values are included for integrated problems that need them. The practice timing and counts follow the published Practice Midterms.
+
+# Section A — Multiple Choice
+
+### Question 1
+
+**Week 10**
+
+A fit predicts 14 and an observation at the same $x$ equals 17. What is its residual?
+
+- **A.** $+3$
+- **B.** $31$
+- **C.** $-3$
+- **D.** $+9$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** $+3$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Residual is observed minus fitted, $17-14=3$. The point lies above the fitted line.
+:::
+
+### Question 2
+
+**Week 2**
+
+Students rank four service options from first to fourth. Which statement best describes the ranks?
+
+- **A.** They are nominal because the labels are numbers.
+- **B.** They are ordinal because their order is meaningful but spacings need not be equal.
+- **C.** They are ratio because fourth is twice second.
+- **D.** They are interval because each rank increases by one.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** They are ordinal because their order is meaningful but spacings need not be equal.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Ranks convey order. A one-rank change need not represent the same change in preference anywhere on the scale.
+:::
+
+### Question 3
+
+**Week 8**
+
+A one-way ANOVA has $MS_B=30$ and $MS_W=12$. What is $F$?
+
+- **A.** 0.40
+- **B.** 42
+- **C.** 18
+- **D.** 2.50
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 2.50
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The ratio is between-group mean square divided by within-group mean square. $30/12=2.50$.
+:::
+
+### Question 4
+
+**Week 9**
+
+How many degrees of freedom does the usual test of zero Pearson correlation use for 22 complete pairs?
+
+- **A.** 20
+- **B.** 42
+- **C.** 21
+- **D.** 22
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** 20
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The Pearson test uses $n-2=22-2=20$, where $n$ counts complete pairs.
+:::
+
+### Question 5
+
+**Week 1**
+
+For scores $2,4,7$, what is the sum of the squared scores?
+
+- **A.** 13
+- **B.** 39
+- **C.** 169
+- **D.** 69
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 69
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Square before summing. $2^2+4^2+7^2=4+16+49=69$. Squaring the sum would give 169.
+:::
+
+### Question 6
+
+**Week 2**
+
+Which real limits enclose a class labeled 15–19 when scores were recorded to the nearest whole unit?
+
+- **A.** 15.5 to 19.5
+- **B.** 15 to 19
+- **C.** 14 to 20
+- **D.** 14.5 to 19.5
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 14.5 to 19.5
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Move half a recorded unit below the lower stated score and above the upper stated score.
+:::
+
+### Question 7
+
+**Week 9**
+
+A scatterplot has a clear symmetric U shape, and Pearson's $r$ is near zero. What is the best interpretation?
+
+- **A.** The sample contains no reliable pattern of any kind.
+- **B.** The linear association is weak, while a curved association can still be strong.
+- **C.** A near-zero value guarantees the slope of every fitted curve is zero.
+- **D.** The variables must be independent.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** The linear association is weak, while a curved association can still be strong.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The increasing and decreasing halves can offset each other in the linear summary. Inspect the scatterplot for structure.
+:::
+
+### Question 8
+
+**Week 10**
+
+A calibration line was fitted for temperatures 10–30 °C. Which prediction is an extrapolation?
+
+- **A.** 20 °C
+- **B.** 12 °C
+- **C.** 45 °C
+- **D.** 29 °C
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** 45 °C
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+45 °C lies outside the observed predictor range. The fitted slope may not describe behavior there.
+:::
+
+### Question 9
+
+**Week 5**
+
+Among 40 students who attended a review, 26 completed an optional quiz. Among 60 who did not attend, 18 completed it. What is the observed proportion completing the quiz among attendees?
+
+- **A.** .26
+- **B.** .65
+- **C.** .44
+- **D.** .59
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** .65
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Conditioning on attendance restricts the denominator to the 40 attendees. Divide 26 by 40.
+:::
+
+### Question 10
+
+**Week 4**
+
+For a normal variable with mean 75 and SD 5, about what proportion falls between 70 and 80?
+
+- **A.** .6827
+- **B.** .9545
+- **C.** .8413
+- **D.** .3413
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** .6827
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The endpoints are one SD below and above the mean. The interval contains both central bands of about .3413.
+:::
+
+### Question 11
+
+**Week 6**
+
+A screen flags a device as off-calibration even though its population mean is exactly the target. The null is that the mean equals the target. What happened?
+
+- **A.** A Type I error
+- **B.** A correct rejection
+- **C.** A Type II error
+- **D.** An increase in power
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** A Type I error
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The screen rejected a true null. Type II error would be missing a real departure.
+:::
+
+### Question 12
+
+**Week 8**
+
+Three independent groups contain 24 observations in total. What are the between- and within-group degrees of freedom?
+
+- **A.** 3 and 24
+- **B.** 2 and 21
+- **C.** 3 and 21
+- **D.** 2 and 23
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** 2 and 21
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Between groups uses $k-1=2$. Within groups uses $N-k=21$.
+:::
+
+### Question 13
+
+**Week 10**
+
+A residual-versus-fitted plot fans outward as fitted values rise, with its center staying near zero. What concern does the pattern raise?
+
+- **A.** Nonconstant error variance
+- **B.** A perfectly normal error distribution
+- **C.** A necessarily negative slope
+- **D.** An intercept that must equal zero
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** Nonconstant error variance
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The vertical spread changes with fitted value, suggesting that the constant-variance assumption may be inappropriate.
+:::
+
+### Question 14
+
+**Week 3**
+
+Most deliveries take about 20–30 minutes, but one delayed delivery takes nine hours. Which summary best describes a typical delivery time?
+
+- **A.** Standard deviation
+- **B.** Mean
+- **C.** Median
+- **D.** Range
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Median
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The median depends on order. A single extremely long delivery can pull the mean upward while leaving the middle observation nearly unchanged.
+:::
+
+### Question 15
+
+**Week 9**
+
+Which Pearson correlation represents the strongest linear relationship among the values shown?
+
+- **A.** $-.15$
+- **B.** $+.66$
+- **C.** $-.78$
+- **D.** $+.30$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** $-.78$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Pearson strength is measured by absolute magnitude. The minus sign gives the direction.
+:::
+
+### Question 16
+
+**Week 6**
+
+A two-sided test reports $p=.032$. Which interpretation is correct?
+
+- **A.** The alternative has probability .968 of being true.
+- **B.** About 3.2% of the observations came from the null population.
+- **C.** The null hypothesis has probability .032 of being true.
+- **D.** Under the null and the test assumptions, results at least as extreme have probability .032.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** Under the null and the test assumptions, results at least as extreme have probability .032.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The probability is conditional on the null model and concerns the statistic or more extreme outcomes.
+:::
+
+### Question 17
+
+**Week 1**
+
+A researcher defines persistence as the number of optional puzzles attempted after a difficult practice round. What is the number of puzzles attempted?
+
+- **A.** An operational measure of persistence
+- **B.** A population parameter
+- **C.** The sampling distribution
+- **D.** The treatment assignment
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** An operational measure of persistence
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The count is a specified, observable way to measure the abstract construct of persistence.
+:::
+
+### Question 18
+
+**Week 3**
+
+For the sample $1,4,7$, what is $s^2$?
+
+- **A.** 18
+- **B.** 3
+- **C.** 6
+- **D.** 9
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 9
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The mean is 4 and the squared deviations sum to 18. Divide by $n-1=2$ to obtain 9.
+:::
+
+### Question 19
+
+**Week 2**
+
+In a response-time sample, 9 of 30 observations are below 300 ms and 6 equal 300 ms. What is the cumulative relative frequency at 300 ms?
+
+- **A.** .50
+- **B.** .70
+- **C.** .30
+- **D.** .20
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** .50
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Include observations equal to the cutoff. $(9+6)/30=.50$.
+:::
+
+### Question 20
+
+**Week 5**
+
+A population is strongly skewed with finite variance. Comparing sample means for $n=4$ and $n=100$, which statement is best?
+
+- **A.** For $n=100$, the mean is generally more nearly normal and its standard error is smaller.
+- **B.** Smaller samples always give more nearly normal means.
+- **C.** For $n=100$, the original observations become normal.
+- **D.** The two sample sizes produce the same standard error.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** For $n=100$, the mean is generally more nearly normal and its standard error is smaller.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Averaging many independent observations usually improves the normal approximation and reduces the spread of sample means.
+:::
+
+### Question 21
+
+**Week 9**
+
+Two judges rank the same performers. Which coefficient directly assesses association between the two sets of ranks?
+
+- **A.** Point-biserial correlation
+- **B.** Pooled Cohen's $d$
+- **C.** Spearman rank correlation
+- **D.** Phi coefficient
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Spearman rank correlation
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Spearman applies Pearson correlation to ranks. Phi requires two binary variables, while point-biserial uses one binary and one quantitative variable.
+:::
+
+### Question 22
+
+**Week 4**
+
+An accuracy score of 84 has $z=1.20$ on test X. A score of 91 has $z=0.80$ on test Y. Which score is higher relative to its own group?
+
+- **A.** The raw test means are required even with the two z scores
+- **B.** The score on test X
+- **C.** Both are equally high
+- **D.** The score on test Y
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** The score on test X
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The larger z score is farther above its own group mean in SD units. The raw scores are on different reference distributions.
+:::
+
+### Question 23
+
+**Week 7**
+
+One group receives a reminder and a different group receives no reminder. Each participant supplies one continuous score. Which method tests a difference in means?
+
+- **A.** One-sample $t$ test against zero
+- **B.** Paired-samples $t$ test
+- **C.** Independent-samples $t$ test
+- **D.** Pearson correlation on row order
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Independent-samples $t$ test
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The measurements come from separate participants in two groups. There is no meaningful pairing between rows.
+:::
+
+### Question 24
+
+**Week 6**
+
+Before data collection, an instructor predicts that a new method increases a population mean above 70. Which alternative matches the prediction?
+
+- **A.** $\bar x>70$
+- **B.** $\mu=70$
+- **C.** $\mu<70$
+- **D.** $\mu>70$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** $\mu>70$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The predicted direction is upward and the hypothesis concerns the population parameter $\mu$.
+:::
+
+### Question 25
+
+**Week 10**
+
+A line predicts typing errors from hours of practice as $\hat y=18-1.5x$. How should its slope be read?
+
+- **A.** At zero practice the fitted count is $-1.5$.
+- **B.** Each additional error reduces fitted practice by 1.5 hours.
+- **C.** One more hour corresponds to 1.5 fewer fitted errors.
+- **D.** One more hour corresponds to 18 fewer fitted errors.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** One more hour corresponds to 1.5 fewer fitted errors.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The slope is change in the fitted response per unit increase in the predictor. The intercept is 18.
+:::
+
+### Question 26
+
+**Week 6**
+
+At a fixed sample size and true effect, what usually happens to power when alpha decreases from .05 to .01?
+
+- **A.** Power stays fixed because the effect stays fixed.
+- **B.** Power increases.
+- **C.** Power must equal the new alpha.
+- **D.** Power decreases.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** Power decreases.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A stricter threshold makes rejection less common under both the null and the specified alternative.
+:::
+
+### Question 27
+
+**Week 7**
+
+A two-sided 95% $t$ interval for a mean difference is $[0.4,3.2]$. What does the matching two-sided .05 test conclude for a zero difference?
+
+- **A.** Reject the zero-difference null.
+- **B.** Fail to reject because zero is below 0.4.
+- **C.** Reject only if the sample difference exceeds 3.2.
+- **D.** Fail to reject because the interval is wide.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** Reject the zero-difference null.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The interval contains the parameter values compatible with the matching test. Zero lies outside it.
+:::
+
+### Question 28
+
+**Week 5**
+
+Repeated random samples are drawn from a right-skewed population with mean 28. Where is the sampling distribution of the mean centered?
+
+- **A.** At the population median by necessity
+- **B.** At zero once the CLT applies
+- **C.** 28
+- **D.** At 28 divided by the sample size
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** 28
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The expectation of a sample mean equals the population mean. Skew affects shape, while the center remains 28.
+:::
+
+### Question 29
+
+**Week 8**
+
+A one-way ANOVA comparing four training schedules is significant. What can be concluded from the omnibus test alone?
+
+- **A.** The largest sample mean is the only population mean that differs.
+- **B.** At least one population mean differs.
+- **C.** All six pairwise differences are significant.
+- **D.** All four population variances differ.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** At least one population mean differs.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The null requires equality of all four means. Its rejection does not identify the specific pairs.
+:::
+
+### Question 30
+
+**Week 5**
+
+A population has SD 18. What is the standard error for the mean of 81 independent observations?
+
+- **A.** 18
+- **B.** 2
+- **C.** .22
+- **D.** 9
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** 2
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Use $SE=18/\sqrt{81}=18/9=2$.
+:::
+
+### Question 31
+
+**Week 1**
+
+A college sends a sleep survey only to students enrolled in evening classes. It wants to generalize to all enrolled students. What is the main threat?
+
+- **A.** Sleep cannot be measured quantitatively.
+- **B.** Generalization requires random assignment to a sleep condition.
+- **C.** The sampling frame excludes students who take only daytime classes.
+- **D.** A large response count removes the coverage gap.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** The sampling frame excludes students who take only daytime classes.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The target population includes students who could never receive the survey. Increasing responses within the evening-class frame does not fill that gap.
+:::
+
+### Question 32
+
+**Week 4**
+
+A cyclist records 42 minutes in a group with mean 50 minutes and SD 4 minutes. What is the cyclist's $z$ score?
+
+- **A.** $-0.50$
+- **B.** $-2.00$
+- **C.** $+2.00$
+- **D.** $-8.00$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** $-2.00$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Divide the signed difference from the mean by the SD. $(42-50)/4=-2.00$.
+:::
+
+### Question 33
+
+**Week 7**
+
+An equal-variance independent-samples test compares groups with $n_1=14$ and $n_2=19$. What are its degrees of freedom?
+
+- **A.** 31
+- **B.** 32
+- **C.** 17
+- **D.** 33
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: A.** 31
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Each group contributes one fewer degree of freedom than observations. $(14-1)+(19-1)=31$.
+:::
+
+### Question 34
+
+**Week 8**
+
+For three paired cases, after-minus-before differences are $-3,2,-5$. What is their mean?
+
+- **A.** $-1$
+- **B.** $-6$
+- **C.** $2$
+- **D.** $-2$
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** $-2$
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Sum the signed differences and divide by the three pairs. $(-3+2-5)/3=-2$.
+:::
+
+### Question 35
+
+**Week 9**
+
+Time is recorded in seconds and associated with accuracy by Pearson correlation. Time is converted to milliseconds. What happens to $r$?
+
+- **A.** It shrinks toward zero.
+- **B.** It stays the same.
+- **C.** It becomes positive.
+- **D.** It is multiplied by 1,000.
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** It stays the same.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Multiplication by a positive constant scales both covariance and the time SD by the same factor, leaving their ratio unchanged.
+:::
+
+### Question 36
+
+**Week 3**
+
+A set of ratings has sample variance 9. Every score is multiplied by 2. What is the new sample variance?
+
+- **A.** 9
+- **B.** 6
+- **C.** 18
+- **D.** 36
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: D.** 36
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Each deviation doubles, so its square is multiplied by 4. The variance is $4(9)=36$.
+:::
+
+### Question 37
+
+**Week 10**
+
+A regression with intercept has total sum of squares 80 and residual sum of squares 28. What is $R^2$?
+
+- **A.** .28
+- **B.** .65
+- **C.** .72
+- **D.** .35
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: B.** .65
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Regression SS is $80-28=52$. Divide the explained sum of squares by the total, $52/80=.65$.
+:::
+
+### Question 38
+
+**Week 7**
+
+A researcher compares the mean of 18 scores with a benchmark. Population SD is unknown. What reference is used under the usual one-sample assumptions?
+
+- **A.** $F$ with 1 and 17 degrees of freedom
+- **B.** Standard normal because the benchmark is known
+- **C.** Student's $t$ with 17 degrees of freedom
+- **D.** Student's $t$ with 18 degrees of freedom
+
+::: {.callout-tip collapse="true" title="Answer"}
+**Correct answer: C.** Student's $t$ with 17 degrees of freedom
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The denominator estimates variability using the sample SD. The one-sample $t$ reference uses $n-1=17$.
+:::
+
+# Section B — Integrated Short Answer
+
+### Integrated Problem 1
+
+**Week 6**
+
+A city accessibility team compares the mean time for people to complete a kiosk task with a historical benchmark of 48 seconds. For practice, treat the benchmark as fixed, the population SD as known at 12 seconds, and the 64 measured durations as independent. The sample mean is 51.3 seconds. The team is interested in a change in either direction. Use $\alpha=.05$.
+
+a. State the hypotheses and compute the standard error and test statistic.  
+b. Make a test decision and interpret it. Use $z^*=1.96$ or the upper-tail area .0139 beyond $z=2.20$.  
+c. Compute a 95% CI for the population mean and explain how it relates to the test.  
+d. Estimate the mean departure in population-SD units and distinguish it from the test statistic.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. $H_0:\mu=48$, $H_1:\mu\ne48$. $SE=12/\sqrt{64}=1.50$ and $z=(51.3-48)/1.50=2.20$.  
+b. $p\approx2(.0139)=.0278$. Reject. The data support a difference from the historical mean, with the observed mean 3.3 seconds higher.  
+c. $51.3\pm1.96(1.50)=[48.36,54.24]$ seconds. The interval excludes 48.  
+d. $(51.3-48)/12=.275$ population SDs.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The test compares the mean with the benchmark in standard errors. The effect estimate uses the SD of individual durations. The two-sided test and interval use the same critical multiplier, so exclusion of the benchmark agrees with rejection. The comparison with a historical value does not identify what caused the difference.
+:::
+
+### Integrated Problem 2
+
+**Week 7**
+
+Two independent groups complete a memory task under different feedback formats. For immediate feedback, $n_1=12$, $\bar x_1=23$, and $s_1^2=16$. For delayed feedback, $n_2=10$, $\bar x_2=19$, and $s_2^2=9$. Assume normal populations with equal variances. Use immediate minus delayed and test two-sided at .05. The two-sided critical multiplier is 2.086 for 20 df.
+
+a. State the hypotheses and compute pooled variance and the standard error.  
+b. Compute $t$ and df. Decide and give a contextual conclusion.  
+c. Calculate a 95% CI for the mean difference.  
+d. Estimate pooled Cohen's $d$ and explain what its sign means.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. $H_0:\mu_1-\mu_2=0$, $H_1:\mu_1-\mu_2\ne0$. $s_p^2=[11(16)+9(9)]/20=12.85$. $SE=\sqrt{12.85(1/12+1/10)}=1.535$.  
+b. $t=4/1.535=2.606$, $df=20$, $p=.0169$. Reject. The evidence supports a mean difference, with higher observed performance under immediate feedback.  
+c. $4\pm2.086(1.535)\approx[.80,7.20]$ score units.  
+d. $d=4/\sqrt{12.85}\approx1.12$, positive in immediate-minus-delayed order.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The pooled variance weights each variance by its own degrees of freedom. Multiplication by $1/n_1+1/n_2$ converts the estimate to variance of the mean difference. The confidence interval uses the SE, while $d$ standardizes by the pooled SD.
+:::
+
+### Integrated Problem 3
+
+**Week 8**
+
+An experiment assigns 21 independent participants to one of three study schedules. The one-way ANOVA summary gives $SS_B=36$ and $SS_W=48$. Assume the usual model conditions. At .05, the upper-tail critical value is $F_{2,18}=3.555$.
+
+a. State the null and alternative.  
+b. Complete the SS, df and MS parts of the ANOVA table and compute $F$.  
+c. Make the decision and explain one claim about the schedules that the omnibus test cannot establish.  
+d. What proportion of total sample variation is between groups?
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. $H_0:\mu_1=\mu_2=\mu_3$. Under $H_1$, at least two means differ.
+
+| Source | SS | df | MS | F |
+|---|---:|---:|---:|---:|
+| Between | 36 | 2 | 18 | 6.75 |
+| Within | 48 | 18 | 2.667 | |
+| Total | 84 | 20 | | |
+
+c. Reject, since $6.75>3.555$ ($p=.0065$). The result does not identify which individual pairs differ.  
+d. $36/84=.429$, about 42.9%.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Add 36 and 48 for $SS_T$. The between and within degrees of freedom are $3-1$ and $21-3$. Divide each SS by its df before taking $F=18/(48/18)=6.75$. The descriptive proportion uses the sums of squares, while the test uses mean squares.
+:::
+
+### Integrated Problem 4
+
+**Week 9**
+
+An observational sample of 12 independent pairs records distraction counts and proofreading accuracy. Centered sums are $S_{xx}=60$, $S_{yy}=70$, and $S_{xy}=-42$. The scatterplot shows a roughly linear cloud without an isolated observation. For the usual two-sided zero-correlation test assume the model conditions and use critical $|t|=2.228$.
+
+a. Find the sample Pearson correlation and interpret its sign.  
+b. State the null, compute $t$ and df and decide at .05.  
+c. Compute $r^2$ and interpret it as a linear association measure.  
+d. Give one reason the result does not establish causation.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. $r=-42/\sqrt{60(70)}=-.648$. Higher distraction counts are associated with lower accuracy.  
+b. $H_0:\rho=0$, $H_1:\rho\ne0$. $t=-.6481\sqrt{10/(1-.42)}=-2.691$, $df=10$. Reject ($p=.0227$).  
+c. $r^2=.420$. A simple linear fit to these data accounts for 42% of the observed variation in accuracy.  
+d. For example, task difficulty may affect both distraction counts and accuracy.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The negative cross-product sum fixes the direction. The denominator scales by variation in both variables. The paired sample size determines $df=12-2$. The squared correlation loses its sign, so report direction using $r$ and strength of the fitted linear summary using $r^2$.
+:::
+
+### Integrated Problem 5
+
+**Week 10**
+
+A simple regression predicts a calibration reading $y$ from setting $x$. Ten observations give $\bar x=8$, $\bar y=14$, $S_{xx}=24$, $S_{xy}=18$, and $SS_T=20$. An observation at $x=10$ has $y=17$. Assume the classical linear model conditions for the test. Use $F_{.95}(1,8)=5.318$.
+
+a. Compute the slope and intercept and interpret the slope.  
+b. Predict at $x=10$ and compute the signed residual.  
+c. Compute regression SS, residual SS and $R^2$.  
+d. Calculate $F$ and test for a nonzero slope at .05.
+
+::: {.callout-tip collapse="true" title="Answer"}
+a. $b=18/24=.75$, $a=14-.75(8)=8$, so $\hat y=8+.75x$. A one-unit increase in setting corresponds to a .75-unit increase in fitted reading.  
+b. $\hat y=15.5$ and $e=17-15.5=+1.5$.  
+c. $SS_R=bS_{xy}=.75(18)=13.5$, $SS_E=20-13.5=6.5$, $R^2=13.5/20=.675$.  
+d. $F=(13.5/1)/(6.5/8)=16.615$. Reject $H_0:\beta_1=0$ at .05 ($p=.0036$).
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The intercept places the line through the sample centroid. The positive residual locates this observation above its fitted value. With an intercept, the explained and residual components partition total SS. The test compares explained variation per regression df with residual variation per error df.
+:::
+
+# Coverage Check
+
+| Week | Core emphasis | Multiple choice | Integrated problem |
+|---:|:---|---:|---:|
+| 1 | Research design, sampling, operational definitions and notation | 3 | — |
+| 2 | Measurement, frequency distributions and data displays | 3 | — |
+| 3 | Center, variability and transformations | 3 | — |
+| 4 | Standard scores and the normal distribution | 3 | — |
+| 5 | Probability, standard error and the sampling distribution | 4 | — |
+| 6 | Hypothesis tests, decisions, power and effect size | 4 | 1 |
+| 7 | One-sample and independent-samples t procedures | 4 | 2 |
+| 8 | Repeated measures and one-way ANOVA | 4 | 3 |
+| 9 | Pearson and alternative correlation coefficients | 5 | 4 |
+| 10 | OLS regression, interpretation and diagnostics | 5 | 5 |
