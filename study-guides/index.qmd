@@ -16,9 +16,6 @@ The Study Guides are organized by major course subject. Each guide will be devel
 8. [Week 08 — t-tests: Dependent Measures and ANOVA](week08-t-tests-dependent-anova.qmd)
 9. [Week 09 — Introduction to Correlation](week09-correlation.qmd)
 10. [Week 10 — Introduction to Regression](week10-regression.qmd)
-    - [Week 10 Practice Bank](week10-practice-bank.qmd)
-    - [Week 10 Practice Exam A](week10-practice-exam-a.qmd)
-    - [Week 10 Practice Exam B](week10-practice-exam-b.qmd)
 11. [Week 11 — Categorical Data Analysis / Course Wrap-Up](week11-categorical-data.qmd)
 
 
@@ -27,3 +24,9 @@ The Study Guides are organized by major course subject. Each guide will be devel
 - [Practice Midterm Exam 1 — Weeks 1–6](practice-midterm-01.qmd)
 - [Practice Midterm Exam 2 — Weeks 1–6](practice-midterm-02.qmd)
 - [Practice Midterm Exam 3 — Weeks 1–6](practice-midterm-03.qmd)
+
+## Week 10 Regression Practice
+
+- [Week 10 Practice Bank](week10-practice-bank.qmd)
+- [Week 10 Practice Exam A](week10-practice-exam-a.qmd)
+- [Week 10 Practice Exam B](week10-practice-exam-b.qmd)
