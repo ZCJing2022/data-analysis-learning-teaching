@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 275" role="img" aria-labelledby="title" font-family="system-ui,sans-serif" fill="#183044">
+<title id="title">Fitted line with three observations</title>
+<rect width="554" height="275" rx="12" fill="#f3f6f8"/>
+<text x="277.00" y="29.00" text-anchor="middle" font-size="18">Fitted line with three observations</text>
+<path d="M62.000 220.000L524.000 220.000" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="225.00" text-anchor="end" font-size="14">0</text>
+<path d="M62.000 188.727L524.000 188.727" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="193.73" text-anchor="end" font-size="14">2</text>
+<path d="M62.000 157.455L524.000 157.455" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="162.45" text-anchor="end" font-size="14">4</text>
+<path d="M62.000 126.182L524.000 126.182" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="131.18" text-anchor="end" font-size="14">6</text>
+<path d="M62.000 94.909L524.000 94.909" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="99.91" text-anchor="end" font-size="14">8</text>
+<path d="M62.000 63.636L524.000 63.636" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="68.64" text-anchor="end" font-size="14">10</text>
+<path d="M62.000 220.000L62.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="62.00" y="244.00" text-anchor="middle" font-size="14">0</text>
+<path d="M139.000 220.000L139.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="139.00" y="244.00" text-anchor="middle" font-size="14">1</text>
+<path d="M216.000 220.000L216.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="216.00" y="244.00" text-anchor="middle" font-size="14">2</text>
+<path d="M293.000 220.000L293.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="293.00" y="244.00" text-anchor="middle" font-size="14">3</text>
+<path d="M370.000 220.000L370.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="370.00" y="244.00" text-anchor="middle" font-size="14">4</text>
+<path d="M447.000 220.000L447.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="447.00" y="244.00" text-anchor="middle" font-size="14">5</text>
+<path d="M524.000 220.000L524.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="524.00" y="244.00" text-anchor="middle" font-size="14">6</text>
+<polyline points="62.000,157.455 524.000,63.636" fill="none" stroke="#215b9a" stroke-width="2.5"/>
+<circle cx="139.000" cy="157.455" r="4.5" fill="#17676c"/>
+<circle cx="293.000" cy="79.273" r="4.5" fill="#17676c"/>
+<circle cx="447.000" cy="94.909" r="4.5" fill="#17676c"/>
+<path d="M62.000 48.000L62.000 220.000" stroke="#183044" stroke-width="1"/>
+<path d="M62.000 220.000L524.000 220.000" stroke="#183044" stroke-width="1"/>
+<text x="293.00" y="265.00" text-anchor="middle" font-size="14">X</text>
+<g transform="rotate(-90 18 134)"><text x="18.00" y="134.00" text-anchor="middle" font-size="14">Y</text></g>
+</svg>

@@ -3568,6 +3568,90 @@ You should be able to explain without notes:
 - why the same participants measured twice require a different method;
 - how to communicate an effect in context without claiming more than the design supports.
 
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 07 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Question 1 {#worksheet-week07-q01}
+
+Discuss the similarities and differences between the z and t-tests.
+
+::: {.callout-tip collapse="true" title="Answer"}
+Both standardize the estimate’s difference from a null mean. Use the $z$ reference with known population SD and an appropriate normal sampling model. Use the $t$ reference when estimating the SD from the sample under the one-sample $t$ assumptions.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The statistics divide by $\sigma/\sqrt n$ or $s/\sqrt n$, respectively. The $t$ reference has $n-1$ degrees of freedom and heavier tails at small $n$.
+:::
+
+### Integrated Problem 2 {#worksheet-week07-q02}
+
+You are investigating a technique purported to affect the age at which children begin speaking: μ = 13.0 months; σ is unknown; the sample of 15 children using your technique has a mean for first word utterances of 11.0 months and a standard deviation of 3.34.
+
+- What is the non-directional alternative hypothesis?
+
+- What is the null hypothesis?
+
+- Did the technique work? Use α = .05 (two=tailed)
+
+::: {.callout-tip collapse="true" title="Answer"}
+$H_0:\mu=13$, $H_1:\mu\ne13$. Reject $H_0$, $t(14)=-2.32$, $p=.0360$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+$SE=3.34/\sqrt{15}=0.8624$, giving $t=(11-13)/0.8624$. The sample supports a difference from the norm. A causal conclusion would require a design that addresses other explanations.
+:::
+
+### Integrated Problem 3 {#worksheet-week07-q03}
+
+Using each of the following random samples, determine the 95% and 99% confidence intervals for the population mean:
+
+a. X = 25, s = 6, n = 15
+
+b. X = 30.6, s = 5.5, n = 24
+
+c. Redo the a. but now with n = 30 instead of 15. What happens to the confidence interval as n increases?
+
+::: {.callout-tip collapse="true" title="Answer"}
+| Sample | 95% CI | 99% CI |
+|---|---:|---:|
+| $n=15$ | [21.68, 28.32] | [20.39, 29.61] |
+| $n=24$ | [28.28, 32.92] | [27.45, 33.75] |
+| $n=30$ | [22.76, 27.24] | [21.98, 28.02] |
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Apply $\bar x\pm t^*_{n-1}s/\sqrt n$. The standard errors are approximately 1.549, 1.123 and 1.095. Increasing $n$ from 15 to 30 while holding the mean and SD fixed reduces the SE and lowers the critical $t$, so both intervals narrow.
+:::
+
+### Integrated Problem 4 {#worksheet-week07-q04}
+
+On the basis of their experience with clients, a clinical psychologist thinks that depression may affect the sleeping patterns of their clients. They decide to test this idea. The sleep of nine patients diagnosed with depression and eight clients who do not have depression are monitored for three successive nights. The average number of hours slept by each participant is shown in the following table:
+
+| Depressed | Control |
+|---|---|
+| 7.1 | 8.2 |
+| 6.8 | 7.5 |
+| 6.7 | 7.7 |
+| 7.3 | 7.8 |
+| 7.5 | 8.0 |
+| 6.2 | 7.4 |
+| 6.9 | 7.3 |
+| 6.5 | 6.5 |
+| 7.2 |  |
+
+a. Is the clinician correct? Use α = 0.05, 2-tailed in making your decision.
+
+b. If the effect is significant, estimate the size of the effect size of the result.
+
+::: {.callout-tip collapse="true" title="Answer"}
+Reject equal means, $t(15)=-2.83$, $p=.0128$. The diagnosed group averaged 0.64 hours less. Pooled Cohen’s $d=-1.37$ in diagnosed-minus-comparison order.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Group means are 6.911 and 7.550. The sample SDs are .4106 and .5210, giving $s_p=\sqrt{[8(.4106^2)+7(.5210^2)]/15}\approx.4654$. Thus $SE=s_p\sqrt{1/9+1/8}\approx.2261$. Divide the mean difference by $SE$ for $t$ and by $s_p$ for $d$. Each person contributes one value, and the design compares existing groups.
+:::
+
 ## References
 
 Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE Publications. Chapters 8, Testing means: One-sample t test with confidence intervals, and 9, Testing means: Two-independent-sample t test with confidence intervals.

@@ -1593,6 +1593,68 @@ The lecture also instructs students to skip or ignore the textbook's section on 
 
 ---
 
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 03 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Integrated Problem 1 {#worksheet-week03-q01}
+
+You are given the following values: X = {6, 3, 9, 11, 15, 24, 4, 5, 13}.
+
+a. What is the mean of the set?
+
+b. Try subtracting 3 from each score. What is the mean of this new dataset (X1)?
+
+c. Using X, try multiplying each score by 4. What is the mean of this (X2)?
+
+d. Using X, subtract the mean from each score. What is the mean of this (X3)?
+
+e. It turns out we forgot someone! Using X, add in a value of 16. What happens to our mean? Why?
+
+f. Using X, add in a value of 10. What happens to our mean? Why?
+
+g. Treating X as a sample, what is the variance and standard deviation?
+
+h. What is the variance and standard deviation of X1? How does it differ from (g)?
+
+i. What is the variance and standard deviation of X2? How does it differ from (g)?
+
+::: {.callout-tip collapse="true" title="Answer"}
+Original mean 10. The transformed means are 7, 40 and 0. Adding 16 yields 10.6 and adding 10 leaves the mean at 10. Original and shifted $s^2=44.75$ and $s=6.69$. Multiplied $s^2=716$ and $s=26.76$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The original sum is 90 and the squared-deviation sum is 358, so $s^2=358/8$. Shifting moves the mean and each score equally. Multiplying scales deviations by 4 and squared deviations by 16. Adding a score above the old mean pulls it up, while adding the old mean leaves it fixed.
+:::
+
+### Integrated Problem 2 {#worksheet-week03-q02}
+
+You have some data on the amount of time a group of students spend each week grocery shopping in minutes. The dataset: 75, 72, 71, 55, 56, 72, 93, 73, 72, 72, 73, 91, 66, 71, 56, and 59. Calculate the three measures of central tendency as well as the range and standard deviation for this dataset.
+
+::: {.callout-tip collapse="true" title="Answer"}
+Mean 70.44 min, median and mode 72 min, range 38 min, $s=10.90$ min.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The mean is $1127/16$. The two middle sorted scores are 72, and 72 occurs four times. The range is $93-55$. The squared deviations sum to 1781.9375, so $s=\sqrt{1781.9375/15}$.
+:::
+
+### Integrated Problem 3 {#worksheet-week03-q03}
+
+You have come up with a new scale for measuring intelligence and the scores range from
+
+1 to 10. You know though that people prefer to think about the concept using the more familiar IQ scoring. Convert the following data from your scale to one with a mean of
+
+100 and standard deviation of 15. The data: 5, 8, 3, 8, 6, 9, 9, 8, and 7.
+
+::: {.callout-tip collapse="true" title="Answer"}
+85, 107.5, 70, 107.5, 92.5, 115, 115, 107.5, 100.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The original mean is 7 and $s=2$. Compute $100+15(x-7)/2$ for each score. This preserves each standardized position within the dataset.
+:::
+
 ## 45. References
 
 Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE.

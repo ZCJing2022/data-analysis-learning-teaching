@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 275" role="img" aria-labelledby="title" font-family="system-ui,sans-serif" fill="#183044">
+<title id="title">After reading the passage</title>
+<rect width="554" height="275" rx="12" fill="#f3f6f8"/>
+<text x="277.00" y="29.00" text-anchor="middle" font-size="18">After reading the passage</text>
+<path d="M62.000 220.000L524.000 220.000" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="225.00" text-anchor="end" font-size="14">0</text>
+<path d="M62.000 181.778L524.000 181.778" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="186.78" text-anchor="end" font-size="14">1</text>
+<path d="M62.000 143.556L524.000 143.556" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="148.56" text-anchor="end" font-size="14">2</text>
+<path d="M62.000 105.333L524.000 105.333" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="110.33" text-anchor="end" font-size="14">3</text>
+<path d="M62.000 67.111L524.000 67.111" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="72.11" text-anchor="end" font-size="14">4</text>
+<path d="M65.500 220.000L65.500 226.000" stroke="#183044" stroke-width="1"/>
+<text x="65.50" y="244.00" text-anchor="middle" font-size="14">30</text>
+<path d="M135.500 220.000L135.500 226.000" stroke="#183044" stroke-width="1"/>
+<text x="135.50" y="244.00" text-anchor="middle" font-size="14">40</text>
+<path d="M205.500 220.000L205.500 226.000" stroke="#183044" stroke-width="1"/>
+<text x="205.50" y="244.00" text-anchor="middle" font-size="14">50</text>
+<path d="M275.500 220.000L275.500 226.000" stroke="#183044" stroke-width="1"/>
+<text x="275.50" y="244.00" text-anchor="middle" font-size="14">60</text>
+<path d="M345.500 220.000L345.500 226.000" stroke="#183044" stroke-width="1"/>
+<text x="345.50" y="244.00" text-anchor="middle" font-size="14">70</text>
+<path d="M415.500 220.000L415.500 226.000" stroke="#183044" stroke-width="1"/>
+<text x="415.50" y="244.00" text-anchor="middle" font-size="14">80</text>
+<path d="M485.500 220.000L485.500 226.000" stroke="#183044" stroke-width="1"/>
+<text x="485.50" y="244.00" text-anchor="middle" font-size="14">90</text>
+<rect x="237.000" y="181.778" width="7.000" height="38.222" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<rect x="244.000" y="143.556" width="7.000" height="76.444" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<rect x="265.000" y="181.778" width="7.000" height="38.222" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<rect x="314.000" y="143.556" width="7.000" height="76.444" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<rect x="349.000" y="143.556" width="7.000" height="76.444" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<rect x="356.000" y="67.111" width="7.000" height="152.889" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<rect x="363.000" y="143.556" width="7.000" height="76.444" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<rect x="377.000" y="181.778" width="7.000" height="38.222" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<rect x="489.000" y="181.778" width="7.000" height="38.222" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<rect x="503.000" y="181.778" width="7.000" height="38.222" fill="#17676c" stroke="#f3f6f8" stroke-width=".6"/>
+<path d="M62.000 48.000L62.000 220.000" stroke="#183044" stroke-width="1"/>
+<path d="M62.000 220.000L524.000 220.000" stroke="#183044" stroke-width="1"/>
+<text x="293.00" y="265.00" text-anchor="middle" font-size="14">Test score</text>
+<g transform="rotate(-90 18 134)"><text x="18.00" y="134.00" text-anchor="middle" font-size="14">Frequency</text></g>
+</svg>

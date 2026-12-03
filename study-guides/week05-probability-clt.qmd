@@ -1424,6 +1424,82 @@ The 2024 Chapter 6 provides continuity with Week 4's normal-distribution and z-s
 
 ---
 
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 05 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Integrated Problem 1 {#worksheet-week05-q01}
+
+Consider a sample from a population having mean 128 and standard deviation 16.
+
+Compute the approximate probability that the sample mean will lie between 124 and
+
+132 when the sample size is:
+
+a. n=9
+
+b. n=25
+
+c. n=100
+
+::: {.callout-tip collapse="true" title="Answer"}
+0.5467, 0.7887 and 0.9876, respectively.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The standard errors are $16/3,16/5,16/10$. The bounds become $\pm0.75$, $\pm1.25$ and $\pm2.50$. Evaluate $2\Phi(z_{upper})-1$. For small samples this normal approximation requires a suitably shaped population, with exact normality if the population is normal.
+:::
+
+### Integrated Problem 2 {#worksheet-week05-q02}
+
+Consider a sample of size 16 from a population having mean 100 and standard deviation
+
+σ. Approximate the probability that the sample mean lies between 96 and 104 when:
+
+a. σ=16
+
+b. σ=8
+
+c. σ=4
+
+::: {.callout-tip collapse="true" title="Answer"}
+0.6827, 0.9545 and 0.99994, respectively.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Divide each population SD by $\sqrt{16}=4$. The standard errors are 4, 2 and 1, so the symmetric bounds have $|z|=1,2,4$. Use the corresponding central normal areas.
+:::
+
+### Question 3 {#worksheet-week05-q03}
+
+What pattern do you notice across these ranges as the standard deviation gets smaller?
+
+::: {.callout-tip collapse="true" title="Answer"}
+The probability of falling inside that interval increases under the normal model.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The sampling curve narrows because $SE=\sigma/\sqrt n$. The same raw endpoints lie more standard errors from the center.
+:::
+
+### Integrated Problem 4 {#worksheet-week05-q04}
+
+We (hypothetically!) sent out everyone in a large introductory course to check whether people use seat belts. Each student was told to look at 100 cars and count the number of people wearing seat belts. The mean score for the class was 44 with a standard deviation of 7.
+
+a. Diagram this distribution, assuming that the counts are normally distributed.
+
+b. A student who has done very little work all year has reported finding 62 seat belt users in their sample. Do we have reason to suspect that the student just made up a number?
+
+::: {.callout-tip collapse="true" title="Answer"}
+The normal curve is centered at 44 with SD 7. A count of 62 is unusually high, with upper-tail probability about .0051 under the model.
+
+![Normal curve centered at 44, with marks one and two SDs from the mean and at the observed count of 62.](figures/worksheet-practice/week05-normal.svg)
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Mark 37 and 51 one SD from the center, 30 and 58 two SDs away, and 62 to the right of 58. The standardized count is $(62-44)/7=2.57$. An unusual count can justify checking how it was recorded. The probability calculation alone does not establish fabrication.
+:::
+
 ## 63. References
 
 Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE.

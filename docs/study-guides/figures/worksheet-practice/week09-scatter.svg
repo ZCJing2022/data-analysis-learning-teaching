@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554 275" role="img" aria-labelledby="title" font-family="system-ui,sans-serif" fill="#183044">
+<title id="title">Five paired observations</title>
+<rect width="554" height="275" rx="12" fill="#f3f6f8"/>
+<text x="277.00" y="29.00" text-anchor="middle" font-size="18">Five paired observations</text>
+<path d="M62.000 220.000L524.000 220.000" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="225.00" text-anchor="end" font-size="14">0</text>
+<path d="M62.000 195.429L524.000 195.429" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="200.43" text-anchor="end" font-size="14">1</text>
+<path d="M62.000 170.857L524.000 170.857" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="175.86" text-anchor="end" font-size="14">2</text>
+<path d="M62.000 146.286L524.000 146.286" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="151.29" text-anchor="end" font-size="14">3</text>
+<path d="M62.000 121.714L524.000 121.714" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="126.71" text-anchor="end" font-size="14">4</text>
+<path d="M62.000 97.143L524.000 97.143" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="102.14" text-anchor="end" font-size="14">5</text>
+<path d="M62.000 72.571L524.000 72.571" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="77.57" text-anchor="end" font-size="14">6</text>
+<path d="M62.000 48.000L524.000 48.000" stroke="#c6d6dd" stroke-width="1"/>
+<text x="54.00" y="53.00" text-anchor="end" font-size="14">7</text>
+<path d="M62.000 220.000L62.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="62.00" y="244.00" text-anchor="middle" font-size="14">0</text>
+<path d="M119.750 220.000L119.750 226.000" stroke="#183044" stroke-width="1"/>
+<text x="119.75" y="244.00" text-anchor="middle" font-size="14">1</text>
+<path d="M177.500 220.000L177.500 226.000" stroke="#183044" stroke-width="1"/>
+<text x="177.50" y="244.00" text-anchor="middle" font-size="14">2</text>
+<path d="M235.250 220.000L235.250 226.000" stroke="#183044" stroke-width="1"/>
+<text x="235.25" y="244.00" text-anchor="middle" font-size="14">3</text>
+<path d="M293.000 220.000L293.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="293.00" y="244.00" text-anchor="middle" font-size="14">4</text>
+<path d="M350.750 220.000L350.750 226.000" stroke="#183044" stroke-width="1"/>
+<text x="350.75" y="244.00" text-anchor="middle" font-size="14">5</text>
+<path d="M408.500 220.000L408.500 226.000" stroke="#183044" stroke-width="1"/>
+<text x="408.50" y="244.00" text-anchor="middle" font-size="14">6</text>
+<path d="M466.250 220.000L466.250 226.000" stroke="#183044" stroke-width="1"/>
+<text x="466.25" y="244.00" text-anchor="middle" font-size="14">7</text>
+<path d="M524.000 220.000L524.000 226.000" stroke="#183044" stroke-width="1"/>
+<text x="524.00" y="244.00" text-anchor="middle" font-size="14">8</text>
+<circle cx="119.750" cy="220.000" r="4.5" fill="#17676c"/>
+<circle cx="235.250" cy="195.429" r="4.5" fill="#17676c"/>
+<circle cx="466.250" cy="72.571" r="4.5" fill="#17676c"/>
+<circle cx="350.750" cy="170.857" r="4.5" fill="#17676c"/>
+<circle cx="293.000" cy="195.429" r="4.5" fill="#17676c"/>
+<path d="M62.000 48.000L62.000 220.000" stroke="#183044" stroke-width="1"/>
+<path d="M62.000 220.000L524.000 220.000" stroke="#183044" stroke-width="1"/>
+<text x="293.00" y="265.00" text-anchor="middle" font-size="14">X</text>
+<g transform="rotate(-90 18 134)"><text x="18.00" y="134.00" text-anchor="middle" font-size="14">Y</text></g>
+</svg>

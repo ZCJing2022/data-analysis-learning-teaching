@@ -1414,3 +1414,86 @@ You are ready for Week 1 material if you can explain, without notes:
 - what $x_i$ means;
 - what the limits on a summation sign mean;
 - why $(\sum x)^2$ and $\sum x^2$ are different.
+
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 01 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Question 1 {#worksheet-week01-q01}
+
+A psychological construct that I would like to study is:
+
+::: {.callout-tip collapse="true" title="Answer"}
+Sleep quality is one defensible example.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A construct is an abstract attribute. A sleep-quality scale is one possible way to operationalize it.
+:::
+
+### Question 2 {#worksheet-week01-q02}
+
+A potential research hypothesis related to that topic is:
+
+::: {.callout-tip collapse="true" title="Answer"}
+Students with more consistent bedtimes will report higher average sleep quality.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The hypothesis identifies two variables and predicts a direction that observations could contradict.
+:::
+
+### Question 3 {#worksheet-week01-q03}
+
+A reasonable population for that topic would be:
+
+::: {.callout-tip collapse="true" title="Answer"}
+All students enrolled at the college during the study term, if that is the intended group.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Define the group you want to generalize to before recruiting a sample.
+:::
+
+### Question 4 {#worksheet-week01-q04}
+
+The differences between experimental, quasi-experimental, and observational or correlational designs are:
+
+::: {.callout-tip collapse="true" title="Answer"}
+An experiment manipulates a condition and randomly assigns participants. A quasi-experiment compares an intervention or exposure without random assignment. An observational study records variables without assigning an intervention.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+For example, randomly assign a bedtime reminder, compare classes that adopted the reminder at different times, or record students’ usual routines. The designs differ in how they address alternative explanations.
+:::
+
+### Question 5 {#worksheet-week01-q05}
+
+Discuss if a sample always represents the population it is drawn from:
+
+::: {.callout-tip collapse="true" title="Answer"}
+Selection and response can affect representativeness.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A volunteer survey can overrepresent students interested in sleep, even with many responses. Random assignment addresses treatment-group comparability within the sample.
+:::
+
+### Integrated Problem 6 {#worksheet-week01-q06}
+
+Given $x=\{3,1,7,4\}$ and $y=\{5,3,4,2\}$, calculate the following:
+
+| | |
+|---|---|
+| $\sum(x_i)$ | $\sum(y_i)$ |
+| $\sum(x_i+y_i)$ | $\sum(x_i-y_i)$ |
+| $\sum(x_i\times2)$ | $[\sum(x_i)]\times2$ |
+| $\sum(x_i+y_i)^2$ | $\sum(x_i)^2+\sum(y_i)^2$ |
+
+::: {.callout-tip collapse="true" title="Answer"}
+$15,14,29,1,30,30,237,129$, respectively.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+The paired sums are $8,4,11,6$, giving $64+16+121+36=237$. The paired differences are $-2,-2,3,2$, summing to 1. Squaring separately gives $75+54=129$. Multiplying every $x_i$ by 2 doubles its sum.
+:::

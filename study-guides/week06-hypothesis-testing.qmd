@@ -1491,6 +1491,114 @@ The 2024 edition expands the same core framework by treating significance, effec
 
 ---
 
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 06 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Question 1 {#worksheet-week06-q01}
+
+Define in words what the null and alternate hypotheses indicate.
+
+::: {.callout-tip collapse="true" title="Answer"}
+The null specifies a reference claim about a population parameter. The alternative specifies the departure under investigation.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+For example, $H_0:\mu=60$ sets the reference value, while $H_1:\mu\ne60$ allows departures on either side.
+:::
+
+### Question 2 {#worksheet-week06-q02}
+
+How does our chosen alpha level interact with those statements?
+
+::: {.callout-tip collapse="true" title="Answer"}
+It sets the tolerated probability of rejecting a true null under the test assumptions.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Choose $\alpha$ before reviewing the result. Allocate it to one or both tails according to the alternative.
+:::
+
+### Integrated Problem 3 {#worksheet-week06-q03}
+
+Standard error measures the average distance between a sample mean and the population mean. For a population with a standard deviation of 30:
+
+a. How large a sample would be needed to have a standard error of 10 or less?
+
+b. How large a sample would be needed to have a standard error of 5 or less?
+
+c. Can this standard error ever be larger than the population standard deviation?
+
+::: {.callout-tip collapse="true" title="Answer"}
+$n=9$ and $n=36$. No, for integer $n\ge1$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+From $30/\sqrt n\le c$, get $n\ge(30/c)^2$. The largest SE occurs at $n=1$, where it equals 30.
+:::
+
+### Integrated Problem 4 {#worksheet-week06-q04}
+
+A normal population has a mean of 100 and standard deviation of 20.
+
+a. Sketch the sampling distribution of the mean for random samples with a sample size of 25.
+
+b. Using Z-scores, find the boundaries that separate the middle 95% of the sample means from the extreme 5% in the tails.
+
+c. A sample mean of 106 is computed for a sample of 25 scores. Is this sample mean in the extreme 5%?
+
+::: {.callout-tip collapse="true" title="Answer"}
+The sampling curve is normal with mean 100 and SE 4. Its central limits are 92.16 and 107.84. A mean of 106 is inside.
+
+![Normal sampling curve centered at 100 with the central 95 percent cutoffs marked at 92.16 and 107.84.](figures/worksheet-practice/week06-normal.svg)
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Mark the center at 100, the two cutoffs at $100\pm1.96(4)$ and 2.5% in each tail. The observed mean has $z=1.50$, inside the cutoffs.
+:::
+
+### Question 5 {#worksheet-week06-q05}
+
+A researcher did a one-tailed test using alpha equal to .01. For this test, the null was rejected. A colleague analyzed the same data but used a two-tailed test with alpha set to .05. In this test, the null was not rejected. Can both analyses be correct? How?
+
+::: {.callout-tip collapse="true" title="Answer"}
+No under those conditions. The worksheet’s two decisions cannot follow from the tail and alpha changes alone.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Rejection in the specified tail means the one-tail probability is at most .01, so doubling it gives a two-tail probability at most .02. A different statistic, null or implementation could explain the discrepancy.
+:::
+
+### Integrated Problem 6 {#worksheet-week06-q06}
+
+A psychologist has developed a standardized test for measuring the vocabulary skills of four-year-old children. The scores on the test form a normal distribution with a population mean of 60 and standard deviation of 10. A researcher would like to use this test to investigate the hypothesis that children who grow up as an only child develop vocabulary skills at a different rate than children from large families. A sample of 25 only children was obtained and the mean for this sample was 63.
+
+a. On the basis of this sample, can the researcher conclude that vocabulary skills for only children are significant different from the general population? Test at the .05 level of significance.
+
+b. Perform the same test assuming that the researched had used a sample of 100 only children instead and found the same sample mean of 63.
+
+c. Did these two analyses produce a different conclusion? Why or why not?
+
+::: {.callout-tip collapse="true" title="Answer"}
+At $n=25$, $z=1.50$, $p=.1336$, fail to reject. At $n=100$, $z=3.00$, $p=.0027$, reject.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Use $H_0:\mu=60$ and $H_1:\mu\ne60$. The SE is 2 in the first test and 1 in the second. With the same three-point difference, the larger sample yields a more extreme statistic. These tests compare with the population norm.
+:::
+
+### Question 7 {#worksheet-week06-q07}
+
+What happens to power as the treatment distribution gets farther from the null distribution?
+
+::: {.callout-tip collapse="true" title="Answer"}
+Power increases, holding the decision rule and variability fixed.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+More of the alternative distribution lies beyond the rejection boundary, so a true departure is detected more often.
+:::
+
 ## 48. References
 
 Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE.

@@ -646,6 +646,87 @@ The line overpredicts at the ends and underpredicts in the middle. Negative and 
 - Can you read a curved residual pattern, separate high leverage from influence, and explain when a prediction would be extrapolation?
 - Can you describe what changes when a second predictor enters a model? Week 11 extends regression and introduces chi-square in the lecture sequence.
 
+## Worksheet Question Practice {#worksheet-question-practice}
+
+Questions from the PSYC 210 Week 10 worksheet, in their original order. Try each item before opening its answer and explanation.
+
+### Question 1 {#worksheet-week10-q01}
+
+Identify the slope and y-intercept for the following linear equation: $\hat{y}=-3x+7$.
+
+::: {.callout-tip collapse="true" title="Answer"}
+Slope $-3$ and intercept $7$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Increasing $x$ by 1 reduces the fitted response by 3. The fitted response is 7 when $x=0$.
+:::
+
+### Question 2 {#worksheet-week10-q02}
+
+Using the linear equation $\hat{y}=-7+2x$ to determine the value of y for the following values for x: 1, 3, 5, 10.
+
+::: {.callout-tip collapse="true" title="Answer"}
+The fitted values are $-5,-1,3,13$, respectively.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Multiply each input by 2 and subtract 7. For example, at $x=10$, the result is $-7+20=13$.
+:::
+
+### Question 3 {#worksheet-week10-q03}
+
+True or False? If the slope in a linear equation is negative, then the graph of the equation will be a line from the lower left to the upper right.
+
+- True
+- False
+
+::: {.callout-tip collapse="true" title="Answer"}
+**False.** The line slopes downward.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+A positive change in $x$ multiplied by a negative slope produces a negative change in the fitted response.
+:::
+
+### Integrated Problem 4 {#worksheet-week10-q04}
+
+Sketch a scatterplot for the following coordinates: x = 1, 3, 5; y = 4, 9, 8 and find the regression equation for predicting y from x.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$\hat y=4+x$.
+
+![Scatterplot of three pairs with the fitted line y hat equals 4 plus x.](figures/worksheet-practice/week10-fit.svg)
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+$\bar x=3$ and $\bar y=7$. Compute $S_{xx}=4+0+4=8$ and $S_{xy}=(-2)(-3)+0(2)+2(1)=8$. Thus $b=8/8=1$ and $a=7-1(3)=4$. The middle point sits two units above the fitted line.
+:::
+
+### Integrated Problem 5 {#worksheet-week10-q05}
+
+Use the following data to find the linear regression predicting y from x. y = 8,8,7,7,12,9,10,9,8,11 and x = 13,14,9,5,19,14,10,19,7,13.
+
+::: {.callout-tip collapse="true" title="Answer"}
+$\hat y=6.1561+0.2231x$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+$\bar x=12.3$ and $\bar y=8.9$. With $S_{xx}=194.1$ and $S_{xy}=43.3$, the slope is $43.3/194.1\approx.22308$. Then $a=8.9-.22308(12.3)\approx6.1561$.
+:::
+
+### Question 6 {#worksheet-week10-q06}
+
+Can the concept of linear regression be extended to situations three or more variables? How?
+
+::: {.callout-tip collapse="true" title="Answer"}
+Yes. Multiple linear regression adds predictor terms, for example $\hat y=b_0+b_1x_1+b_2x_2$.
+:::
+
+::: {.callout-note collapse="true" title="Explanation"}
+Each slope describes fitted change per unit of its predictor while holding the other predictors fixed. This is an extension beyond the Week 10 single-predictor calculations.
+:::
+
 ## References
 
 Privitera, G. J. (2018). *Essential statistics for the behavioral sciences* (2nd ed.). SAGE Publications.
